@@ -46,7 +46,7 @@ Four shops that sell matcha from named farms, fetched every Monday by
 | [Yunomi](https://yunomi.life/) | Family farms across Japan; tags for cultivar, region, grade |
 | [Kettl](https://kettl.co/) | Producer, prefecture and cultivar on every tea |
 | [Nio Teas](https://nioteas.com/) | Farm and cultivar in each description |
-| [Ippodo](https://global.ippodo-tea.co.jp/) | Kyoto tea house since 1717, its own blends |
+| [Ippodo](https://ippodotea.com/) | Kyoto tea house since 1717, its own blends |
 
 [`scripts/build.py`](scripts/build.py) turns each snapshot into
 `data/observations/<shop>.json`: one record per tea, each field marked with where

@@ -21,7 +21,7 @@ NOT_PLAIN = re.compile(r'\b(sweet|sweetened|unsweetened|flavou?red|yuzu|sakura|a
                        r'lemon|ginger|mint|vanilla|yokan|soba|chasoba|noodles?|salt|kuromame|jelly|'
                        r'chocolate|cookies?|candy|sugar|milk|sieve|strainer|kaishi|paper|whisk|chasen|'
                        r'bowl|chawan|scoop|chashaku|caddy|canister|tin only|cloth|fukusa)\b', re.I)
-CURRENCY = {'yunomi': 'JPY', 'ippodo': 'JPY', 'kettl': 'USD', 'nio': 'USD'}
+CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD'}
 # When the same field is named in several places, the best one wins for the
 # headline value. All of them stay in the record.
 # For cultivar the title wins over the tag: a shop's title names the tea it

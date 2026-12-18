@@ -15,7 +15,7 @@ SHOPS = {
     'yunomi': ('https://yunomi.life', 'Marketplace of family tea farms; tags carry cultivar, region and grade'),
     'kettl':  ('https://kettl.co', 'Brooklyn importer; producer, prefecture and cultivar on every tea'),
     'nio':    ('https://nioteas.com', 'Nio Teas; farm and cultivar in each description'),
-    'ippodo': ('https://global.ippodo-tea.co.jp', 'Ippodo, Kyoto tea house since 1717'),
+    'ippodo': ('https://ippodotea.com', 'Ippodo Tea (USA & Canada), Kyoto tea house since 1717; ships from the US'),
 }
 UA = 'MatchaLove/0.1 (+https://github.com/bdgroves/matchalove; open matcha database)'
 OUT = Path(__file__).resolve().parent.parent / 'data' / 'raw'

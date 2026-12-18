@@ -54,8 +54,8 @@ nio:
 
 ippodo:
   publisher: Ippodo Tea
-  title: Global shop catalog (Shopify products.json)
-  url: https://global.ippodo-tea.co.jp/
+  title: US and Canada shop catalog (Shopify products.json)
+  url: https://ippodotea.com/
   kind: catalog
   tier: producer
   weight: 0.9
