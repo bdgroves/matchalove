@@ -1,0 +1,1542 @@
+{
+ "shop": "kettl",
+ "fetched": "2026-12-18",
+ "count": 52,
+ "teas": [
+  {
+   "shop": "kettl",
+   "id": "kettl/asanoka-organic-matcha",
+   "name": "Asanoka Organic Matcha",
+   "url": "https://kettl.co/products/asanoka-organic-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/ce26f0a7-0f7a-4013-ba0d-e1c338b63d3a.jpg?v=1790885471",
+   "seller": "kettl",
+   "producer": {
+    "value": "Yamaguchi",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Asanoka"
+    ],
+    "description": [
+     "Asanoka"
+    ]
+   },
+   "place": {
+    "description": [
+     "Kagoshima",
+     "Satsuma"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 0.75,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": [
+    "Asanoka"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/chikka-matcha",
+   "name": "Chikka Matcha",
+   "url": "https://kettl.co/products/chikka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/12a695b7-aa6e-4c01-8f31-d521ba26aedb.jpg?v=1768942753",
+   "seller": "kettl",
+   "producer": {
+    "value": "Kobayashi",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji",
+     "Kyotanabe"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 4.5,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/fuujun-matcha",
+   "name": "Fuujun Matcha",
+   "url": "https://kettl.co/products/fuujun-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/5583a073-b15f-409c-84ec-d5bd8da56573.jpg?v=1762972823",
+   "seller": "kettl",
+   "producer": {
+    "value": "Kobayashi",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kyotanabe"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 5.25,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/fuyou-matcha",
+   "name": "Fuyou Matcha",
+   "url": "https://kettl.co/products/fuyou-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/05072c1f-1b54-4ea0-b0a6-defec643ec75.jpg?v=1776788613",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Asahi",
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.4,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto",
+    "Shiga"
+   ],
+   "cultivar_best": [
+    "Asahi",
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/gokasho-blended-matcha",
+   "name": "Gokasho Blended Matcha",
+   "url": "https://kettl.co/products/gokasho-blended-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/8e68295d-b568-420b-a855-04b71921f8de.jpg?v=1776702414",
+   "seller": "kettl",
+   "producer": {
+    "value": "Furukawa",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 5.5,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/hakusan-matcha",
+   "name": "Hakusan Matcha",
+   "url": "https://kettl.co/products/hakusan-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/37936978-e995-43cd-9376-e9ef019ef5b7_7a61d0c6-5f71-46b6-8aa6-6eba30d9d684.jpg?v=1776701561",
+   "seller": "kettl",
+   "producer": {
+    "value": "Koyama",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.465,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/hanaka-matcha",
+   "name": "Hanaka Matcha",
+   "url": "https://kettl.co/products/hanaka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/6ecce30b-1264-4caa-800d-6a141b56c4d5.jpg?v=1763743516",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.8,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/hibiki-matcha",
+   "name": "Hibiki Matcha",
+   "url": "https://kettl.co/products/hibiki-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/0c57fad2-1b38-4807-9a7d-c5480e5913cc_17ddb4af-ec27-4d78-909c-8cfc1d44a402.jpg?v=1776705848",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame",
+     "Hoshino"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.6,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/hinata-matcha",
+   "name": "Hinata Matcha",
+   "url": "https://kettl.co/products/hinata-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/0881750e-21cd-44f5-b66c-36bf9bc72279.jpg?v=1776701191",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.415,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/hukuju-matcha",
+   "name": "Hukuju Matcha",
+   "url": "https://kettl.co/products/hukuju-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/599d9ca7-61cd-42af-a698-afd20169922c.jpg?v=1776700631",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.6,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kasumi-matcha",
+   "name": "Kasumi Matcha",
+   "url": "https://kettl.co/products/kasumi-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/5d0aba75-d247-4bbc-b3de-f4c912765ad1.jpg?v=1776702007",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Asahi",
+     "Okumidori",
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.75,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto",
+    "Shiga"
+   ],
+   "cultivar_best": [
+    "Asahi",
+    "Okumidori",
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kiwami-matcha",
+   "name": "Kiwami Matcha",
+   "url": "https://kettl.co/products/kiwami-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/9a89ce77-c509-44a0-a786-40aaf79ee912.jpg?v=1769720572",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 4.0,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kiyona-matcha",
+   "name": "Kiyona Matcha",
+   "url": "https://kettl.co/products/kiyona-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/3591029d-cbe4-4bee-b85e-3ac3eb4dbee0.jpg?v=1776706325",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Asahi",
+     "Samidori",
+     "Ujihikari",
+     "Yabukita"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji",
+     "Kyoto"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.125,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Asahi",
+    "Samidori",
+    "Ujihikari",
+    "Yabukita"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kogetsu-matcha",
+   "name": "Kogetsu Matcha",
+   "url": "https://kettl.co/products/kogetsu-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a0897314-45d4-4500-b2f9-25cd5061f16c.jpg?v=1774046975",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.45,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto",
+    "Shiga"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kohata-matcha-20g",
+   "name": "Kohata Matcha",
+   "url": "https://kettl.co/products/kohata-matcha-20g",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/4b86217c-e836-4027-a489-170dbe9514ae.jpg?v=1773937707",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Samidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.6,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Samidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/kouya-matcha",
+   "name": "Kouya Matcha",
+   "url": "https://kettl.co/products/kouya-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/7a1b7691-569e-40b1-a0c9-3a18c1b1a3ef.jpg?v=1763397458",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.25,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto",
+    "Shiga"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/okuju-matcha",
+   "name": "Okuju Matcha",
+   "url": "https://kettl.co/products/okuju-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a1fc159e-2e1d-439b-84dd-966e7409d3eb.jpg?v=1775077490",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.5,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/organic-samidori-matcha-20g-有機さみどり",
+   "name": "Gokasho Organic Samidori Matcha",
+   "url": "https://kettl.co/products/organic-samidori-matcha-20g-有機さみどり",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/e6230cb4-5c5e-4352-9a6b-ba28e3686838.jpg?v=1762973078",
+   "seller": "kettl",
+   "producer": {
+    "value": "Furukawa",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Samidori"
+    ],
+    "description": [
+     "Samidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 3.5,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Samidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/ousui-matcha",
+   "name": "Ousui Matcha",
+   "url": "https://kettl.co/products/ousui-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/67b632eb-d9cb-4058-86ee-44c5b52e3318.jpg?v=1762974018",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji",
+     "Kyotanabe"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 4.0,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/ryogochi-okumidori-matcha",
+   "name": "Ryogochi Okumidori Matcha",
+   "url": "https://kettl.co/products/ryogochi-okumidori-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/4bff5a63-a62a-4278-a47c-f4e893efe392.jpg?v=1790960248",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ],
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Okuyutaka",
+     "Zairai"
+    ]
+   },
+   "place": {
+    "description": [
+     "Shizuoka"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.0,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/ryogochi-okuyutaka-matcha",
+   "name": "Ryogochi Okuyutaka Matcha",
+   "url": "https://kettl.co/products/ryogochi-okuyutaka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/ce6c5e30-d8b8-4858-a37b-f0fffd5f5247.jpg?v=1790959953",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okuyutaka"
+    ],
+    "description": [
+     "Okumidori",
+     "Okuyutaka"
+    ]
+   },
+   "place": {
+    "description": [
+     "Shizuoka"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.0,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": [
+    "Okuyutaka"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/ryokka-matcha",
+   "name": "Ryokka Matcha",
+   "url": "https://kettl.co/products/ryokka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/c5000310-07e8-4bc9-86f2-3db31047c9db.jpg?v=1776702210",
+   "seller": "kettl",
+   "producer": {
+    "value": "Koyama",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.4,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/ryokuan-matcha",
+   "name": "Ryokuan Matcha",
+   "url": "https://kettl.co/products/ryokuan-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/25a53b96-6ef0-4fda-b5b0-84887459d295.jpg?v=1788182315",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Yabukita"
+    ]
+   },
+   "place": {
+    "description": [
+     "Shizuoka"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.45,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": [
+    "Yabukita"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/saemidori-matcha-saemidorimo-cha",
+   "name": "Gokasho Organic Saemidori Matcha",
+   "url": "https://kettl.co/products/saemidori-matcha-saemidorimo-cha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/8e1a583f-3a3e-4eeb-998b-1395ef71c692.jpg?v=1763394330",
+   "seller": "kettl",
+   "producer": {
+    "value": "Furukawa",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ],
+    "description": [
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 4.25,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/satsuma-matcha",
+   "name": "Satsuma Matcha",
+   "url": "https://kettl.co/products/satsuma-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a9679d8e-a68d-46e9-b34f-bdba3955be86.jpg?v=1772043938",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Satsuma"
+    ],
+    "description": [
+     "Kagoshima",
+     "Satsuma"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.425,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/satsuma-organic-saemidori-matcha",
+   "name": "Satsuma Organic Saemidori Matcha",
+   "url": "https://kettl.co/products/satsuma-organic-saemidori-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/8f65f4bf-f478-486b-acb2-b0e8e3a0d258.jpg?v=1762974126",
+   "seller": "kettl",
+   "producer": {
+    "value": "Yamaguchi",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ],
+    "description": [
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Satsuma"
+    ],
+    "description": [
+     "Uji",
+     "Kyoto",
+     "Kagoshima",
+     "Satsuma"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 2.0,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/satsuma-organic-tsuyuhikari-matcha",
+   "name": "Satsuma Organic Tsuyuhikari Matcha",
+   "url": "https://kettl.co/products/satsuma-organic-tsuyuhikari-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/7bbc6cb0-1cbc-4770-8b52-6d9ae98b3efd.jpg?v=1776705311",
+   "seller": "kettl",
+   "producer": {
+    "value": "Yamaguchi",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Tsuyuhikari"
+    ],
+    "description": [
+     "Tsuyuhikari"
+    ]
+   },
+   "place": {
+    "title": [
+     "Satsuma"
+    ],
+    "description": [
+     "Uji",
+     "Kyoto",
+     "Kagoshima",
+     "Satsuma"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 1.9,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": [
+    "Tsuyuhikari"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/seion-matcha",
+   "name": "Seion Matcha",
+   "url": "https://kettl.co/products/seion-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/5753c6c3-2b76-460e-9d01-c7fe606a27ac.jpg?v=1776706165",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Nishio"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.375,
+   "currency": "USD",
+   "prefecture": [
+    "Aichi"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/seisho-matcha",
+   "name": "Seisho Matcha",
+   "url": "https://kettl.co/products/seisho-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a959c376-2d87-4ac8-82f4-d8cf2459adda.jpg?v=1776704820",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.6,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shibushi-organic-tokujou-matcha",
+   "name": "Shibushi Organic Tokujou Matcha",
+   "url": "https://kettl.co/products/shibushi-organic-tokujou-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/c8190cf7-8b1b-48a1-82cf-25dc26e5eeae.jpg?v=1772495188",
+   "seller": "kettl",
+   "producer": {
+    "value": "Sakamoto",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kagoshima"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 1.9,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shinme-matcha",
+   "name": "Shinme Matcha",
+   "url": "https://kettl.co/products/shinme-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/3a76da59-776c-410d-a701-4beb3d4e0b27.jpg?v=1776706712",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.9,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shirakawa-asahi-matcha",
+   "name": "Shirakawa Asahi Matcha",
+   "url": "https://kettl.co/products/shirakawa-asahi-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/22d63fe6-36ff-428d-910f-69c28896cf0c.jpg?v=1776705476",
+   "seller": "kettl",
+   "producer": {
+    "value": "Tsuji",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Asahi"
+    ],
+    "description": [
+     "Asahi"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.25,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Asahi"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shirakawa-goukou-matcha",
+   "name": "Shirakawa Gokou Matcha",
+   "url": "https://kettl.co/products/shirakawa-goukou-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/31c32cc9-8065-4a95-8c98-58e8324c1089.jpg?v=1776706615",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Gokou"
+    ],
+    "description": [
+     "Gokou"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.6,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Gokou"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shirakawa-legacy-matcha-blend",
+   "name": "Shirakawa Legacy Matcha Blend",
+   "url": "https://kettl.co/products/shirakawa-legacy-matcha-blend",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a99133a7-278f-414a-bb13-93b77c1ae3d1.jpg?v=1787683475",
+   "seller": "kettl",
+   "producer": {
+    "value": "Tsuji",
+    "from": "description"
+   },
+   "cultivar": {
+    "description": [
+     "Samidori",
+     "Yabukita",
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.9,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Samidori",
+    "Yabukita",
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shirakawa-midori-matcha",
+   "name": "Shirakawa Midori Matcha",
+   "url": "https://kettl.co/products/shirakawa-midori-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/170347f5-a056-45be-a99e-739a6ee95f50.jpg?v=1776704229",
+   "seller": "kettl",
+   "producer": {
+    "value": "Tsuji",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.0,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shirakawa-samidori-matcha-samidorimo-cha",
+   "name": "Shirakawa Samidori Matcha",
+   "url": "https://kettl.co/products/shirakawa-samidori-matcha-samidorimo-cha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/78fa026a-9edb-46d6-a48f-7fd6e9da241d.jpg?v=1776703816",
+   "seller": "kettl",
+   "producer": {
+    "value": "Tsuji",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Samidori"
+    ],
+    "description": [
+     "Samidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.5,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Samidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shiromatsu-matcha",
+   "name": "Shiromatsu Matcha",
+   "url": "https://kettl.co/products/shiromatsu-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/5850e965-84b8-44c1-a0fb-3138e8a68615.jpg?v=1776704411",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.125,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto",
+    "Shiga"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shizuka-matcha",
+   "name": "Shizuka Matcha",
+   "url": "https://kettl.co/products/shizuka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/16e221d7-8b9b-4c04-b188-ba3f96d71720.jpg?v=1776704032",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Shizuoka"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.5,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shuichiro-sakamoto-organic-saemidori-matcha",
+   "name": "Shuichiro Sakamoto Organic Saemidori Matcha",
+   "url": "https://kettl.co/products/shuichiro-sakamoto-organic-saemidori-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/bb6e2aee-7571-4cce-bf09-7a2665de56d7.jpg?v=1776701679",
+   "seller": "kettl",
+   "producer": {
+    "value": "Sakamoto",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ]
+   },
+   "place": {},
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 1.9,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shuichiro-sakamoto-organic-seimei-matcha",
+   "name": "Shuichiro Sakamoto Organic Seimei Matcha",
+   "url": "https://kettl.co/products/shuichiro-sakamoto-organic-seimei-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/9094b645-e2d1-4016-9caf-4ff9c39cc62f.jpg?v=1776701863",
+   "seller": "kettl",
+   "producer": {
+    "value": "Sakamoto",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Seimei"
+    ]
+   },
+   "place": {
+    "description": [
+     "Kagoshima"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 2.25,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": [
+    "Seimei"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/shunka-matcha",
+   "name": "Shunka Matcha",
+   "url": "https://kettl.co/products/shunka-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/d7231e2c-171b-4d0b-94d0-91fd69eac65e.jpg?v=1776702981",
+   "seller": "kettl",
+   "producer": {
+    "value": "Koyama",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.4,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/soukou-matcha",
+   "name": "Soukou Matcha",
+   "url": "https://kettl.co/products/soukou-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/fb64357f-e8e3-4f0d-8817-2b60eb92b0b9.jpg?v=1771915046",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.3,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/suiteki-matcha-100g",
+   "name": "Suiteki Matcha",
+   "url": "https://kettl.co/products/suiteki-matcha-100g",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/cae314a4-d872-4e09-8366-e7b036c135d6.jpg?v=1776701310",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Nishio",
+     "Aichi"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.65,
+   "currency": "USD",
+   "prefecture": [
+    "Aichi"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/tenkuu-matcha",
+   "name": "Tenkuu Matcha",
+   "url": "https://kettl.co/products/tenkuu-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/1ff9c828-3fab-4a6f-9733-e0cb1df95b6b.jpg?v=1776703290",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.0,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/tsubaki-matcha-2",
+   "name": "Tsubaki Matcha",
+   "url": "https://kettl.co/products/tsubaki-matcha-2",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/40a3471e-ce27-49ca-938c-71ee66532e10.jpg?v=1763138568",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Yame",
+     "Fukuoka"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.45,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/tsuchiyama-matcha",
+   "name": "Tsuchiyama Matcha",
+   "url": "https://kettl.co/products/tsuchiyama-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/80711c95-bc8a-4868-8968-eb4494064e51.jpg?v=1763397466",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Tsuchiyama"
+    ],
+    "description": [
+     "Kyoto",
+     "Shiga"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.9,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Shiga"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/tsuji-family-blend-matcha",
+   "name": "Tsuji Family Blend Matcha",
+   "url": "https://kettl.co/products/tsuji-family-blend-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/3073b1aa-de07-484d-b458-053704613154.jpg?v=1773168691",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.6,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/tsurukage-matcha",
+   "name": "Tsurukage Matcha",
+   "url": "https://kettl.co/products/tsurukage-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/0c39aa8e-783a-4e5c-8124-ff571fad0320.jpg?v=1776704586",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.375,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/uji-genmaimatcha",
+   "name": "Uji Genmaimatcha",
+   "url": "https://kettl.co/products/uji-genmaimatcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/b4692da7-09d1-48db-9ff7-24449a419c49.jpg?v=1776794189",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Uji"
+    ],
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.15,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/uji-hikari-matcha",
+   "name": "Gokasho Organic Uji Hikari Matcha",
+   "url": "https://kettl.co/products/uji-hikari-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/5ad4c267-a0db-4a26-a8cc-da9aa381c8f3.jpg?v=1762973163",
+   "seller": "kettl",
+   "producer": {
+    "value": "Furukawa",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Ujihikari"
+    ],
+    "description": [
+     "Ujihikari"
+    ]
+   },
+   "place": {
+    "title": [
+     "Uji"
+    ],
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": 4.5,
+   "currency": "USD",
+   "single_cultivar": true,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Ujihikari"
+   ]
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/uji-homare-matcha",
+   "name": "Uji Homare Matcha",
+   "url": "https://kettl.co/products/uji-homare-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/a09da220-cf92-45a7-83cd-d9516e5a4bd9.jpg?v=1776700735",
+   "seller": "kettl",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Uji"
+    ],
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.6,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "kettl",
+   "id": "kettl/wakakusa-matcha",
+   "name": "Wakakusa Matcha",
+   "url": "https://kettl.co/products/wakakusa-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/4885bb78-c8d7-46a4-ad30-63b9fc8d5335.jpg?v=1776702752",
+   "seller": "kettl",
+   "producer": {
+    "value": "Koyama",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.1,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  }
+ ]
+}

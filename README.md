@@ -36,7 +36,29 @@ hillside, how it tastes, and where the sellers disagree.
 - **Cultivar pages:** Okumidori, Samidori, Saemidori, Asahi, Yabukita…
 - **My tins:** what's in the cupboard, and how I rated it.
 
-## Status
+## Where the data comes from
 
-One tea so far: [Ujihikari Miyako](data/matcha/nio-ujihikari-miyako.yml), from the
-card in `assets/cards/`.
+Four shops that sell matcha from named farms, fetched every Monday by
+[`scripts/fetch_shops.py`](scripts/fetch_shops.py) on GitHub Actions:
+
+| Shop | What it gives us |
+|---|---|
+| [Yunomi](https://yunomi.life/) | Family farms across Japan; tags for cultivar, region, grade |
+| [Kettl](https://kettl.co/) | Producer, prefecture and cultivar on every tea |
+| [Nio Teas](https://nioteas.com/) | Farm and cultivar in each description |
+| [Ippodo](https://global.ippodo-tea.co.jp/) | Kyoto tea house since 1717, its own blends |
+
+[`scripts/build.py`](scripts/build.py) turns each snapshot into
+`data/observations/<shop>.json`: one record per tea, each field marked with where
+it came from (tag, title or description). Nothing is merged. When a shop's
+title says one cultivar and its tag says another, both are kept and the tea
+lands in the disagreements list in `data/summary.json`.
+
+Hand-entered teas (a card, a tin) live in `data/matcha/`.
+
+## So far
+
+Run `python3 scripts/build.py` for the current numbers. First run, Dec 17, 2026:
+267 matcha from 4 shops, 123 with a named cultivar, 216 with a prefecture.
+Okumidori leads, then Yabukita, Saemidori and Samidori; Kyoto leads, then
+Shizuoka and Kagoshima.

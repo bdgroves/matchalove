@@ -1,0 +1,77 @@
+{
+ "teas": 267,
+ "shops": [
+  "ippodo",
+  "kettl",
+  "nio",
+  "yunomi"
+ ],
+ "with_cultivar": 123,
+ "with_prefecture": 216,
+ "disagreements": [
+  {
+   "id": "yunomi/0116-wazuka-no-mukashi-gokou-cultivar-matcha-naturally-grown-by-azuma-tea-garden-standard-ceremonial-grade",
+   "name": "#0116 Wazuka no Mukashi - Gokou Cultivar Matcha, Naturally Grown by Azuma Tea Garden, Standard Ceremonial Grade 和束の昔",
+   "notes": [
+    "cultivar: title says Gokou; tag says Okumidori"
+   ]
+  },
+  {
+   "id": "yunomi/0118-uji-matcha-naturally-grown-standard-ceremonial-grade-by-azuma-tea-garden",
+   "name": "#0118 Saemidori さえみどり- Saemidori Cultivar Uji Matcha, Naturally Grown by Azuma Tea Garden, Standard Ceremonial Grade",
+   "notes": [
+    "cultivar: title says Saemidori; tag says Okumidori"
+   ]
+  },
+  {
+   "id": "yunomi/0968-kuma-tea-garden-heritage-grade-yame-matcha-kirari-31-20g",
+   "name": "(While stock lasts) #0968 Kuma Tea Garden Yame Matcha Kirari 31 (20g)",
+   "notes": [
+    "cultivar: title says Kirari 31; tag says Saemidori"
+   ]
+  }
+ ],
+ "by_cultivar": {
+  "Okumidori": 41,
+  "Yabukita": 25,
+  "Saemidori": 20,
+  "Samidori": 20,
+  "Gokou": 8,
+  "Asahi": 7,
+  "Ujihikari": 7,
+  "Tsuyuhikari": 6,
+  "Seimei": 3,
+  "Kirari 31": 2,
+  "Kanayamidori": 2,
+  "Sayamakaori": 2,
+  "Asanoka": 1,
+  "Okuyutaka": 1,
+  "Yutakamidori": 1,
+  "Sakimidori": 1,
+  "Tenmyo": 1
+ },
+ "by_prefecture": {
+  "Kyoto": 101,
+  "(not stated)": 51,
+  "Shizuoka": 38,
+  "Kagoshima": 36,
+  "Fukuoka": 20,
+  "Aichi": 13,
+  "Shiga": 6,
+  "Gifu": 4,
+  "Kumamoto": 2,
+  "Saga": 2,
+  "Miyazaki": 2,
+  "Nara": 1,
+  "Mie": 1,
+  "Saitama": 1
+ },
+ "by_grade": {
+  "ceremonial": 138,
+  "(not stated)": 96,
+  "premium": 28,
+  "latte": 17,
+  "culinary": 4,
+  "competition": 3
+ }
+}

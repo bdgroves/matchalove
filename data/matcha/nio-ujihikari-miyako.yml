@@ -2,10 +2,12 @@ slug: nio-ujihikari-miyako
 name: Ujihikari Miyako
 sold_as: Matcha Kyoto Ujihikari Miyako
 seller: nio-teas
-producer: ujihikari            # the card says "cultivated in Kyoto from Ujihikari"
+producer: null                 # the card doesn't name the farm
 type: matcha
 grade: null                    # the card doesn't say (ceremonial / premium / culinary)
-cultivar: null                 # not on the card: look for it on nioteas.com
+cultivar:
+  value: Ujihikari             # "cultivated in Kyoto from Ujihikari": an Uji-family tencha cultivar
+  refs: [nio-card-ujihikari-miyako]
 
 origin:
   country: JP

@@ -1,0 +1,883 @@
+{
+ "shop": "nio",
+ "fetched": "2026-12-18",
+ "count": 25,
+ "teas": [
+  {
+   "shop": "nio",
+   "id": "nio/gokou-matcha-koiai",
+   "name": "Gokou Matcha Koiai",
+   "url": "https://nioteas.com/products/gokou-matcha-koiai",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-gokou-matcha-koiai-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Osada",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Gokou"
+    ],
+    "description": [
+     "Gokou"
+    ]
+   },
+   "place": {
+    "description": [
+     "Shizuoka",
+     "Isagawa"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "🍵 Powerful Savory Flavor 🍵 Smooth Finish 🍵 Hint of Astringency 🍵 Light Sweetness",
+    "from": "description"
+   },
+   "price_per_g": 0.658,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": [
+    "Gokou"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/kyoto-matcha-masudaen-30g",
+   "name": "Kyoto Matcha Masudaen",
+   "url": "https://nioteas.com/products/kyoto-matcha-masudaen-30g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-kyoto-matcha-masudaen-pack-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Masuda",
+    "from": "description"
+   },
+   "cultivar": {
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Kyoto"
+    ],
+    "description": [
+     "Shizuoka",
+     "Makinohara"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
+    "from": "description"
+   },
+   "price_per_g": 0.947,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/latte-grade-matcha",
+   "name": "Latte Matcha",
+   "url": "https://nioteas.com/products/latte-grade-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-premium-matcha-latte-powder-powder-prepared.webp?v=1795710078",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.188,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/latte-matcha-100g",
+   "name": "Premium Matcha Latte Powder",
+   "url": "https://nioteas.com/products/latte-matcha-100g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-premium-matcha-latte-powder-pack-powder-prepared_2557b570-56f3-4c02-8d36-00ba1c5d194b.webp?v=1795710078",
+   "seller": "nio",
+   "producer": {
+    "value": "Masuda",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Shizuoka",
+     "Makinohara"
+    ]
+   },
+   "grade": {
+    "title": [
+     "premium"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
+    "from": "description"
+   },
+   "price_per_g": 0.141,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/latte-matcha-basic-grade",
+   "name": "Latte Matcha Basic Grade",
+   "url": "https://nioteas.com/products/latte-matcha-basic-grade",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-latte-matcha-basic-grade-pack-powder-prepared.webp?v=1795718873",
+   "seller": "nio",
+   "producer": {
+    "value": "Masuda",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Shizuoka",
+     "Makinohara"
+    ]
+   },
+   "grade": {
+    "title": [
+     "latte"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
+    "from": "description"
+   },
+   "price_per_g": 0.075,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-advent-calendar",
+   "name": "Matcha Advent Calendar 2026",
+   "url": "https://nioteas.com/products/matcha-advent-calendar",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/matcha_tea_advent_calendar.webp?v=1787330390",
+   "seller": "nio",
+   "producer": {
+    "value": "Osada",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-kiwami-sakamoto",
+   "name": "Matcha Kiwami Sakamoto",
+   "url": "https://nioteas.com/products/matcha-kiwami-sakamoto",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-kiwami-sakamoto-product-leaves-brewed_0cc37804-bce2-48d7-9193-41814fff2a83.webp?v=1795710031",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.457,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-kyoto-okumidori-chanoka",
+   "name": "Matcha Kyoto Okumidori Chanoka",
+   "url": "https://nioteas.com/products/matcha-kyoto-okumidori-chanoka",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-kyoto-okumidori-chanoka.webp?v=1795718874",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Kyoto"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.946,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-masterclass",
+   "name": "Matcha Masterclass - Your Complete Guide to Matcha",
+   "url": "https://nioteas.com/products/matcha-masterclass",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/1_8859d79b-dbbc-4523-9e31-b7f3f9847ea5.png?v=1747228228",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji",
+     "Shizuoka",
+     "Kagoshima"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima",
+    "Kyoto",
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-chanoka-yabu-30g",
+   "name": "Chanoka Yabukita Matcha",
+   "url": "https://nioteas.com/products/matcha-tea-chanoka-yabu-30g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-chanoka-yabukita-matcha-tin-powder-prepared.webp?v=1795710031",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Yabukita"
+    ],
+    "description": [
+     "Yabukita"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This tin contains 30 grams of powdered tea, enough to",
+    "from": "description"
+   },
+   "price_per_g": 1.14,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Yabukita"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-henta",
+   "name": "Saemidori Matcha Henta",
+   "url": "https://nioteas.com/products/matcha-tea-henta",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-saemidori-matcha-henta-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Henta",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ],
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Saemidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Kagoshima",
+     "Kirishima"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.777,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-kakitsubata",
+   "name": "Shizuoka Matcha Kakitsubata",
+   "url": "https://nioteas.com/products/matcha-tea-kakitsubata",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-shizuoka-matcha-kakitsubata-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Osada",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Shizuoka"
+    ],
+    "description": [
+     "Shizuoka",
+     "Isagawa"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This tin contains 40 grams of powdered tea, enough to",
+    "from": "description"
+   },
+   "price_per_g": 0.471,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-nakai-superior-30g",
+   "name": "Wazuka Tea Nakai Superior",
+   "url": "https://nioteas.com/products/matcha-tea-nakai-superior-30g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-wazuka-tea-nakai-superior-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Nakai",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Wazuka"
+    ],
+    "description": [
+     "Wazuka",
+     "Kyoto"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.298,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-noike",
+   "name": "Okumidori Matcha Noike",
+   "url": "https://nioteas.com/products/matcha-tea-noike",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-okumidori-matcha-noike-pack-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Noike",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ],
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Uji",
+     "Wazuka",
+     "Ujitawara",
+     "Kyoto"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.535,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-osada-okumidori-40g",
+   "name": "Japanese Matcha Tea Osada Okumidori",
+   "url": "https://nioteas.com/products/matcha-tea-osada-okumidori-40g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-japanese-matcha-tea-osada-okumidori-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Osada",
+    "from": "description"
+   },
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Shizuoka",
+     "Isagawa"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "How Much Tea Does it Make? This tin contains 40 grams of powdered tea, enough to",
+    "from": "description"
+   },
+   "price_per_g": 0.658,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-sakamoto-sae",
+   "name": "Kagoshima Matcha Sae Sakamoto",
+   "url": "https://nioteas.com/products/matcha-tea-sakamoto-sae",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-kagoshima-matcha-sae-sakamoto-pack-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Sakamoto",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Kagoshima"
+    ],
+    "description": [
+     "Kagoshima"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.1,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-tea-washimine",
+   "name": "Washimine Ceremonial Matcha Tea",
+   "url": "https://nioteas.com/products/matcha-tea-washimine",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-washimine-ceremonial-matcha-tea-tin-powder-prepared.webp?v=1795710029",
+   "seller": "nio",
+   "producer": {
+    "value": "Nakai",
+    "from": "description"
+   },
+   "cultivar": {
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "description": [
+     "Wazuka",
+     "Kyoto"
+    ]
+   },
+   "grade": {
+    "title": [
+     "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.235,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-yame-okumidori-miyako",
+   "name": "Matcha Yame Okumidori Miyako",
+   "url": "https://nioteas.com/products/matcha-yame-okumidori-miyako",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-yame-okumidori-miyako_357a9dea-d3ee-4be3-bec0-b4e93d01b951.webp?v=1795710077",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Yame"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.608,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/matcha-zen-sakamoto",
+   "name": "Matcha Zen Sakamoto",
+   "url": "https://nioteas.com/products/matcha-zen-sakamoto",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-zen-sakamoto-product-leaves-brewed_af16bc10-be52-4d82-ae15-665e923b0754.webp?v=1795710032",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.185,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/oishi-ceremonial-matcha-saemidori",
+   "name": "Oishi Ceremonial Matcha Saemidori",
+   "url": "https://nioteas.com/products/oishi-ceremonial-matcha-saemidori",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-oishi-ceremonial-matcha-saemidori.webp?v=1795710077",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.629,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/oishi-premium-matcha-saemidori",
+   "name": "Oishi Premium Matcha Saemidori",
+   "url": "https://nioteas.com/products/oishi-premium-matcha-saemidori",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-oishi-premium-matcha-saemidori.webp?v=1795710077",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Saemidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "premium"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.629,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": [
+    "Saemidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/premium-matcha-chiran-30g",
+   "name": "Premium Matcha Chiran Green Tea",
+   "url": "https://nioteas.com/products/premium-matcha-chiran-30g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-premium-matcha-chiran-green-tea-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Nuruki",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Chiran"
+    ],
+    "description": [
+     "Chiran"
+    ]
+   },
+   "grade": {
+    "title": [
+     "premium"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.298,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/premium-matcha-masudaen-30g",
+   "name": "Masudaen Makinohara Green Tea",
+   "url": "https://nioteas.com/products/premium-matcha-masudaen-30g",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-masudaen-makinohara-green-tea-pack-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": {
+    "value": "Masuda",
+    "from": "description"
+   },
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Makinohara"
+    ],
+    "description": [
+     "Shizuoka",
+     "Makinohara"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.077,
+   "currency": "USD",
+   "prefecture": [
+    "Shizuoka"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "nio",
+   "id": "nio/uji-chanoka-okumidori-matcha",
+   "name": "Uji Matcha Chanoka Okumidori",
+   "url": "https://nioteas.com/products/uji-chanoka-okumidori-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-uji-matcha-chanoka-okumidori-tin-powder-prepared.webp?v=1795710030",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ],
+    "description": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Uji"
+    ],
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": {
+    "value": "🍵 Great Sweetness 🍵 Strong Umami Flavor 🍵 Rich Mouthfeel 🍵 Steamed Vegetable Notes",
+    "from": "description"
+   },
+   "price_per_g": 0.787,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  },
+  {
+   "shop": "nio",
+   "id": "nio/uji-okumidori-miyako",
+   "name": "Uji Okumidori Miyako",
+   "url": "https://nioteas.com/products/uji-okumidori-miyako",
+   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-uji-okumidori-miyako.webp?v=1795710077",
+   "seller": "nio",
+   "producer": null,
+   "cultivar": {
+    "title": [
+     "Okumidori"
+    ]
+   },
+   "place": {
+    "title": [
+     "Uji"
+    ]
+   },
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.532,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
+  }
+ ]
+}
