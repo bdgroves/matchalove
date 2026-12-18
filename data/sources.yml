@@ -1,6 +1,6 @@
 # The source registry. Every number in data/matcha/ cites a key from this file.
 # Same rule as HopLove: tier drives trust when sources disagree.
-#   producer > lab > literature > merchant > aggregator > tasting (ours) > unsourced
+#   government > producer > lab > literature > merchant > aggregator > tasting (ours) > unsourced
 
 nio-card-ujihikari-miyako:
   publisher: Nio Teas
@@ -22,3 +22,51 @@ nio-web:
   tier: merchant
   weight: 0.6
   note: Not read yet for this tea.
+
+# ── Shop catalogs (fetched weekly by scripts/fetch_shops.py into data/raw/) ──
+yunomi:
+  publisher: Yunomi.life
+  title: Japanese tea marketplace catalog (Shopify products.json)
+  url: https://yunomi.life/
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+  note: >
+    Sells for many family farms. Tags carry Cultivar_, Region_, Subregion_ and
+    Grade_ fields, so cultivar and origin come straight from the shop's own labels.
+
+kettl:
+  publisher: Kettl
+  title: Matcha catalog (Shopify products.json)
+  url: https://kettl.co/collections/matcha-green-tea
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+  note: Lists producer, prefecture, area, cultivar and tasting notes on each tea.
+
+nio:
+  publisher: Nio Teas
+  title: Matcha catalog (Shopify products.json)
+  url: https://nioteas.com/collections/matcha-tea
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+
+ippodo:
+  publisher: Ippodo Tea
+  title: Global shop catalog (Shopify products.json)
+  url: https://global.ippodo-tea.co.jp/
+  kind: catalog
+  tier: producer
+  weight: 0.9
+  note: Kyoto tea house that blends and mills its own matcha.
+
+# ── Reference ──
+maff-tea-stats:
+  publisher: Ministry of Agriculture, Forestry and Fisheries (Japan)
+  title: Crop statistics — tea (crude tea production by type and prefecture)
+  url: https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/
+  kind: statistics
+  tier: government
+  weight: 1.0
+  note: Tencha (the leaf ground into matcha) output by prefecture, for the map.

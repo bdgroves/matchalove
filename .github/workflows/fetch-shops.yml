@@ -1,0 +1,38 @@
+name: Fetch shop catalogs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/fetch_shops.py, .github/workflows/fetch-shops.yml]
+  schedule:
+    - cron: '17 11 * * 1'   # Mondays, 3:17 am Pacific
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-shops
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Snapshot matcha from each shop
+        run: python3 scripts/fetch_shops.py
+      - name: Build tea records
+        run: |
+          if [ -f scripts/build.py ]; then pip install pyyaml >/dev/null && python3 scripts/build.py; fi
+      - name: Commit
+        run: |
+          git config user.name "matchalove-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Shop catalogs: weekly snapshot"
+          git pull --rebase -q && git push
