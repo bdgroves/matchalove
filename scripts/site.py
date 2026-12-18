@@ -261,6 +261,9 @@ def page(teas, summary, aff, mine, geo):
     <a class="btn learn-cta" href="learn/">New to matcha? Learn the science and the perfect bowl →</a>
   </div>
 </section>
+<figure class="hero-art">
+  <img src="hero.jpg" srcset="hero-900.jpg 900w, hero.jpg 1672w" sizes="100vw" width="1672" height="771" alt="A bowl of whisked matcha, a bamboo whisk and scoop, and a stone tea mill on a wooden table, above shaded tea fields and misty hills at sunrise">
+</figure>
 
 <section id="map" class="map-sec">
   <div class="map-in">
@@ -364,6 +367,8 @@ def main():
     (DOCS / 'index.html').write_text(page(teas, summary, aff, mine, geo))
     for f in ('matchalove.css', 'matchalove.js'):
         (DOCS / f).write_text((ROOT / 'site' / f).read_text())
+    for f in ('hero.jpg', 'hero-900.jpg'):
+        (DOCS / f).write_bytes((ROOT / 'assets' / 'hero' / f).read_bytes())
     (DOCS / '.nojekyll').write_text('')
     (DOCS / 'learn').mkdir(exist_ok=True)
     (DOCS / 'learn' / 'index.html').write_text((ROOT / 'site' / 'learn.html').read_text())
