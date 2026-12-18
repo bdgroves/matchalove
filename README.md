@@ -2,6 +2,8 @@
 
 **Look at the tin. Know the tea.**
 
+### → [brooksgroves.com/matchalove](https://brooksgroves.com/matchalove/)
+
 HopLove's idea, poured into a chawan. The card says *Ujihikari Miyako, Wazuka,
 70 °C, ~68 mg caffeine, chestnut then dashi*, and you nod like you know what that
 means. This project is the place to find out: which farm, which cultivar, which
@@ -62,3 +64,10 @@ Run `python3 scripts/build.py` for the current numbers. First run, Dec 17, 2026:
 267 matcha from 4 shops, 123 with a named cultivar, 216 with a prefecture.
 Okumidori leads, then Yabukita, Saemidori and Samidori; Kyoto leads, then
 Shizuoka and Kagoshima.
+
+## The page
+
+`python3 scripts/build.py && python3 scripts/site.py` writes `docs/`, which GitHub
+Pages serves. The map is Natural Earth (public domain), drawn by
+`scripts/make_map.py`. Shop links go through `data/affiliates.yml`, empty until a
+shop approves a referral code.

@@ -1,0 +1,18 @@
+# Shop links on the site go through one place, so a referral code can be added
+# once a shop approves MatchaLove. Leave `param` empty until then: links go
+# straight to the shop with nothing added.
+#
+#   param: query string added to every product link, e.g. "ref=matchalove"
+#   program: where to apply
+yunomi:
+  param: ""
+  program: https://yunomi.life/pages/yunomi-curators
+ippodo:
+  param: ""
+  program: https://ippodotea.com/pages/affiliate-agreement
+kettl:
+  param: ""
+  program: null
+nio:
+  param: ""
+  program: null

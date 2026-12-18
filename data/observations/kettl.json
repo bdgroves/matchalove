@@ -1,7 +1,7 @@
 {
  "shop": "kettl",
  "fetched": "2026-12-18",
- "count": 52,
+ "count": 51,
  "teas": [
   {
    "shop": "kettl",
@@ -1414,34 +1414,6 @@
    "price_per_g": 1.375,
    "currency": "USD",
    "prefecture": null,
-   "cultivar_best": null
-  },
-  {
-   "shop": "kettl",
-   "id": "kettl/uji-genmaimatcha",
-   "name": "Uji Genmaimatcha",
-   "url": "https://kettl.co/products/uji-genmaimatcha",
-   "image": "https://cdn.shopify.com/s/files/1/0080/6178/0028/files/b4692da7-09d1-48db-9ff7-24449a419c49.jpg?v=1776794189",
-   "seller": "kettl",
-   "producer": null,
-   "cultivar": {},
-   "place": {
-    "title": [
-     "Uji"
-    ],
-    "description": [
-     "Uji"
-    ]
-   },
-   "grade": {},
-   "organic": null,
-   "taste": null,
-   "price_per_g": 0.15,
-   "currency": "USD",
-   "single_cultivar": false,
-   "prefecture": [
-    "Kyoto"
-   ],
    "cultivar_best": null
   },
   {

@@ -1,7 +1,7 @@
 {
  "shop": "nio",
  "fetched": "2026-12-18",
- "count": 25,
+ "count": 23,
  "teas": [
   {
    "shop": "nio",
@@ -35,7 +35,7 @@
    },
    "organic": null,
    "taste": {
-    "value": "🍵 Powerful Savory Flavor 🍵 Smooth Finish 🍵 Hint of Astringency 🍵 Light Sweetness",
+    "value": "Powerful Savory Flavor, Smooth Finish, Hint of Astringency, Light Sweetness",
     "from": "description"
    },
    "price_per_g": 0.658,
@@ -78,10 +78,7 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 0.947,
    "currency": "USD",
    "prefecture": [
@@ -143,10 +140,7 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 0.141,
    "currency": "USD",
    "prefecture": [
@@ -181,36 +175,12 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This packet contains 100 grams of powdered tea, enough",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 0.075,
    "currency": "USD",
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
-  },
-  {
-   "shop": "nio",
-   "id": "nio/matcha-advent-calendar",
-   "name": "Matcha Advent Calendar 2026",
-   "url": "https://nioteas.com/products/matcha-advent-calendar",
-   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/matcha_tea_advent_calendar.webp?v=1787330390",
-   "seller": "nio",
-   "producer": {
-    "value": "Osada",
-    "from": "description"
-   },
-   "cultivar": {},
-   "place": {},
-   "grade": {},
-   "organic": null,
-   "taste": null,
-   "price_per_g": null,
-   "currency": "USD",
-   "prefecture": null,
    "cultivar_best": null
   },
   {
@@ -271,34 +241,6 @@
   },
   {
    "shop": "nio",
-   "id": "nio/matcha-masterclass",
-   "name": "Matcha Masterclass - Your Complete Guide to Matcha",
-   "url": "https://nioteas.com/products/matcha-masterclass",
-   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/1_8859d79b-dbbc-4523-9e31-b7f3f9847ea5.png?v=1747228228",
-   "seller": "nio",
-   "producer": null,
-   "cultivar": {},
-   "place": {
-    "description": [
-     "Uji",
-     "Shizuoka",
-     "Kagoshima"
-    ]
-   },
-   "grade": {},
-   "organic": null,
-   "taste": null,
-   "price_per_g": null,
-   "currency": "USD",
-   "prefecture": [
-    "Kagoshima",
-    "Kyoto",
-    "Shizuoka"
-   ],
-   "cultivar_best": null
-  },
-  {
-   "shop": "nio",
    "id": "nio/matcha-tea-chanoka-yabu-30g",
    "name": "Chanoka Yabukita Matcha",
    "url": "https://nioteas.com/products/matcha-tea-chanoka-yabu-30g",
@@ -324,10 +266,7 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This tin contains 30 grams of powdered tea, enough to",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 1.14,
    "currency": "USD",
    "prefecture": [
@@ -407,10 +346,7 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This tin contains 40 grams of powdered tea, enough to",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 0.471,
    "currency": "USD",
    "prefecture": [
@@ -524,10 +460,7 @@
     ]
    },
    "organic": null,
-   "taste": {
-    "value": "How Much Tea Does it Make? This tin contains 40 grams of powdered tea, enough to",
-    "from": "description"
-   },
+   "taste": null,
    "price_per_g": 0.658,
    "currency": "USD",
    "prefecture": [
@@ -833,7 +766,7 @@
    },
    "organic": null,
    "taste": {
-    "value": "🍵 Great Sweetness 🍵 Strong Umami Flavor 🍵 Rich Mouthfeel 🍵 Steamed Vegetable Notes",
+    "value": "Great Sweetness, Strong Umami Flavor, Rich Mouthfeel, Steamed Vegetable Notes",
     "from": "description"
    },
    "price_per_g": 0.787,

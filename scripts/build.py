@@ -15,12 +15,24 @@ RAW, OUT = ROOT / 'data' / 'raw', ROOT / 'data' / 'observations'
 
 # Not a single matcha: classes, sets, samplers, gifts, leaf teas with a dusting of matcha.
 SKIP = re.compile(r'\b(class|set|sets|sampler|samplers|journey|bundle|gift|assortment|comparison|'
-                  r'shincha|subscription|variety pack|collection|tasting flight|\d+\s*types)\b', re.I)
+                  r'shincha|subscription|variety pack|collection|tasting flight|advent|calendar|masterclass|guide|course|genmai\w*|\d+\s*types)\b', re.I)
 # Matcha in something else, or matcha with something added: not the tea itself.
 NOT_PLAIN = re.compile(r'\b(sweet|sweetened|unsweetened|flavou?red|yuzu|sakura|apple|mango|strawberry|peach|'
                        r'lemon|ginger|mint|vanilla|yokan|soba|chasoba|noodles?|salt|kuromame|jelly|'
                        r'chocolate|cookies?|candy|sugar|milk|sieve|strainer|kaishi|paper|whisk|chasen|'
-                       r'bowl|chawan|scoop|chashaku|caddy|canister|tin only|cloth|fukusa)\b', re.I)
+                       r'bowl|chawan|scoop|chashaku|caddy|canister|tin only|cloth|fukusa|natsume|container|'
+                       r'gusset|foil|mugs?|essay|tableware|fukamushicha|stem tea|shiraore|kombu|konbu|kelp|'
+                       r'ume|soup|decaf\w*)\b', re.I)
+
+def is_tea(shop, p):
+    """Yunomi's catalog also sells packaging, teaware, books and snacks: keep its
+    green-tea types, and outside the plain Matcha type only what says matcha or tencha."""
+    if shop != 'yunomi':
+        return True
+    pt = p.get('product_type') or ''
+    if pt == 'Green Tea - Matcha':
+        return True
+    return pt in ('Green Tea', 'Green Tea - Powder') and bool(re.search(r'matcha|tencha', p['title'], re.I))
 CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD'}
 # When the same field is named in several places, the best one wins for the
 # headline value. All of them stay in the record.
@@ -166,10 +178,11 @@ def obs(shop, url, p):
     # taste, in the shop's words (short)
     m = (re.search(r'How does it taste\?\s*(.+?)(?:How/when|$)', body) or
          re.search(r'What does the [\w\s]+? Taste Like\s*(.+?)(?:How Much|Meet the|$)', body, re.I) or
-         re.search(r'\bNotes?\s*[:\-]?\s*([A-Z][^.]{3,80})', body))
+         (re.search(r'\bNotes?\s*[:\-]?\s*([A-Z][^.]{3,80})', body) if shop == 'kettl' else None))
     flav = tagmap.get('flavors', [])
     if m:
-        o['taste'] = {'value': m.group(1).strip()[:240], 'from': 'description'}
+        v = re.sub(r'\s*🍵\s*', ', ', m.group(1)).strip(' ,')      # Nio lists notes as 🍵 bullets
+        o['taste'] = {'value': v[:240], 'from': 'description'}
     elif flav:
         o['taste'] = {'value': ', '.join(flav), 'from': 'tag'}
     o['cultivar_best'] = best(o['cultivar'], CULTIVAR_RANK) or None
@@ -186,7 +199,7 @@ def main():
     for f in sorted(RAW.glob('*.json')):
         d = json.loads(f.read_text())
         rows = [obs(d['shop'], d['url'], p) for p in d['products']
-                if not SKIP.search(p['title']) and not NOT_PLAIN.search(p['title'])]
+                if is_tea(d['shop'], p) and not SKIP.search(p['title']) and not NOT_PLAIN.search(p['title'])]
         (OUT / f.name).write_text(json.dumps({'shop': d['shop'], 'fetched': d['fetched'],
                                               'count': len(rows), 'teas': rows},
                                              indent=1, ensure_ascii=False) + '\n')
