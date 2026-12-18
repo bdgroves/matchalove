@@ -234,4 +234,4 @@ main > section { padding: 3.5rem 0 1rem; }
 .sources ol { font-size: .8rem; color: var(--ink-soft); padding-left: 1.4rem; }
 .sources li { margin: .35rem 0; }
 .sources li:target { background: #eef3dc; }
-.learn-cta { display: inline-block; margin-top: 1.4rem; }
+.learn-cta { display: inline-block; margin-top: 1.4rem; white-space: normal; max-width: 100%; text-align: center; line-height: 1.4; }
