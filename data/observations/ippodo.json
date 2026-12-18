@@ -1,0 +1,523 @@
+{
+ "shop": "ippodo",
+ "fetched": "2026-12-18",
+ "count": 20,
+ "teas": [
+  {
+   "shop": "ippodo",
+   "id": "ippodo/ikuyo-100",
+   "name": "Ikuyo Matcha (100g Bag)",
+   "url": "https://ippodotea.com/products/ikuyo-100",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-100-holiday.jpg?v=1796915141",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.81,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/ikuyo-20",
+   "name": "Ikuyo Matcha (20g Box)",
+   "url": "https://ippodotea.com/products/ikuyo-20",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-20-holiday.jpg?v=1796915131",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.85,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/kan-20",
+   "name": "Kan Matcha (20g Box)",
+   "url": "https://ippodotea.com/products/kan-20",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kan-20-holiday.jpg?v=1796915122",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.1,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/kanza",
+   "name": "Kanza Matcha (20g Can)",
+   "url": "https://ippodotea.com/products/kanza",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kanza-holiday.jpg?v=1796915052",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 5.2,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/kuon-eternity",
+   "name": "Kuon (Eternity) (20g Can)",
+   "url": "https://ippodotea.com/products/kuon-eternity",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kuon-eternity-holiday.jpg?v=1796915061",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 3.2,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/matcha-to-go-packets",
+   "name": "Matcha To-Go Packets (10 × 2g)",
+   "url": "https://ippodotea.com/products/matcha-to-go-packets",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-to-go-packets-holiday.jpg?v=1796915158",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/new-years-matcha-2027-matsu-no-kotobuki-20g-box",
+   "name": "Matsu - New Year's Matcha 2027 (20g Box)",
+   "url": "https://ippodotea.com/products/new-years-matcha-2027-matsu-no-kotobuki-20g-box",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-matsu-no-kotobuki-20g-box-holiday.jpg?v=1796915358",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.4,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/new-years-matcha-2027-shokei-20g-box",
+   "name": "Shokei - New Year's Matcha 2027 (20g Box)",
+   "url": "https://ippodotea.com/products/new-years-matcha-2027-shokei-20g-box",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-shokei-20g-box-holiday.jpg?v=1796915384",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.8,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/nodoka-special-spring-matcha",
+   "name": "Nodoka (20g Box)",
+   "url": "https://ippodotea.com/products/nodoka-special-spring-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-nodoka-special-spring-matcha-holiday.jpg?v=1796915033",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.4,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/organic-matcha",
+   "name": "Organic Matcha (20g Can)",
+   "url": "https://ippodotea.com/products/organic-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-organic-matcha.png?v=1649205039",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": 1.0,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/premium-organic-matcha",
+   "name": "Premium Organic Matcha (20g Can)",
+   "url": "https://ippodotea.com/products/premium-organic-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-organic-matcha-premium.png?v=1649205018",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "premium"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": 2.0,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/premium-select-matcha",
+   "name": "Premium Select Matcha (20g Can)",
+   "url": "https://ippodotea.com/products/premium-select-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-premium-select-matcha.png?v=1618450578",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Kyoto"
+    ]
+   },
+   "grade": {
+    "title": [
+     "premium"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.65,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/sayaka-100g",
+   "name": "Sayaka Matcha (100g Bag)",
+   "url": "https://ippodotea.com/products/sayaka-100g",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-100g-holiday.jpg?v=1796915106",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.19,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/sayaka-40g-bag",
+   "name": "Sayaka Matcha (40g Bag)",
+   "url": "https://ippodotea.com/products/sayaka-40g-bag",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-40g-bag-holiday.jpg?v=1796915098",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.225,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/sayaka-no-mukashi",
+   "name": "Sayaka Matcha (40g Can)",
+   "url": "https://ippodotea.com/products/sayaka-no-mukashi",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-no-mukashi-holiday.jpg?v=1796915087",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.25,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/seiun",
+   "name": "Seiun Matcha (40g Can)",
+   "url": "https://ippodotea.com/products/seiun",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-seiun-holiday.jpg?v=1796915043",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.675,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/tsukikage-special-autumn-matcha",
+   "name": "Tsukikage Matcha (20g Box)",
+   "url": "https://ippodotea.com/products/tsukikage-special-autumn-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-tsukikage-special-autumn-matcha-holiday.jpg?v=1796914989",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 1.4,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/ummon-40g-bag",
+   "name": "Ummon Matcha (40g Bag)",
+   "url": "https://ippodotea.com/products/ummon-40g-bag",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-40g-bag-holiday.jpg?v=1796915078",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.025,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/ummon-no-mukashi-40g",
+   "name": "Ummon Matcha (40g Can)",
+   "url": "https://ippodotea.com/products/ummon-no-mukashi-40g",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-no-mukashi-40g-holiday.jpg?v=1796915070",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 2.05,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  },
+  {
+   "shop": "ippodo",
+   "id": "ippodo/wakaki-20g-box",
+   "name": "Wakaki Matcha (20g Box)",
+   "url": "https://ippodotea.com/products/wakaki-20g-box",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-wakaki-20g-box-holiday.jpg?v=1796915150",
+   "seller": "ippodo",
+   "producer": {
+    "value": "Ippodo",
+    "from": "seller"
+   },
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.55,
+   "currency": "USD",
+   "prefecture": null,
+   "cultivar_best": null
+  }
+ ]
+}

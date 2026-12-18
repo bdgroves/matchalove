@@ -1,0 +1,1000 @@
+{
+ "shop": "ippodo",
+ "url": "https://ippodotea.com",
+ "note": "Ippodo Tea (USA & Canada), Kyoto tea house since 1717; ships from the US",
+ "fetched": "2026-12-18",
+ "count": 28,
+ "products": [
+  {
+   "handle": "bundle-first-foray",
+   "title": "First Foray Bundle",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Gifts",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterLimited",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "layoutMatchaFullLeftCenter",
+    "layoutTeabagsFullLeftCenter",
+    "searchGift",
+    "searchPowder",
+    "showGift",
+    "showMatcha",
+    "showTeabags"
+   ],
+   "body_html": "<p>Take your first step, and discover your favorite with this bundle of every main type of Japanese tea.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "27.00",
+     "grams": 156,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-bundle-first-foray-holiday.jpg?v=1796915350"
+  },
+  {
+   "handle": "bundle-sayaka-refill",
+   "title": "Sayaka + Refill Bundle",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Gifts",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterLimited",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "searchGift",
+    "searchPowder",
+    "showGift",
+    "showMatcha"
+   ],
+   "body_html": "<p>A special bundle with our most popular matcha blend and a bag to replenish with: enough to enjoy throughout the holidays.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "90.00",
+     "grams": 156,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-bundle-sayaka-refill-holiday-navy.jpg?v=1796934703"
+  },
+  {
+   "handle": "ikuyo-100",
+   "title": "Ikuyo Matcha (100g Bag)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseGift",
+    "filterUseIced",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "81.00",
+     "grams": 109,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-100-holiday.jpg?v=1796915141"
+  },
+  {
+   "handle": "ikuyo-20",
+   "title": "Ikuyo Matcha (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "Balanced-2",
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseGift",
+    "filterUseIced",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "17.00",
+     "grams": 41,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-20-holiday.jpg?v=1796915131"
+  },
+  {
+   "handle": "kan-20",
+   "title": "Kan Matcha (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Medium-bodied, Kan has a balanced character. Its plentiful sweetness and umami richness are paralleled by slight refreshing bitterness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "22.00",
+     "grams": 41,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kan-20-holiday.jpg?v=1796915122"
+  },
+  {
+   "handle": "kanza",
+   "title": "Kanza Matcha (20g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterFlavorSuperRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Kanza is the highest-ranking matcha in our lineup. Its beautifully strong fragrance, unwavering umami, clean aftertaste, and silky character are unparalleled in our collection.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "104.00",
+     "grams": 53,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kanza-holiday.jpg?v=1796915052"
+  },
+  {
+   "handle": "kuon-eternity",
+   "title": "Kuon (Eternity) (20g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterFlavorSuperRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Kuon has a vivid green color, a long aftertaste, and rich umami - hallmarks of a high-class matcha. It stands out for its wonderfully bright fragrance.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "64.00",
+     "grams": 53,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kuon-eternity-holiday.jpg?v=1796915061"
+  },
+  {
+   "handle": "matcha-box-set-2026-basic",
+   "title": "Matcha Box Set 2026 – Basic",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Gifts",
+   "tags": [
+    "autoSetPreorder",
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterLimited",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "searchGift",
+    "searchPowder",
+    "showGift",
+    "showMatcha"
+   ],
+   "body_html": "<p>A limited release for the 2026 holidays. Matcha-making essentials bundled with a lacquer box.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "183.00",
+     "grams": 697,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-box-set-2026-basic-4.png?v=1793649453"
+  },
+  {
+   "handle": "matcha-latte-bundle",
+   "title": "Matcha Latte Bundle",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Gifts",
+   "tags": [
+    "autoSetPreorder",
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterLimited",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "searchGift",
+    "searchPowder",
+    "showGift",
+    "showMatcha"
+   ],
+   "body_html": "<p class=\"p1\">A special bundle of two matcha blends, ideal for making matcha lattes. Compare refreshing Wakaki with our fall-exclusive Tsukikage.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.00",
+     "grams": 60,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-latte-bundle-holiday.jpg?v=1796915333"
+  },
+  {
+   "handle": "matcha-to-go-packets",
+   "title": "Matcha To-Go Packets (10 × 2g)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterUseAll",
+    "filterUseGift",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "searchPowder"
+   ],
+   "body_html": "<p>Filled with pure, authentic matcha, these packets make preparing matcha simple, wherever and whenever.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "23.00",
+     "grams": 23,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-to-go-packets-holiday.jpg?v=1796915158"
+  },
+  {
+   "handle": "new-years-matcha-2027-matsu-no-kotobuki-20g-box",
+   "title": "Matsu - New Year's Matcha 2027 (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forceDate:2026-11-27",
+    "searchPowder"
+   ],
+   "body_html": "<p class=\"p1\">A continuation of previous years’ blends. Rich, with dark-chocolate elegance.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "48.00",
+     "grams": 27,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-matsu-no-kotobuki-20g-box-holiday.jpg?v=1796915358"
+  },
+  {
+   "handle": "new-years-matcha-2027-shokei-20g-box",
+   "title": "Shokei - New Year's Matcha 2027 (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "searchPowder"
+   ],
+   "body_html": "<p class=\"p1\">A new blend for 2027. Medium-bodied, with clean, fresh astringency.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "36.00",
+     "grams": 30,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-shokei-20g-box-holiday.jpg?v=1796915384"
+  },
+  {
+   "handle": "nodoka-special-spring-matcha",
+   "title": "Nodoka (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "hideCollection",
+    "searchPowder"
+   ],
+   "body_html": "<p>Available only in spring, Nodoka has a pleasant balance of umami and subtle sharpness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.00",
+     "grams": 35,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-nodoka-special-spring-matcha-holiday.jpg?v=1796915033"
+  },
+  {
+   "handle": "organic-matcha",
+   "title": "Organic Matcha (20g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorLight",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeOrganic",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "Hide",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Our organic matcha has a green, snappy character with more astringency than sweetness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "20.00",
+     "grams": 51,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-organic-matcha.png?v=1649205039"
+  },
+  {
+   "handle": "premium-organic-matcha",
+   "title": "Premium Organic Matcha (20g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterFlavorSuperRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeOrganic",
+    "filterUseAll",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "Hide",
+    "MCF",
+    "searchPowder",
+    "showGift"
+   ],
+   "body_html": "<p>Our higher-grade organic matcha blend with a balance of sweet undertones and astringency.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "40.00",
+     "grams": 53,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-organic-matcha-premium.png?v=1649205018"
+  },
+  {
+   "handle": "premium-select-matcha",
+   "title": "Premium Select Matcha (20g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterFlavorSuperRich",
+    "filterSize20g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseCold",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "Hide",
+    "oosSeasonal",
+    "searchPowder"
+   ],
+   "body_html": "<p>This matcha is our exclusive blend from the most prestigious farms in Kyoto. It offers high-class richness, delicate sweetness, and unique tasting notes each year.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "53.00",
+     "grams": 53,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/products/ippodo-tea-premium-select-matcha.png?v=1618450578"
+  },
+  {
+   "handle": "sayaka-100g",
+   "title": "Sayaka Matcha (100g Bag)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "searchPowder"
+   ],
+   "body_html": "<p>Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category. Its sweetness and umami are accompanied by a hint of bitterness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "119.00",
+     "grams": 109,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-100g-holiday.jpg?v=1796915106"
+  },
+  {
+   "handle": "sayaka-40g-bag",
+   "title": "Sayaka Matcha (40g Bag)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseGift",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder",
+    "showGift"
+   ],
+   "body_html": "<p>Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category. Its sweetness and umami are accompanied by a hint of bitterness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "49.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-40g-bag-holiday.jpg?v=1796915098"
+  },
+  {
+   "handle": "sayaka-no-mukashi",
+   "title": "Sayaka Matcha (40g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseGift",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder",
+    "showGift"
+   ],
+   "body_html": "<p>Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category. Its sweetness and umami are accompanied by a hint of bitterness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "50.00",
+     "grams": 77,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-no-mukashi-holiday.jpg?v=1796915087"
+  },
+  {
+   "handle": "seiun",
+   "title": "Seiun Matcha (40g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "pauseNotify",
+    "searchPowder"
+   ],
+   "body_html": "<p>Seiun places firmly in our rich category. Its lingering finish and full umami character make it a wise choice for fans of a reflective, satisfying matcha teatime.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "67.00",
+     "grams": 78,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-seiun-holiday.jpg?v=1796915043"
+  },
+  {
+   "handle": "tea-strainer-chakoshi",
+   "title": "Tea Strainer (Chakoshi)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Utensils",
+   "tags": [
+    "filterFlavorAll",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaUtensils",
+    "filterTypeAll",
+    "filterTypeSifting",
+    "filterUseAll",
+    "filterUseBowlSpout",
+    "filterUseBowlUsucha",
+    "filterUseChakoshi",
+    "filterUseMatcha",
+    "flow-title-metafield-synced"
+   ],
+   "body_html": "<p>The Ippodo Tea Strainer is a high quality item, complete with receiving bowl. The handle of this fine stainless steel strainer and the bottom of the receiving bowl are decorated with Ippodo's seal.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "32.00",
+     "grams": 85,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-tea-strainer-chakoshi-holiday.jpg?v=1796915496"
+  },
+  {
+   "handle": "tsukikage-special-autumn-matcha",
+   "title": "Tsukikage Matcha (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseKoicha",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "layoutFullLeftCenter",
+    "oosSeasonal",
+    "saleEnd:2026-12-18",
+    "searchPowder"
+   ],
+   "body_html": "<p>Available only in the fall, Tsukikage has a pleasant balance of umami and subtle sharpness.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.00",
+     "grams": 32,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-tsukikage-special-autumn-matcha-holiday.jpg?v=1796914989"
+  },
+  {
+   "handle": "uji-shimizu-400g-bag",
+   "title": "Uji‑Shimizu Sweetened Matcha (400g Bag)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorLight",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeSweetened",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseSweetened",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder",
+    "showMatcha"
+   ],
+   "body_html": "<p>Uji-shimizu is our original instant blend of matcha and sugar. It’s tasty whether made cold with ice, hot in a mug, or mixed with yogurt and granola at breakfast.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.00",
+     "grams": 454,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-uji-shimizu-400g-bag-holiday.jpg?v=1796915026"
+  },
+  {
+   "handle": "uji-shimizu-sticks",
+   "title": "Uji‑Shimizu Sweetened Matcha (12 Sticks)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorLight",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeSweetened",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseSweetened",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder",
+    "showMatcha",
+    "Sticks"
+   ],
+   "body_html": "<p>Uji-shimizu is our original instant blend of matcha and sugar. It’s tasty whether made cold with ice, hot in a mug, or mixed with yogurt and granola at breakfast.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "20.00",
+     "grams": 205,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-uji-shimizu-sticks-holiday.jpg?v=1796915167"
+  },
+  {
+   "handle": "ummon-40g-bag",
+   "title": "Ummon Matcha (40g Bag)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterFlavorSuperRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Ummon has a powerful umami, deep emerald green color, and sweet aroma. This matcha is a treat to be savored.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "81.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-40g-bag-holiday.jpg?v=1796915078"
+  },
+  {
+   "handle": "ummon-no-mukashi-40g",
+   "title": "Ummon Matcha (40g Can)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorRich",
+    "filterFlavorSuperRich",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseIced",
+    "filterUseKoicha",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Ummon has a powerful umami, deep emerald green color, and sweet aroma. This matcha is a treat to be savored.<span></span></p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "82.00",
+     "grams": 77,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-no-mukashi-40g-holiday.jpg?v=1796915070"
+  },
+  {
+   "handle": "wakaki-20g-box",
+   "title": "Wakaki Matcha (20g Box)",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Matcha",
+   "tags": [
+    "filterFlavorAll",
+    "filterFlavorLight",
+    "filterSize40g",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterUseAll",
+    "filterUseBaking",
+    "filterUseGift",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "layoutFullLeftCenter",
+    "MCF",
+    "searchPowder"
+   ],
+   "body_html": "<p>Wakaki is a matcha with a short finish, pointed astringency, and just a hint of sweetness. This matcha’s character leaves the mouth feeling refreshed.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "11.00",
+     "grams": 50,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-wakaki-20g-box-holiday.jpg?v=1796915150"
+  },
+  {
+   "handle": "winter-calm-bundle",
+   "title": "Winter Calm Matcha Bundle",
+   "vendor": "IPPODO TEA CO., LTD.",
+   "product_type": "Gifts",
+   "tags": [
+    "autoSetPreorder",
+    "filterFlavorAll",
+    "filterFlavorBalanced",
+    "filterLimited",
+    "filterSizeAll",
+    "filterTeaAll",
+    "filterTeaMatcha",
+    "filterTypeAll",
+    "filterTypeClassic",
+    "filterTypeLimited",
+    "filterUseAll",
+    "filterUseLatte",
+    "filterUseUsucha",
+    "flow-title-metafield-synced",
+    "forcePreorder",
+    "searchGift",
+    "searchPowder",
+    "showGift",
+    "showMatcha"
+   ],
+   "body_html": "<p class=\"p1\">A special bundle of two popular matcha blends. Compare and contrast balanced Kan with rich, smooth Seiun.</p>",
+   "updated_at": "2026-12-17T22:45:10-05:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "80.00",
+     "grams": 108,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-winter-calm-bundle-holiday.jpg?v=1796915316"
+  }
+ ]
+}

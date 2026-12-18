@@ -1,5 +1,5 @@
 {
- "teas": 267,
+ "teas": 270,
  "shops": [
   "ippodo",
   "kettl",
@@ -52,7 +52,7 @@
  },
  "by_prefecture": {
   "Kyoto": 101,
-  "(not stated)": 51,
+  "(not stated)": 54,
   "Shizuoka": 38,
   "Kagoshima": 36,
   "Fukuoka": 20,
@@ -67,9 +67,9 @@
   "Saitama": 1
  },
  "by_grade": {
-  "ceremonial": 138,
-  "(not stated)": 96,
-  "premium": 28,
+  "ceremonial": 143,
+  "(not stated)": 94,
+  "premium": 30,
   "latte": 17,
   "culinary": 4,
   "competition": 3
