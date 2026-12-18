@@ -1,4 +1,4 @@
-# Matcha (working name) 🍵
+# MatchaLove 🍵❤️
 
 **Look at the tin. Know the tea.**
 
