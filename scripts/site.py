@@ -244,7 +244,7 @@ def page(teas, summary, aff, mine, geo):
 <body>
 <header class="top">
   <a class="home" href="https://brooksgroves.com/">Brooks Groves</a>
-  <nav><a href="#map">Map</a><a href="#cultivars">Cultivars</a><a href="#teas">Every tea</a><a href="#cupboard">Cupboard</a><a href="#about">About</a></nav>
+  <nav><a href="#map">Map</a><a href="#cultivars">Cultivars</a><a href="#teas">Every tea</a><a href="learn/">Learn</a><a href="#cupboard">Cupboard</a><a href="#about">About</a></nav>
 </header>
 
 <section class="hero">
@@ -258,6 +258,7 @@ def page(teas, summary, aff, mine, geo):
       <li><b>{n_cult}</b><span>cultivars</span></li>
       <li><b>{n_pref}</b><span>prefectures</span></li>
     </ul>
+    <a class="btn learn-cta" href="learn/">New to matcha? Learn the science and the perfect bowl →</a>
   </div>
 </section>
 
@@ -364,6 +365,8 @@ def main():
     for f in ('matchalove.css', 'matchalove.js'):
         (DOCS / f).write_text((ROOT / 'site' / f).read_text())
     (DOCS / '.nojekyll').write_text('')
+    (DOCS / 'learn').mkdir(exist_ok=True)
+    (DOCS / 'learn' / 'index.html').write_text((ROOT / 'site' / 'learn.html').read_text())
     print(f"docs/index.html: {len(teas)} teas")
 
 
