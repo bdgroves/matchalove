@@ -1,0 +1,51 @@
+slug: nio-ujihikari-miyako
+name: Ujihikari Miyako
+sold_as: Matcha Kyoto Ujihikari Miyako
+seller: nio-teas
+producer: ujihikari            # the card says "cultivated in Kyoto from Ujihikari"
+type: matcha
+grade: null                    # the card doesn't say (ceremonial / premium / culinary)
+cultivar: null                 # not on the card: look for it on nioteas.com
+
+origin:
+  country: JP
+  prefecture: Kyoto
+  place: wazuka                # pin on the card: "Wazuka, Kyoto, Japan"
+  refs: [nio-card-ujihikari-miyako]
+
+prepare:
+  observations:
+    - { source: nio-card-ujihikari-miyako, powder_g: 2, water_ml: 80, water_c: 70, water_f: 160, method: whisk }
+
+caffeine:
+  unit: mg_per_serving
+  observations:
+    - { source: nio-card-ujihikari-miyako, value: 68, approx: true, serving_g: 2, dots: 3, of: 5 }
+
+# Nio's six bars, read off the card to the nearest fifth (1 = low, 5 = high).
+taste:
+  scale: { low: 1, high: 5 }
+  observations:
+    - source: nio-card-ujihikari-miyako
+      sweetness: 1
+      dryness: 4
+      umami: 2
+      thickness: 3
+      acidity: 3
+      vegetal: 4
+
+aroma:
+  summary: >
+    Starts with a light, sweet chestnut aroma that turns into a strong, deep
+    umami with notes of dashi broth (Nio's tasting note).
+  tags: [chestnut, umami, dashi, savory]
+  refs: [nio-card-ujihikari-miyako]
+
+meta:
+  status: draft
+  verification: single-source
+  last_reviewed: '2026-12-17'
+  notes: >
+    A first disagreement already, inside one card: the tasting note says
+    "strong deep umami", but the umami bar sits at 2 of 5. HopLove's rule
+    holds here too: keep both, average neither.

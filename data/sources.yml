@@ -1,0 +1,24 @@
+# The source registry. Every number in data/matcha/ cites a key from this file.
+# Same rule as HopLove: tier drives trust when sources disagree.
+#   producer > lab > literature > merchant > aggregator > tasting (ours) > unsourced
+
+nio-card-ujihikari-miyako:
+  publisher: Nio Teas
+  title: Matcha Kyoto Ujihikari Miyako — 2 g sample card
+  kind: package
+  tier: merchant
+  weight: 0.6
+  file: assets/cards/nio-ujihikari-miyako.jpg
+  seen: '2026-12-17'
+  note: >
+    Photo of the printed card. Nio draws six taste bars with no numbers;
+    we read each bar to the nearest fifth.
+
+nio-web:
+  publisher: Nio Teas
+  title: Product pages (nioteas.com)
+  url: https://nioteas.com/collections/matcha-tea
+  kind: web
+  tier: merchant
+  weight: 0.6
+  note: Not read yet for this tea.
