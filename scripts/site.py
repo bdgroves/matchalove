@@ -233,7 +233,7 @@ def page(teas, summary, aff, mine, geo):
 <meta property="og:title" content="MatchaLove 🍵❤️">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="https://brooksgroves.com/matchalove/">
-<meta property="og:image" content="https://brooksgroves.com/matchalove/og.png">
+<meta property="og:image" content="https://brooksgroves.com/matchalove/og-2.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍵</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
