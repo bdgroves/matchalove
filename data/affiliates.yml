@@ -21,6 +21,14 @@ nio:
   param: ""
   program: null
   terms: "No public program found; ask (info@nioteas.com)."
+mizuba:
+  param: ""
+  program: null
+  terms: "No public program found (site lists wholesale and contact only, Dec 20, 2026); asked."
+naoki:
+  param: ""
+  program: null
+  terms: "No public program found (site lists B2B and contact only, Dec 20, 2026); asked."
 # Amazon Associates: once `tag` holds a tracking ID (e.g. matchalove-20), each tea page adds an
 # "Also look on Amazon" search link, and the Amazon line joins the disclosure. Amazon reviews an
 # account after its first three qualifying sales, which must come within 180 days.

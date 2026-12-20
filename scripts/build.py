@@ -28,13 +28,16 @@ NOT_PLAIN = re.compile(r'\b(sweet|sweetened|unsweetened|flavou?red|yuzu|sakura|a
 def is_tea(shop, p):
     """Yunomi's catalog also sells packaging, teaware, books and snacks: keep its
     green-tea types, and outside the plain Matcha type only what says matcha or tencha."""
+    if shop in ('mizuba', 'naoki'):
+        # their catalogs also carry wholesale bags, multipacks and pre-order listings of teas sold singly
+        return not re.search(r'\b(wholesale|trio|multipack|\d+\s*-?\s*pack|early access|kilogram|1\s*kg)\b', p['title'], re.I)
     if shop != 'yunomi':
         return True
     pt = p.get('product_type') or ''
     if pt == 'Green Tea - Matcha':
         return True
     return pt in ('Green Tea', 'Green Tea - Powder') and bool(re.search(r'matcha|tencha', p['title'], re.I))
-CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD'}
+CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD', 'mizuba': 'USD', 'naoki': 'USD'}
 # When the same field is named in several places, the best one wins for the
 # headline value. All of them stay in the record.
 # For cultivar the title wins over the tag: a shop's title names the tea it

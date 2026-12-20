@@ -248,3 +248,21 @@ yunomi-cultivar-list:
   kind: web
   tier: merchant
   weight: 0.6
+
+mizuba:
+  publisher: Mizuba Tea Co.
+  title: Shop catalog (Shopify products.json)
+  url: https://mizubatea.com/
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+  note: US importer of Uji and Yame matcha; names the farmer and cultivar on its single-cultivar teas.
+
+naoki:
+  publisher: Naoki Matcha
+  title: Shop catalog (Shopify products.json)
+  url: https://naokimatcha.com/
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+  note: US importer of matcha from several Japanese regions.

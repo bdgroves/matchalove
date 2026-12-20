@@ -12,7 +12,7 @@ import taste as T
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
 AFF = {}
 
 
@@ -317,6 +317,7 @@ def index_page(cults, stats_by, overall, n_all):
 
 def taste_page(n_rows, n_desc):
     up = '../'
+    shop_opts = ''.join(f'<option value="{k}">{esc(v)}</option>' for k, v in sorted(SHOP_NAMES.items(), key=lambda kv: kv[1]))
     dials = ''
     for a, label, blurb in T.AXES:
         opts = ''.join(f'<label><input type="radio" name="d-{a}" value="{v}"{" checked" if v == "" else ""}><span>{t}</span></label>'
@@ -351,7 +352,7 @@ def taste_page(n_rows, n_desc):
 <section class="lesson">
   <h2>Your matches</h2>
   <div class="finder-opts"><label><input type="checkbox" id="opt-cult"> Include teas without tasting notes, using their cultivar&rsquo;s profile</label>
-    <label>Shop <select id="opt-shop"><option value="">Any</option><option value="yunomi">Yunomi</option><option value="kettl">Kettl</option><option value="nio">Nio Teas</option><option value="ippodo">Ippodo</option></select></label></div>
+    <label>Shop <select id="opt-shop"><option value="">Any</option>{shop_opts}</select></label></div>
   <p id="match-count" class="count" aria-live="polite"></p>
   <ol id="matches" class="matches"></ol>
   {disclosure()}

@@ -13,7 +13,7 @@ import pages
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
 
 # Tea towns pinned on the map (lon, lat). Labels only: the shading is the data.
 # (label, lon, lat, label dx, label dy): offsets keep the Kyoto-to-Aichi cluster apart.
@@ -159,6 +159,11 @@ def page(teas, summary, aff, mine, geo):
     n_cult = len(cultivars)
     n_pref = len(by_pref)
     fetched = max(json.loads(f.read_text())['fetched'] for f in (DATA / 'observations').glob('*.json'))
+    import fetch_shops
+    words = {4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight'}
+    shop_count = words.get(len(fetch_shops.SHOPS), str(len(fetch_shops.SHOPS)))
+    links = [f'<a href="{base}/" rel="noopener">{SHOP_NAMES[k]}</a>' for k, (base, _) in fetch_shops.SHOPS.items()]
+    shop_list = ', '.join(links[:-1]) + ' and ' + links[-1]
 
     # top cultivars per prefecture for the tooltips
     pref_cult = {}
@@ -344,7 +349,7 @@ def page(teas, summary, aff, mine, geo):
 
 <section id="about" class="about">
   <h2>How it works</h2>
-  <p>Every Monday a robot reads the public catalogs of four shops that sell matcha from named farms: <a href="https://yunomi.life/" rel="noopener">Yunomi</a>, <a href="https://kettl.co/" rel="noopener">Kettl</a>, <a href="https://nioteas.com/" rel="noopener">Nio Teas</a> and <a href="https://ippodotea.com/" rel="noopener">Ippodo</a>. It keeps the matcha, leaves out the whisks, gift sets and flavored blends, and records where each fact came from: the shop's tag, its title or its description. Last read {esc(fetched)}.</p>
+  <p>Every Monday a robot reads the public catalogs of {shop_count} shops that sell matcha from named farms: {shop_list}. It keeps the matcha, leaves out the whisks, gift sets and flavored blends, and records where each fact came from: the shop's tag, its title or its description. Last read {esc(fetched)}.</p>
   <p>Prices are per 30 g tin, in the shop's own currency (Yunomi sells in yen). Taste notes are the shop's words, not ours.</p>
   <p class="disclose">MatchaLove may earn a small commission if you buy through some shop links, once a shop approves it. That never changes which teas are listed or what they say.</p>
   <p>Data is <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, code is MIT, and it's all on <a href="https://github.com/bdgroves/matchalove" rel="noopener">GitHub</a>. Map: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>. A sibling of <a href="https://brooksgroves.com/hoplove/">HopLove 🍺❤️</a>.</p>
