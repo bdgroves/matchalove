@@ -1,0 +1,1011 @@
+{
+ "shop": "mizuba",
+ "url": "https://mizubatea.com",
+ "note": "Mizuba Tea Co., US importer of Uji and Yame matcha; single-cultivar teas from named farmers",
+ "fetched": "2026-12-20",
+ "count": 36,
+ "products": [
+  {
+   "handle": "5-pack-of-yama-matcha-green-tea",
+   "title": "Yama Matcha Green Tea 5-pack",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "30g",
+    "Ceremonial Grade",
+    "Delicate",
+    "Floral",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Rich",
+    "Sweet",
+    "Usucha"
+   ],
+   "body_html": "<p><strong>This is a 5-pack of one of our most popular matcha teas: <a title=\"Yama\" href=\"https://mizubatea.com/products/yama-matcha-green-tea\">Yama Matcha</a></strong></p>\n<p><meta charset=\"utf-8\"><span>A masterpiece from Japan's Southern Alps, Yama matcha </span>exemplifies<span> clarity and centuries of history. The Honyama region produces teas that are renowned for an impeccable balance of sweetness and clean umami, with a fresh, airy, and slightly floral aroma evocative of its mountainous terroir</span><span>. </span></p>\n<p><strong>Best for traditional whisked tea (usucha).</strong>   </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "123.75",
+     "grams": 567,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSC00196-2.png?v=1783468350"
+  },
+  {
+   "handle": "an-oh-how-civilized-organic-matcha",
+   "title": "An Oh, How Civilized Organic Matcha!",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha",
+   "tags": [
+    "30g",
+    "ceremonial grade",
+    "Collaboration",
+    "matcha",
+    "organic",
+    "Shizuoka"
+   ],
+   "body_html": "<p><em><strong>A special collaboration between Mizuba Tea Co. and <a href=\"https://www.ohhowcivilized.com/about/\" target=\"_blank\">Oh, How Civilized</a> by Jee Choe. <br></strong></em>Our 30g tin of organic, first-harvest matcha is grown in the mountains of the Southern Japanese Alps in Shizuoka. The producer carefully refines a blend of cultivars year after year to achieve a specific umami profile that captures the essence of mountain tea. </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "46.00",
+     "grams": 30,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Civilized.png?v=1774388132"
+  },
+  {
+   "handle": "asahi-matcha",
+   "title": "Asahi Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Delicate",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Single Cultivar",
+    "Sweet",
+    "Usucha"
+   ],
+   "body_html": "<h5 class=\"p1\"><b>Tsuji-san’s most resplendent matcha: Asahi.</b></h5>\n<p style=\"text-align: left;\" class=\"p1\">Taste the best this cultivar has to offer in its sublime expression of umami. Tsuji-san’s matcha is a triumph of his skill in tending his tea gardens, from soil to shade-growing. We’re honored to share such a profoundly rich and silky matcha that will stay with you for a once-in-a-lifetime Matcha Moment. <meta charset=\"utf-8\"></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "83.00",
+     "grams": 77,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Asahi.webp?v=1743696194"
+  },
+  {
+   "handle": "culinary-organic-matcha",
+   "title": "Organic Signature Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "100g",
+    "Lattes",
+    "Matcha",
+    "Organic"
+   ],
+   "body_html": "<div class=\"pricebox\">\n<meta charset=\"utf-8\">\n<p class=\"product_price price headerfont\"><em><span class=\"amount\"><span style=\"line-height: 1.2;\">Organic Signature Matcha is the exact same tea as Organic Culinary Matcha, just with a new name and beautiful new packaging! </span></span></em></p>\n<p class=\"product_price price headerfont\"><span class=\"amount\"><span style=\"line-height: 1.2;\">Here's our secret to every matcha latte, smoothie, cookie, dish, and culinary creation- <strong>Mizuba Organic Signature Matcha.</strong></span></span></p>\n<p class=\"product_price price headerfont\">Most culinary matcha you might find on the market is an excuse for lower quality or poorly stored matcha, but you'll find Mizuba is the go-to for <span style=\"text-decoration: underline;\">fresh</span>, flavorful, and delicious matcha for all your favorite recipes. </p>\n</div>\n<div class=\"short_description\">\n<meta charset=\"utf-8\">\n<p>Want to read our article that goes in-depth on the difference? <a title=\"What is the difference between Ceremonial and Culinary Matcha? Which one is better? Find out on Mizuba Tea Co.\" href=\"https://mizubatea.com/blogs/news-1/what-is-the-difference-between-ceremonial-and-culinary-matcha\" target=\"_blank\">Check out \"What is Culinary Matcha\" here! </a> </p>\n<meta charset=\"utf-8\">\n<p><span>Our matcha is exceptionally fresh: sourced, shade-grown &amp; stone-milled to order from our producer partner's organic farms in Shizuoka, Japan. Our matcha is grown solely with natural, organic fertilizers and no agricultural chemicals or pesticides are used.</span></p>\n</div>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "100 gram",
+     "price": "45.00",
+     "grams": 113,
+     "available": true
+    },
+    {
+     "title": "50 gram",
+     "price": "22.50",
+     "grams": 113,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Signature_Front.png?v=1762217783"
+  },
+  {
+   "handle": "daily-matcha",
+   "title": "Daily Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Daily",
+    "Lattes",
+    "Matcha",
+    "Sweet",
+    "Usucha"
+   ],
+   "body_html": "<p>Start by making Matcha part of your daily routine. Essential for anyone looking for a lifestyle centered around wellness, this fresh and delicious tea is perfect for your morning fix or afternoon lull. Your healthy habit will have you feeling vibrant in no time, but really, you love it just because it simply tastes refreshing and <span style=\"text-decoration: underline;\">amazing</span>.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "25.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/MizubaMid2023_Recovered_-67_1_1.webp?v=1715869065"
+  },
+  {
+   "handle": "gift-card",
+   "title": "Mizuba Gift Cards!",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift Card",
+   "tags": [
+    "bonsai_excluded",
+    "Gift",
+    "Holiday",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "retail-only",
+    "Wares"
+   ],
+   "body_html": "<p>Give the gift of pure, farm-direct matcha green tea! </p>\n<p>Shopping for someone else but not sure which matcha they'd love?</p>\n<p>Good news - we can offer the gift of choice for a matcha moment with our Mizuba gift card! </p>\n<p>Gift cards are delivered by email (e-matcha mail!) and contain instructions to redeem the card at checkout. Our gift cards have no additional processing fees. :)</p>\n<p> </p>\n<p> </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "$5.00",
+     "price": "5.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$10.00",
+     "price": "10.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$15.00",
+     "price": "15.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$25.00",
+     "price": "25.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$40.00",
+     "price": "40.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$50.00",
+     "price": "50.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$100.00",
+     "price": "100.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$150.00",
+     "price": "150.00",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "$250.00",
+     "price": "250.00",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/MizubaGiftCard_4_x2.5__CMYK_2048x_c28f38ac-1ae0-4ca6-9c1a-5a1b24e75ed0.jpg?v=1580324473"
+  },
+  {
+   "handle": "gokou-matcha",
+   "title": "Gokou Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Rich",
+    "Single Cultivar",
+    "Umami",
+    "Usucha"
+   ],
+   "body_html": "<p><meta charset=\"utf-8\">Mizuba is honored to be one of the few tea companies to whom legendary matcha farmer and producer, Tsuji-san, sells his premier, hand-harvested matcha. With immense gratitude and care, we present you the opportunity to taste his single-estate, unblended, single-cultivar Gokou Matcha. </p>\n<p> </p>\n<p style=\"text-align: center;\"><b><i><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cBWV5uSoSOw\" title=\"YouTube video player\"></iframe></i></b></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "62.00",
+     "grams": 77,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Gokou.png?v=1747859010"
+  },
+  {
+   "handle": "hario-glass-matcha-set",
+   "title": "Hario Glass Matcha Set",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [],
+   "body_html": "<p><strong>A modern ritual, redefined: </strong>experience the art of Japanese tea in a stunning, contemporary form. HARIO’s new glass matcha set transforms tradition into modern elegance with a sleek, minimalist ensemble designed to complement any kitchen.</p>\n<p>At its heart is our star:<strong> <a href=\"https://mizubatea.com/products/yama-matcha-green-tea\" target=\"_blank\" rel=\"noopener\">Yama Matcha</a></strong>, prized for its smooth, balanced character and vibrant green hue.</p>\n<p> </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Including Matcha",
+     "price": "129.00",
+     "grams": 821,
+     "available": true
+    },
+    {
+     "title": "Just Tools",
+     "price": "99.00",
+     "grams": 767,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Mizuba_Hario_Gift_Set_with_Chawan_Chasen_Whisk_Sifter_and_Matcha_Scoop.png?v=1794600928"
+  },
+  {
+   "handle": "hinode-organic-matcha",
+   "title": "Hinode Organic Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "30g",
+    "Ceremonial Grade",
+    "Earthy",
+    "Handcrafted",
+    "Mizuba Tea Co.",
+    "Rich"
+   ],
+   "body_html": "<p class=\"MsoNormal\"><span lang=\"EN-US\">Crafted for your first sip. One of our favorite morning matcha teas, our dynamic Hinode is a unique blend of tencha. Our producer artfully uses Yabukita, Tsuyuhikari, and Samidori cultivars to create a multi-layered cup that dances in your mouth, but with a signature sweetness that gently wakes you up. </span></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "45.00",
+     "grams": 30,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Hinode.png?v=1776465040"
+  },
+  {
+   "handle": "house-organic-matcha",
+   "title": "House Organic Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Earthy",
+    "Floral",
+    "Lattes",
+    "Matcha",
+    "Organic",
+    "Umami",
+    "Usucha",
+    "verishop"
+   ],
+   "body_html": "<p><meta charset=\"utf-8\">Our certified organic first-flush artisanal matcha. A more savory offering than our <a title=\"Daily Mizuba Matcha Green Tea. Best matcha from Uji, Japan.\" href=\"https://mizubatea.com/products/daily-matcha\" style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\">Daily Matcha,</a> the House showcases fresh, traditional &amp; enjoyable flavors. With organic matcha, it is said the more savory, earthy flavor is similar to how matcha was grown and produced historically. Like our ceremonial <a title=\"Mizuba Tea Co. Nagomi Organic Ceremonial Matcha\" href=\"https://mizubatea.com/products/nagomi-organic-matcha\" style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"><strong>Nagomi Matcha</strong></a>, this organic tea is only harvested once a year and is the first harvest of the year due to the difficult process of growing organic tea. Sip the vibrant green tea and dream of the equally vibrant tea fields of Uji, Japan.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "28.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/MizubaMid2023_Recovered_-66_1.webp?v=1726159061"
+  },
+  {
+   "handle": "kokoro-matcha",
+   "title": "Kokoro Ceremonial Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Ceremonial Grade",
+    "Koicha",
+    "Matcha",
+    "Rich",
+    "Sweet",
+    "Umami",
+    "Usucha"
+   ],
+   "body_html": "<p><strong>Kokoro:</strong> the heart, the soul, the essential. </p>\n<p><span style=\"line-height: 1.2;\">Kokoro is the pearl of our Matcha teas, h</span><span style=\"line-height: 1.2;\">andpicked from the first flush (the newest growth of tea leaves), and crafted from the oldest tea plants. The result is an exceptionally clean and balanced tea with a complex depth of flavor comprised of 3 cultivars: <span data-mce-fragment=\"1\">Samidori, Asahi and Gokou.</span></span></p>\n<p><span style=\"line-height: 1.2;\">For a truly authentic experience, enjoy this tea in a <a href=\"https://mizubatea.com/collections/handcrafted-tea-bowls\" title=\"Mizuba handcrafted chawan matcha green tea ceramic bowls. Traditional tea ware!\"><strong>handcrafted chawan</strong>.</a></span></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "56.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/MizubaMid2023_Recovered_-65.png?v=1696376841"
+  },
+  {
+   "handle": "koshun-cultivar-tasting-set",
+   "title": "Koshun Tasting Set: One Cultivar as Three Styles",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Japanese Loose Leaf Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Gift",
+    "Koicha",
+    "Loose Leaf Tea",
+    "Matcha",
+    "retail-only",
+    "Sets",
+    "Usucha"
+   ],
+   "body_html": "<p><strong>Presenting a <em>very</em> special and rare opportunity: </strong></p>\n<p><meta charset=\"utf-8\">If you're ready to get deep on Japanese tea, this is the perfect set to refine your understanding of a cultivar! Japanese teas, like matcha and sencha, are overarchingly made from blends of tea leaves. Producers often consider how they coax and craft certain flavor profiles of a style of tea as an expression of their art. In fact, master tea blenders, known as Chashi, are highly regarded for their skills in maintaining flavor profiles, and those profiles often become hallmarks of a particular tea brand. <br><br>At Mizuba, we've had the awesome opportunity to work with a producer who specializes in the cultivar Koshun. Instead of blending this cultivar, we have the rare chance to try it unblended and see how three different styles of tea highlight Koshun's personality. Our set showcases Koshun matcha, <span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\">sencha, and oolong. </span></p>\n<p> </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "49.00",
+     "grams": 454,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/DSCF4795.jpg?v=1674777583"
+  },
+  {
+   "handle": "koshun-matcha-green-tea",
+   "title": "Koshun Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Ceremonial Grade",
+    "Delicate",
+    "Earthy",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Single Cultivar"
+   ],
+   "body_html": "<p>An exquisite and rare selection from Tenryu, Shizuoka. We love featuring Koshun for its herbal and fruity aroma and playfulness on the palate. Our particular Koshun matcha is grown at a high altitude of 600m above sea level (testing the limits of where tea can be produced), resulting in a rich, deep flavor. </p>\n<div>Our producer notes that the tea pairs deliciously with a touch of milk, making a luxurious latte.</div>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "42.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Koshun.png?v=1746115296"
+  },
+  {
+   "handle": "matcha-candle-by-brooklyn-candle-studio",
+   "title": "Matcha Candle by Brooklyn Candle Studio",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [
+    "Collaboration",
+    "Gift",
+    "Handcrafted",
+    "Matcha",
+    "retail-only",
+    "Wares"
+   ],
+   "body_html": "<div class='\"frame-root\"' id='\"mountHere\"'></div>\n<p><span>Serene matcha moments come your way when you strike a match for this candle. Our favorite candle atelier, Brooklyn Candle Studio, dreamed up a tranquil blend of umami matcha with orange flower, lavender, and carrot seed, softened by luxurious undertones of cashmere and soft suede. </span><span></span></p>\n<p> </p>\n<p><strong><meta charset=\"utf-8\"> <span class=\"accordion__toggle h6\"><em>Candle Care + Safety</em><span aria-hidden=\"true\" class=\"animated-plus group-expanded:rotate\"></span></span><slot id=\"details-content\"></slot></strong></p>\n<div class=\"accordion__content prose\">\n<ul>\n<li>Never leave a burning candle unattended. Extinguish all candles when you leave a room or before going to sleep.</li>\n</ul>\n<ul>\n<li>Trim the wick to ¼<span data-mce-fragment=\"1\"> </span>inch each time before lighting. This helps prevent the flame from getting too large.</li>\n</ul>\n<ul>\n<li>Follow the 2-foot rule - don't place a burning candle near clothing, books, curtains or anything flammable.</li>\n</ul>\n<ul>\n<li>Keep lit candles away from drafts, ceiling fans and any air currents.</li>\n</ul>\n<ul>\n<li>Place candle holders on a stable, heat-resistant surface that is sturdy and large enough to catch any melted wax.</li>\n</ul>\n<ul>\n<li>Extinguish a candle if the flame gets too close to the candle holder or container.</li>\n</ul>\n<ul>\n<li>Place burning candles at least 3 inches apart from one another.</li>\n</ul>\n<ul>\n<li>A burning candle should not be used as a nightlight.</li>\n</ul>\n<ul>\n<li>A candle should not be burned for more than four hours at a time.<br><br>\n</li>\n<li>Don’t burn a candle all the way down. For a margin of safety, discontinue burning a candle when 1/2 inch of wax remains in the container.</li>\n</ul>\n</div>\n<ul></ul>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "42.00",
+     "grams": 907,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSCF6039_1.webp?v=1727972335"
+  },
+  {
+   "handle": "matcha-essentials-set",
+   "title": "Matcha Moment® Essential Tea Set",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Ceremonial Grade",
+    "Gift",
+    "Holiday",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "retail-only",
+    "Sets",
+    "Tea Tools",
+    "Usucha",
+    "Wares"
+   ],
+   "body_html": "<p style=\"font-size: 14px!important;\">Perfect for gifting or keeping, our #MatchaMoment Essential Set has everything you need to start making this delicious tea a part of your daily routine. Plus, learn how to whisk up the perfect chawan of matcha with our <a href=\"https://mizubatea.com/blogs/news-1/matcha-for-beginners-a-step-by-step-starter-guide-from-whisk-to-cup\" target=\"_blank\" rel=\"noopener\">Starter Guide</a>. </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Yama Matcha",
+     "price": "57.50",
+     "grams": 159,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Mizuba_EssentialTeaSetBox_HolidayShopper_1.jpg?v=1792711944"
+  },
+  {
+   "handle": "matcha-latte-nut-butter-by-ground-up",
+   "title": "Matcha Latte Nut Butter by Ground Up",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [
+    "bonsai_excluded",
+    "Collaboration",
+    "Gift",
+    "Handcrafted",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "retail-only"
+   ],
+   "body_html": "<p class=\"\">Ever just want to eat your morning matcha latte?<br> With a spoon, straight out of a jar? Well, now you CAN!!</p>\n<p class=\"\">(We make dreams come true here at Mizuba Tea Co.)</p>\n<p class=\"\"> </p>\n<p class=\"\">Thanks to our collaboration with <a title=\"About Ground Up Matcha Latte Nut Butter\" href=\"https://grounduppdx.com/about\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Ground Up</strong></a>, the Mizuba Matcha Latte Nut Butter exists!! Ground Up incorporated our premium Japanese matcha to create an incredibly luscious nut butter. </p>\n<p class=\"\"> </p>\n<p class=\"\">Sweetened with just a touch of honey, this flavor has a lovely matcha tea taste with a toasted cashew-coconut base. It’s delicious on toast, in your morning smoothie, swirled into yogurt or oatmeal bowls, or paired with fruit!</p>\n<p class=\"\"> </p>\n<p class=\"\">Ingredients: Roasted Cashew, Unsweetened Coconut, Pacific Northwest Honey, <strong><a title=\"Daily Matcha Green Tea\" href=\"https://mizubatea.com/products/daily-matcha\">Mizuba’s Japanese Matcha Green Tea Powder</a>,</strong> Vanilla Bean + Jacobsen Sea Salt.</p>\n<p class=\"\"><em>All Ground Up nut butters are made in a peanut-free, dairy-free + gluten-free facility. Contains: Tree Nuts.</em></p>\n<p class=\"\"><em>Please store in a cool, dark location. </em></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "16.00",
+     "grams": 3221,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/MIZ_GROUNDUP_2.jpg?v=1592345795"
+  },
+  {
+   "handle": "mizuba-matcha-citrus-chapstick-with-chaga-mushroom",
+   "title": "Mizuba Matcha Chaga Citrus Chapstick",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [
+    "Gift",
+    "Matcha",
+    "Organic"
+   ],
+   "body_html": "<h4>Kiss this: Mizuba Matcha Citrus Chapstick! 💋 🍵<br>\n</h4>\n<p>Our special collaboration matcha spa line with Essance has us puckering up for this awesome chapstick!  </p>\n<p>Try our energizing zing of passionfruit citrus base, plus the chlorophyll-packed goodness of Mizuba for a wonderful way to keep your lips fresh, soothed, &amp; protected!</p>\n<p>We adore the <span style=\"text-decoration: underline;\">all-natural</span> powerhouse combo of organic oils, Mizuba matcha, the adaptogen chaga mushroom, and beeswax for this yummy balm. Perfect for gifts, or gifting to yourself! </p>\n<p><br></p>\n<p><em><strong>Ingredients: Organic almond oil, organic beeswax, organic castor oil, organic shea butter, organic cocoa butter, Mizuba matcha, organic jojoba oil, organic evening primrose, organic meadowfoam oil, organic avocado oil, chaga mushroom oil, organic rosehip oil, organic vitamin E, rosemary oleoresin, organic neem oil, organic essential oil.</strong></em></p>\n<div>\n<div class=\"col col7 fix570\">\n<div id=\"tab-contents\" class=\"col7\">\n<div id=\"description\" class=\"markdown description col7\">\n<p id=\"description-text\"><em>***Please note that these statements have not been evaluated by medical doctors or the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. We recommend that you speak to your health care professional before starting any herbal regimen. </em></p>\n</div>\n</div>\n</div>\n</div>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "5.00",
+     "grams": 45,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/DSCF9677.jpg?v=1580434499"
+  },
+  {
+   "handle": "mizuba-matcha-lip-balm",
+   "title": "Mizuba Matcha Lip Balm",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [
+    "Gift",
+    "Matcha",
+    "Organic"
+   ],
+   "body_html": "<h4><span style=\"color: rgb(0, 0, 0);\">Kiss this: Mizuba Matcha Mint Lip Balm 💋 🍵</span></h4>\n<p> Our special collaboration matcha spa line with Essance has us puckering up for this lip balm. Try this refreshing, smackable zing of peppermint, plus the chlorophyll-packed goodness of Mizuba for a wonderful way to keep your lips fresh, soothed, &amp; protected! We adore the <span style=\"text-decoration: underline;\">all-natural</span> powerhouse combo of organic oils, Mizuba matcha, chaga mushroom, and beeswax for this yummy balm. The tin's dense, nutrient-packed mixture will last a long, long time! </p>\n<p>Some ideas for uses, besides your lips! </p>\n<p>1) Rub balm on temples to relieve headaches or aide relaxation before bedtime</p>\n<p>2) Rub balm on chapped noses during cough &amp; cold season</p>\n<p>3) Try it on dry elbows or hands as an overall, soothing balm! <br><br><br><em> <strong>Ingredients: Organic almond oil, organic beeswax, organic castor oil, organic shea butter, organic cocoa butter, Mizuba matcha, organic jojoba oil, organic evening primrose, organic meadowfoam oil, organic avocado oil, chaga mushroom oil, organic rosehip oil, organic vitamin E, organic rosemary, organic neem oil, organic essential oil.</strong></em></p>\n<div>\n<div class=\"col col7 fix570\">\n<div id=\"tab-contents\" class=\"col7\">\n<div id=\"description\" class=\"markdown description col7\">\n<p id=\"description-text\"><em>***Please note that these statements have not been evaluated by medical doctors or the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. We recommend that you speak to your health care professional before starting any herbal regimen. </em></p>\n</div>\n</div>\n</div>\n</div>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "5.00",
+     "grams": 45,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/DSCF9659.jpg?v=1580434405"
+  },
+  {
+   "handle": "mizuba-matcha-sticker",
+   "title": "Mizuba Matcha Sticker",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Gift",
+   "tags": [
+    "Accessory",
+    "bonsai_excluded",
+    "Gift",
+    "Matcha",
+    "Mizuba Tea Co."
+   ],
+   "body_html": "<p>You've been asking for years.<br><meta charset=\"utf-8\"></p>\n<p>We made these nifty STICKERS for you!!! Rejoice, matcha lovers! </p>\n<p>Show off your Mizuba love and appreciation for #UjiDirect matcha with your sticker swag. Show it off on your laptop, your water bottle, your car, your fridge, your notebook, your skateboard, your tea table...wherever you want to show off your Mizuba love in a <a title=\"Mizuba Matcha Uji Direct Tea on Instagram. Fan Insta page for all things best matcha tea!\" href=\"http://instagram.com/mizubateaco\" target=\"_blank\"><strong>#MatchaMoment!</strong></a> </p>\n<p>We almost mentioned your bicep, because you'll almost want it for a tattoo...almost. Matcha &amp; muscles, anyone?</p>\n<p>Original design by <a title=\"Illustration and vector design by Dan Clinton Creative. Specialty work for small food and beverage business!\" href=\"https://danclinton.myportfolio.com/projects\" target=\"_blank\">Dan Clinton</a>.</p>\n<p>Clear sticker is 3.85\" W x 4\" H.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "1.00",
+     "grams": 45,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/Sticker_1-min.jpg?v=1580324544"
+  },
+  {
+   "handle": "mizuba-matcha-tasting-set-okumidori-shirakawa-yorokobi",
+   "title": "Mizuba Matcha Tasting Trio – Tsuyuhikari, Shirakawa & Yorokobi",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Ceremonial Grade",
+    "Gift",
+    "Gift Box",
+    "Holiday",
+    "Koicha",
+    "Matcha",
+    "Okumidori",
+    "Organic",
+    "retail-only",
+    "Sets",
+    "Shirakawa",
+    "Single-Cultivar",
+    "Tasting Set",
+    "Usucha",
+    "Yorokobi"
+   ],
+   "body_html": "<p>The ultimate matcha experience: try three of our exceptional teas in one beautifully crafted tasting set. This set includes 30 gram tins of <a href=\"https://mizubatea.com/products/tsuyuhikari-organic-matcha-green-tea?srsltid=AfmBOopVNsH6wbVqltxAxKRViwIJyCFOpNg5CUyQn4G_RUjMR5YhBwZ9\">Tsuyuhikari</a>, <a href=\"https://mizubatea.com/products/shirakawa-matcha\">Shirakawa</a>, and <a href=\"https://mizubatea.com/products/yorokobi-ceremonial-organic-matcha\">Organic Yorokobi</a> matcha teas — and was designed by local Portland artist Elizabeth Chai.</p>\n<p>Slide the lid open to reveal detailed tasting notes and origin stories for each matcha. Whether you're deepening your own palate or gifting a fellow matcha devotee, this set is an invitation to slow down and taste the differences that terroir, cultivar, and craft can truly make.</p>\n<h2>How to Brew</h2>\n<p>Sift 1.5–2g of matcha into a warmed chawan. Add one splash of 165–175°F water, incorporate until smooth. Add the rest of your 1.5- 2 oz water and whisk briskly in a W-motion until a fine, even froth forms. <br>For koicha, use 4g with 1.5 oz of water and fold slowly for a thick, meditative bowl.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "129.00",
+     "grams": 907,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSC01057.jpg?v=1787000317"
+  },
+  {
+   "handle": "mizuba-matcha-tote-bag",
+   "title": "Mizuba Matcha Tote Bag",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "",
+   "tags": [
+    "Accessory",
+    "Gift",
+    "Handcrafted",
+    "Mizuba Tea Co.",
+    "Wares"
+   ],
+   "body_html": "<p data-start=\"442\" data-end=\"785\">Crafted from natural cotton canvas and adorned with a hand-illustrated piece by Thad Subra that evokes the world of Japanese tea, this tote is both a practical essential and a quiet homage to the origins of our matcha. <meta charset=\"utf-8\">Designed for the discerning matcha devotee, it carries your daily essentials — or your tea ceremony set — with effortless grace and is designed with the same care and reverence that define every Mizuba offering.</p>\n<p data-start=\"695\" data-end=\"878\">Our tote is as at home at the farmers' market as it is at a café, gallery, or tucked beside you on the shinkansen.</p>\n<p data-start=\"880\" data-end=\"1118\"><strong data-start=\"880\" data-end=\"892\">Details:</strong><br data-start=\"892\" data-end=\"895\">• 100% natural cotton canvas — durable and soft<br data-start=\"1023\" data-end=\"1026\">• Eco-conscious, locally screen-printed design<br data-start=\"1064\" data-end=\"1067\">• Generous size</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "15.00",
+     "grams": 454,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/P1000336-2.png?v=1766180340"
+  },
+  {
+   "handle": "mizuba-organic-latte-bundle",
+   "title": "Mizuba Organic Latte and Baking Bundle",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "100g",
+    "Culinary Grade",
+    "Gift",
+    "Hojicha",
+    "Lattes",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Nutty",
+    "Organic",
+    "retail-only",
+    "Rich",
+    "Sets",
+    "Sweet"
+   ],
+   "body_html": "<p>Drink your favorite tea from morning 'till night — with the Mizuba organic latte bundle, you will be well-stocked for your latte needs! (Hello, perfect work from home motivation.)</p>\n<p>And of course, this bundle is perfect for the baking connoisseur as well! There are endless opportunities to make <a href=\"https://mizubatea.com/blogs/recipes/mizuba-organic-houjicha-waffle-recipe\" title=\"Hojicha Waffle Recipe\">hojicha waffles</a>, <a href=\"https://mizubatea.com/blogs/recipes/mizuba-matcha-layer-cake\" title=\"Mizuba Matcha Layer Cake Recipe\">matcha cakes</a>, or how about matcha + hojicha checkerboard cookies?</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "72.00",
+     "grams": 227,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSC_0883.png?v=1774389277"
+  },
+  {
+   "handle": "nagomi-organic-matcha",
+   "title": "Nagomi Organic Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "40g",
+    "Ceremonial Grade",
+    "Earthy",
+    "Koicha",
+    "Matcha",
+    "Nutty",
+    "Organic",
+    "Umami",
+    "Usucha",
+    "verishop"
+   ],
+   "body_html": "<p>Harvested only once a year, our first flush organic matcha <span>is certified by the Ministry of Agriculture, Forestry, and Fisheries of Japan (JAS). The single harvest ensures your tea is the highly sought first harvest of the year and full of nutrients. <meta charset=\"utf-8\">With organic matcha, it is said that the more savory, earthy flavor is similar to how matcha was grown and produced historically. Though certified organic matcha is difficult to produce, the effort is well worth the result. The bold, profound umami taste of our organic ceremonial grade matcha is an experience not to be missed. </span></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "37.50",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Nagomi_2.png?v=1776464995"
+  },
+  {
+   "handle": "samidori-matcha",
+   "title": "Samidori Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "30g",
+    "Ceremonial Grade",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Single Cultivar",
+    "Umami",
+    "Usucha"
+   ],
+   "body_html": "<p><meta charset=\"utf-8\"><span>Samidori is a signature cultivar of Uji, Japan, and its versatility is showcased by many growers because it is absolutely delicious! However, Tsuji-san’s acclaimed technical skill makes this unblended matcha soar even higher above the rest. </span></p>\n<p><span>Samidori is thick with amino acids, has exquisite balance, and is often compared to Chardonnay in the wine world. The color of this matcha will light up a room (it's so beautifully green!) Enjoy this stunning matcha as both koicha and usucha.</span><br><br><br></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "77.00",
+     "grams": 77,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Samidori.png?v=1764819732"
+  },
+  {
+   "handle": "shirakawa-matcha",
+   "title": "Shirakawa Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Floral",
+    "Rich",
+    "Single Cultivar",
+    "Sweet",
+    "Umami"
+   ],
+   "body_html": "<p>Indulge in the everyday luxury of Shirakawa Matcha from award-winning producer Kiyoharu Tsuji.</p>\n<p><br>You've grown to love his revered single-cultivar collection that sells out every year, but now we're thrilled to announce Mizuba and Tsuji-san worked together to bring you an offering meant to be enjoyed on a daily basis.</p>\n<p> </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "55.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Shirakawafinal.webp?v=1763922440"
+  },
+  {
+   "handle": "tencha",
+   "title": "Tencha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Japanese Loose Leaf Tea",
+   "tags": [
+    "50g",
+    "75g",
+    "Loose Leaf Tea",
+    "Mizuba Tea Co."
+   ],
+   "body_html": "<p>Tencha's main purpose is to be milled into the fine, verdant powder that is matcha! But not many know it can be beautifully brewed as a loose-leaf tea as well. Only tencha of exceptional quality will yield a flavorful brew. Take this special opportunity to enjoy a tea that is mellow and deep, characterized by its sweet, umami, and theanine-filled broth.</p>\n<div style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0332/2957/files/MizTeaBag_Sticker_Tencha-2-02_2048x2048.png?v=1574053294\" alt=\"Tencha brew guide\" style=\"float: none;\"></div>\n<p><strong>Make Iced Tea:</strong> Our tencha is great for both slow ice-steeping and cold brewing. <a href=\"https://mizubatea.com/blogs/recipes/japanese-iced-tea\" title=\"How to Make Iced Tencha Japanese Green Tea. Three Recipes to try here\">Learn 3 different methodologies to make iced tea here. </a><strong></strong></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "50g",
+     "price": "27.50",
+     "grams": 60,
+     "available": false
+    },
+    {
+     "title": "75g",
+     "price": "40.75",
+     "grams": 80,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/products/DSCF7180.jpg?v=1580325165"
+  },
+  {
+   "handle": "tenryu-matcha-green-tea",
+   "title": "Tenryu Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "Umami"
+   ],
+   "body_html": "<p>An exquisite tea from the mist-covered, mountainous tea farms in <meta charset=\"utf-8\"><span>Hamamatsu</span>, Shizuoka. <meta charset=\"utf-8\"><span>Deep fog rolls in and the land of this area is blessed with gentle sunlight and sharp temperature differences between day and night – making an ideal environment for tea cultivation. From this serene landscape comes “Tenryu” matcha — a unique masterpiece shaped by nature and the delicate craftsmanship of dedicated hands.<br><br></span><span>Our producer notes: \"the first impression on the palate is a refined sweetness, followed by a deep umami and a soft hint of mountain air. Each harmonious sip evokes the quiet serenity and pure atmosphere of the highland forest.\"</span></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "45.00",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Tenryu_Real.png?v=1752874568"
+  },
+  {
+   "handle": "terroir-tasting-bundle-hinode-yorokobi-matcha",
+   "title": "Uji Terroir Tasting Bundle – Organic Hinode & Yorokobi Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Bundle",
+   "tags": [
+    "30g",
+    "bundle",
+    "gift",
+    "matcha",
+    "no-discount",
+    "Organic",
+    "terroir",
+    "uji"
+   ],
+   "body_html": "<p>Taste the unique terroir of Japan's legendary Uji tea gardens with this curated pairing of two of our finest single-origin matcha teas. </p>\n<p><strong>What's Included:</strong></p>\n<ul>\n<li style=\"font-weight: bold;\"><strong>30g tin of Organic Hinode Matcha Green Tea</strong></li>\n<li style=\"font-weight: bold;\"><strong>30g tin of Organic Yorokobi Matcha Green Tea</strong></li>\n</ul>\n<p>Both Hinode and Yorokobi are made in the storied Uji region of Japan, where centuries of tea-growing tradition, rich soil, and ideal microclimate conditions yield matcha of extraordinary depth and refinement. Tasting them side by side reveals the nuanced ways that terroir expresses itself even within the same celebrated growing region.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "79.00",
+     "grams": 454,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSC_1448.png?v=1777570966"
+  },
+  {
+   "handle": "tsuji-san-tasting-bundle",
+   "title": "Tsuji-san Tasting Bundle",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Single Cultivar",
+    "Usucha"
+   ],
+   "body_html": "<p>Mizuba is honored to be one of the few tea companies to whom legendary matcha farmer, Tsuji-san, sells his premier, hand-harvested matcha. With immense gratitude and care, we present you the opportunity to taste two of his single-estate, unblended, single-cultivar teas: Uji Hikari Matcha and Samidori Matcha.<br></p>\n<p><meta charset=\"utf-8\">Uji Hikari is a fairly uncommon cultivar in Japanese tea, making this matcha a very special treat and the chance to truly taste a singular flavor.</p>\n<p><span>Samidori is a signature cultivar of Uji, Japan, and its versatility is showcased by many growers because it is absolutely delicious! However, Tsuji-san’s acclaimed technical skill makes this unblended matcha soar even higher above the rest. </span></p>\n<p><span>Enjoy both of these stunning matcha teas as both koicha and usucha.</span><br></p>\n<p> </p>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/205xSdtxJOk\" height=\"315\" width=\"560\"></iframe></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "155.00",
+     "grams": 150,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSCF1651-2.png?v=1764819703"
+  },
+  {
+   "handle": "tsuyuhikari-organic-matcha-green-tea",
+   "title": "Tsuyuhikari Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "30g",
+    "Ceremonial Grade",
+    "Handcrafted",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Nutty",
+    "Rich",
+    "Single Cultivar"
+   ],
+   "body_html": "<p>A very special matcha hailing from the mist-covered tea farms in Haruno, Shizuoka, this tea is lovingly farmed, stone-milled, and crafted by a husband and wife team. <span>Tsuyuhikari translates to \"dew light,\" and is a relatively rare and premium cultivar known for <meta charset=\"utf-8\">a vibrant, deep green liquor, </span><span>deep umami, refreshing aroma, and exquisite flavor. </span></p>\n<p><meta charset=\"utf-8\"><span>Tsuyuhikari is high in theanine, the amino acid responsible for sweetness and umami in tea. This gives it a smooth, rich flavor that's easy to enjoy for a wide range of tea drinkers. When brewed with cold water (mizudashi), the sweetness becomes even more pronounced, making it ideal for iced tea. Our Tsuyuhikari contains relatively low levels of catechins, so bitterness and astringency are minimal.</span><meta charset=\"utf-8\"><br><br></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "34.00",
+     "grams": 30,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Tsuyuhikari_Single_Cultivar_Japanese_Matcha_Green_Tea.webp?v=1792085760"
+  },
+  {
+   "handle": "uji-hikari-matcha",
+   "title": "Uji Hikari Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Koicha",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Nutty",
+    "Rich",
+    "Single Cultivar",
+    "Umami",
+    "Usucha"
+   ],
+   "body_html": "<p>Mizuba is honored to be one of the few tea companies to whom legendary matcha farmer, Tsuji-san, sells his premier, hand-harvested matcha. With immense gratitude and care, we present you the opportunity to taste his single-estate, unblended, single-cultivar Uji Hikari Matcha. <br></p>\n<p><meta charset=\"utf-8\">Uji Hikari is a fairly uncommon cultivar in Japanese tea, making this matcha a very special treat and the chance to truly taste a singular flavor. Don't wait to try this matcha made by the legendary Tsuji-san!</p>\n<p> </p>\n<p><iframe title=\"YouTube video player\" src=\"https://www.youtube.com/embed/205xSdtxJOk\" height=\"315\" width=\"560\"></iframe></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "79.00",
+     "grams": 75,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Uji_Hikari_1.webp?v=1764819703"
+  },
+  {
+   "handle": "wholesale-yonaka-mizuba-matcha-1-kilogram",
+   "title": "Wholesale Yonaka Mizuba Matcha: 1 Kilogram",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "bonsai_excluded",
+    "Matcha",
+    "Mizuba Tea Co."
+   ],
+   "body_html": "<div>Yonaka is from the misty mountains of Honyama, in Shizuoka, known as Japan's Southern Alps. The region is famed for cedar groves, mineral-rich soil, and clear rivers. The natural shading of the dense mountain fog elicits tea with soft, smooth flavors, bright color, and a clear aroma that reminds you of the mountains.</div>\n<div></div>\n<div><br></div>\n<div>Yonaka is a beautiful blend of Okumidori, Saemidori, Inaguchi, and Yabukita cultivars to make a signature profile to be enjoyed whisked plain, or in a latte. It has a nice fresh aroma and is slightly floral with a soft sweetness. It has a clean umami flavor and is a refined sip.</div>\n<div></div>\n<div><br></div>\n<div>The retail equivalent will be our <a href=\"https://mizubatea.com/products/yama-matcha-green-tea\" title=\"Yama Matcha Japanese Green Tea by Mizuba Tea Co.\">Yama matcha</a>, which is from the same producer. </div>\n<div>\n<meta charset=\"utf-8\">\n<p> </p>\n<p><b>Origin: </b>Shizuoka, Japan </p>\n</div>\n<ul>\n<li style=\"text-align: left;\">Our matcha is milled from spring-harvested tencha kept in cold storage,  immediately packaged, and air-shipped directly from our matcha producers in the Shizuoka Alps in Japan. Mizuba does our utmost to ensure you can serve the freshest matcha to your customers, whether it is served as a traditional plain tea, in a latte, in ice cream, baked treat, or skincare product! <br><br>\n</li>\n<li style=\"text-align: left;\">Mizuba matcha is non-GMO, certified radiation-free, and certified heavy metal-free. <br><br>\n</li>\n<li style=\"text-align: left;\">Our 1-kilogram bags are about 400 teaspoons (recommended 1 teaspoon per serving if using in a latte). </li>\n</ul>\n<p><br></p>\n<p>We'll help you become experts: Our mission is to continue the 800-year tradition of Japanese tea by helping you serve delicious matcha with integrity and care — so much so that we are officially recognized Uji Cha Tea Dealers! We've guided and provided free tea education to 800+  wholesale clients on their journey to serving and selling Mizuba matcha. Sharing our farmers' teas is our favorite part of the job, and we have resources to help companies of all types and sizes. We'll provide you with hands-on, individual training support, as well as exclusive resources and video guides. We are here for you!</p>\n<p><a href=\"https://mizubatea.com/pages/wholesale-mizuba-matcha-green-tea-1\" title=\"Wholesale organic matcha green tea\">Learn more about our wholesale program here</a></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "490.00",
+     "grams": 1361,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Yonaka-Kg.jpg?v=1791414974"
+  },
+  {
+   "handle": "yabukita-matcha",
+   "title": "Yabukita Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [],
+   "body_html": "<p>Mizuba is honored to be one of the few tea companies to whom legendary matcha farmer and producer, Tsuji-san, sells his premier, hand-harvested matcha. We are excited to present you the opportunity to taste his single-estate, unblended, single-cultivar Yabukita Matcha. <br><br></p>\n<p><strong><span style=\"text-decoration: underline;\" data-mce-style=\"text-decoration: underline;\">About the Yabukita Cultivar:</span> </strong></p>\n<p>Fundamental to an understanding of Japanese green tea is knowing and appreciating the taste of the tea cultivar<span> </span><strong><em>Yabukita</em></strong>. Yabukita is considered the cornerstone flavor of Japanese tea as its taste delivers a well-balanced flavor, elegant aroma, sweetness along with umami, and pleasant astringency.<strong><span> </span></strong>One of the oldest registered cultivars in Japan and most popularly grown (accounting for over 70% of Japan's tea production), Yabukita is often used as a benchmark to evaluate sencha made from other Japanese tea cultivars. While Yabukita may be common, Tsuji-san's spring-harvested  Yabukita is the top of its class and a prime example of what to love about Japan’s most iconic flavor.</p>\n<p> </p>\n<div><br></div>\n<div>\n<strong>About Tsuji-san: </strong><br>\n</div>\n<p><span>Having won countless awards in Japan for his teas, 5th-generation master farmer Tsuji san is responsible for one of the greatest matcha experiences you can savor. </span>His tea plants are unpruned, only cultivated with organic fertilizers, and enjoy the most traditional form of shade-growing (<a href=\"https://mizubatea.com/blogs/news-1/it-can-only-be-tencha-why-shade-growing-is-essential-to-matcha\" title=\"Learn about Matcha Production. Why growing tea in the shade is essential to matcha green tea.\" data-mce-href=\"https://mizubatea.com/blogs/news-1/it-can-only-be-tencha-why-shade-growing-is-essential-to-matcha\"><strong>the Honzu technique</strong></a>) in the region's nutritious red clay soil. When the first flush arrives in shincha season (the first crop of the year), the tencha tea leaves are gently harvested by hand and stone-milled to perfection. In fact,<span> </span><strong>Tsuji-san's matcha has the highest concentrations of L-theanine and amino acids ever recorded of any matcha in the world.</strong> </p>\n<h2><br></h2>\n<h2><br></h2>\n<h2 style=\"text-align: center;\" data-mce-style=\"text-align: center;\">\n<meta charset=\"utf-8\"> <span>やぶきた</span>\n</h2>\n<p><br><strong>How to brew: </strong></p>\n<p>Warm your <a href=\"https://mizubatea.com/collections/teaware/products/chawan-matcha-tea-bowl\" title=\"Shigaraki stoneware chawan matcha tea bowl\">chawan</a> tea bowl with hot water. Place 1.5-2.5g of Yabukita matcha into your chawan. Add 1 ounce of 160ºF-175ºF water to the tea and make koicha (a thick paste). Add about another 1.5-2 ounces to your koicha, and whisk with your chasen until the tea is fully aerated to make usucha. Enjoy! </p>\n<p> </p>\n<p><strong>Tasting notes:</strong></p>\n<p><strong>Aroma:</strong> Yabukita is fresh and vibrant. Silky, buttery cacao notes with a bit of brightness in the back.</p>\n<p style=\"text-align: left;\" data-mce-style=\"text-align: left;\"><strong>Flavor profile:</strong><span> </span><span>A softer, lighter mouthfeel than some of our other matcha teas in the Mizuba collection, but Yabukita goes down smooth as silk. </span>Clean, elegant, and pleasant all come to mind as we sip its refreshing flavor. This tea won't laden your palate. The flavor is lighter and more playful making it an easy sipper. Notes of Cadbury milk chocolate and malt. </p>\n<p style=\"text-align: left;\" data-mce-style=\"text-align: left;\">  </p>\n<p>Size: 30g Tin (15 servings) </p>\n<p><strong><em>Suitable for<span> </span>koicha </em></strong><b><i>preparation</i></b></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "50.00",
+     "grams": 454,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/DSCF0781_0b056976-bae0-46a7-a600-d20c4f6eb93e.jpg?v=1691077957"
+  },
+  {
+   "handle": "yama-matcha-green-tea",
+   "title": "Yama Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "30g",
+    "Ceremonial Grade",
+    "Delicate",
+    "Floral",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "Rich",
+    "Sweet",
+    "Umami",
+    "Usucha"
+   ],
+   "body_html": "<p><meta charset=\"utf-8\"><span>A masterpiece from Japan's Southern Alps, Yama matcha </span>exemplifies<span> clarity and centuries of history. The Honyama region produces teas that are renowned for an impeccable balance of sweetness and clean umami, with a fresh, airy, and slightly floral aroma evocative of its mountainous terroir</span><span>. </span></p>\n<p><strong>Best for traditional whisked tea (usucha).</strong>   </p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "1 Tin",
+     "price": "33.00",
+     "grams": 30,
+     "available": true
+    },
+    {
+     "title": "3 Tins",
+     "price": "89.10",
+     "grams": 90,
+     "available": true
+    },
+    {
+     "title": "5 Tins",
+     "price": "123.75",
+     "grams": 150,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Yama-matcha.webp?v=1792089078"
+  },
+  {
+   "handle": "yame-signature-matcha",
+   "title": "Yame Signature Matcha",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "",
+   "tags": [
+    "100g",
+    "Floral",
+    "Lattes",
+    "Matcha",
+    "Mizuba Tea Co.",
+    "retail-only",
+    "Sweet"
+   ],
+   "body_html": "<p>Experience the depth, sweetness, and silky richness of our <strong>100g First Flush Yame Matcha</strong><strong> </strong>designed to be excellent when paired with milk. If you're looking for the pinnacle of café-quality matcha for lattes, this is it.</p>\n<p>Yame is renowned for its cool, misty valleys, long shading techniques, and meticulous farming craftsmanship, which produces tencha with exceptionally high amino acids and natural sweetness. Our first flush harvest captures the purest, most vibrant character of the spring leaf, creating a matcha that is unbelievably smooth, lush, and naturally creamy. The result? A matcha refined, full-bodied, and the ultimate choice for lattes.</p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "42.00",
+     "grams": 100,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/Yame.png?v=1768437986"
+  },
+  {
+   "handle": "yorokobi-ceremonial-organic-matcha",
+   "title": "Yorokobi Organic Matcha Green Tea",
+   "vendor": "Mizuba Tea Co.",
+   "product_type": "Matcha Green Tea",
+   "tags": [
+    "Ceremonial Grade",
+    "Delicate",
+    "Floral",
+    "Organic",
+    "Sweet",
+    "Umami"
+   ],
+   "body_html": "<p>Yorokobi, translating to \"joy\" in Japanese, certainly lives up to its namesake! We were thrilled to find this exquisite matcha as it is one of the smoothest, most umami-filled organic matcha green teas we've come across.</p>\n<p>While most organic matcha teas are very tannic and earthy, the care and attention to growing our beautiful Yorokobi result in a velvety, vegetal sweetness that is a <span style=\"text-decoration: underline;\"><strong>joy</strong></span> to drink. We love how deep and mellow this rich cup is. </p>\n<p><a href=\"https://mizubatea.com/blogs/news-1/welcome-yorokobi\" title=\"All About Mizuba Tea Co's Single Estate Matcha Green Tea. Ceremonial Organic from Uji, Japan.\"><em>The official blog post about Yorokobi can be read here.</em></a></p>",
+   "updated_at": "2026-12-20T11:12:28-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "40.00",
+     "grams": 79,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0332/2957/files/MizubaMid2023_Recovered_-62.webp?v=1748495341"
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "shop": "naoki",
+ "fetched": "2026-12-20",
+ "count": 10,
+ "teas": [
+  {
+   "shop": "naoki",
+   "id": "naoki/all-purpose-culinary-matcha",
+   "name": "Organic All Purpose Culinary Matcha",
+   "url": "https://naokimatcha.com/products/all-purpose-culinary-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/71CqIV8ksbL._SL1500.jpg?v=1707960525",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "culinary"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "mellow",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Get your dose of antioxidants and mellow energy.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/barista-blend-matcha",
+   "name": "Barista Blend Matcha",
+   "url": "https://naokimatcha.com/products/barista-blend-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/AMZPL_1_barista-blend-hero-40g.jpg?v=1752807321",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.",
+     "src": "description"
+    },
+    {
+     "w": "roasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.",
+     "src": "description"
+    },
+    {
+     "w": "robust",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/barista-pro-blend-matcha",
+   "name": "Barista Pro Blend Matcha",
+   "url": "https://naokimatcha.com/products/barista-pro-blend-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/AMZPL_1_-baristapromainpic.jpg?v=1771998487",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, creamy, with gentle umami notes and a natural sweet finish.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Smooth, creamy, with gentle umami notes and a natural sweet finish.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, creamy, with gentle umami notes and a natural sweet finish.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, creamy, with gentle umami notes and a natural sweet finish.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, creamy, with gentle umami notes and a natural sweet finish.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/chiran-harvest-matcha",
+   "name": "Chiran Harvest Matcha",
+   "url": "https://naokimatcha.com/products/chiran-harvest-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/71u68eyEUUL._SL1500.jpg?v=1707960281",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Seimei"
+    ]
+   },
+   "place": {
+    "title": [
+     "Chiran"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ultra smooth texture, creamy umami flavor with hazelnut notes.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ultra smooth texture, creamy umami flavor with hazelnut notes.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Ultra smooth texture, creamy umami flavor with hazelnut notes.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Seimei"
+   ]
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/fragrant-yame-matcha",
+   "name": "Fragrant Yame Matcha",
+   "url": "https://naokimatcha.com/products/fragrant-yame-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/products/51y_ziDPzYL.jpg?v=1706426301",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Yame"
+    ],
+    "description": [
+     "Yame"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": [
+    "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes.",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/nishio-bloom-matcha",
+   "name": "Nishio Bloom Matcha",
+   "url": "https://naokimatcha.com/products/nishio-bloom-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/NishioProductImage.jpg?v=1753260485",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Nishio"
+    ],
+    "description": [
+     "Nishio"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Aichi"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/organic-first-spring-blend-matcha",
+   "name": "Organic First Spring Blend Matcha",
+   "url": "https://naokimatcha.com/products/organic-first-spring-blend-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/products/51AFWnh7iJL.jpg?v=1706426279",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": true,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "This is a versatile blend with dark, roasty notes and just a touch of earthy, vegetal flavors.",
+     "src": "description"
+    },
+    {
+     "w": "roasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "This is a versatile blend with dark, roasty notes and just a touch of earthy, vegetal flavors.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/superior-blend-matcha",
+   "name": "Superior Blend Matcha",
+   "url": "https://naokimatcha.com/products/superior-blend-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/products/812FyEigEcL_bed22125-5b0a-4a34-a980-39ced8414238.jpg?v=1707004513",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji",
+     "Kyoto"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Low bitterness with some umami and a super smooth mouthfeel.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Low bitterness with some umami and a super smooth mouthfeel.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Low bitterness with some umami and a super smooth mouthfeel.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/uji-harmony-matcha",
+   "name": "Uji Harmony Matcha",
+   "url": "https://naokimatcha.com/products/uji-harmony-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/amz_uji-harmony.jpg?v=1791426805",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "title": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": [
+    "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth and balanced for everyday drinking, it’s an easy next step for those who want to explore matcha beyond lattes.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/ujitawara-special",
+   "name": "Ujitawara Special Matcha",
+   "url": "https://naokimatcha.com/products/ujitawara-special",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/71KcKcmZ7GL._SL1500.jpg?v=1707959549",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Gokou",
+     "Ujihikari"
+    ]
+   },
+   "place": {
+    "title": [
+     "Ujitawara"
+    ],
+    "description": [
+     "Uji",
+     "Kyoto"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "taste_words": [],
+   "cultivar_best": [
+    "Gokou",
+    "Ujihikari"
+   ]
+  }
+ ]
+}
