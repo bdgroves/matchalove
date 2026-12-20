@@ -49,7 +49,7 @@
     const price = t.x != null ? `<span class="price">${money(t.x, t.cur)}<small>per 30 g</small></span>` : '';
     return `<li class="tea">
       <h3><a href="${esc(t.pg)}">${esc(t.n)}</a></h3>
-      <div class="buy">${price}<a class="btn" href="${esc(t.u)}" rel="noopener" target="_blank">${esc(D.shops[t.s])} ↗</a></div>
+      <div class="buy">${price}<a class="btn" href="${esc(t.u)}" rel="noopener sponsored" target="_blank">Buy at ${esc(D.shops[t.s])} ↗</a><a class="more" href="${esc(t.pg)}">Read more →</a></div>
       <div class="meta">${meta.join(' · ')}</div>
       ${t.t ? `<p class="taste">“${esc(t.t.length > 180 ? t.t.slice(0, 177).replace(/\s+\S*$/, '') + '…' : t.t)}”</p>` : ''}
       ${t.d && t.d.length ? `<div class="flag">⚑ ${esc(t.d.join('; '))}</div>` : ''}

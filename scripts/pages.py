@@ -4,7 +4,7 @@ Called by site.py. Everything comes from data/: data/cultivars.yml for what grow
 researchers and sellers say about each plant, and the taste words in the shop
 observations for how each shop describes each tea (scored by taste.profile()).
 """
-import html, json, re
+import html, json, re, urllib.parse
 from collections import Counter
 from pathlib import Path
 import yaml
@@ -13,6 +13,24 @@ import taste as T
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
 SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo'}
+AFF = {}
+
+
+def aff_active():
+    return any(((v or {}).get('param') or (v or {}).get('tag') or '').strip() for v in AFF.values() if isinstance(v, dict))
+
+
+def amazon_tag():
+    return ((AFF.get('amazon') or {}).get('tag') or '').strip()
+
+
+def disclosure():
+    """One honest line, shown only once some link actually earns a commission."""
+    if not aff_active():
+        return ''
+    return ('<p class="disclose">Some shop links on MatchaLove earn a small commission when you buy, at no extra cost to you. '
+            + ('As an Amazon Associate MatchaLove earns from qualifying purchases. ' if amazon_tag() else '')
+            + 'It never changes what a page says about a tea.</p>')
 LEVEL_WORD = {None: 'not described', 0: 'said to be low', 1: 'a little', 2: 'some', 3: 'lots'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">')
@@ -316,6 +334,7 @@ def taste_page(n_rows, n_desc):
     <label>Shop <select id="opt-shop"><option value="">Any</option><option value="yunomi">Yunomi</option><option value="kettl">Kettl</option><option value="nio">Nio Teas</option><option value="ippodo">Ippodo</option></select></label></div>
   <p id="match-count" class="count" aria-live="polite"></p>
   <ol id="matches" class="matches"></ol>
+  {disclosure()}
 </section>
 <section class="lesson" id="how">
   <h2>How the profiles are made</h2>
@@ -336,7 +355,9 @@ def taste_page(n_rows, n_desc):
 ''' + foot(up)
 
 
-def build(teas, shop_link_fn, clean_name):
+def build(teas, shop_link_fn, clean_name, aff=None):
+    global AFF
+    AFF = aff or {}
     """Write docs/cultivars/**, docs/taste/ and docs/taste-data.js."""
     src = yaml.safe_load((DATA / 'sources.yml').read_text())
     cults = yaml.safe_load((DATA / 'cultivars.yml').read_text())
@@ -534,7 +555,8 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
     <p class="kicker"><a href="{up}#teas">Every tea</a> · {meta}</p>
     <h1 class="tea-h1">{esc(name)}</h1>
     <p class="chips">{chips}</p>
-    <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="noopener">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
+    <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="noopener sponsored">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
+      {f'<a class="btn btn-ghost" href="https://www.amazon.com/s?k={urllib.parse.quote_plus(name + " matcha")}&amp;tag={urllib.parse.quote(amazon_tag())}" rel="noopener sponsored">Also look on Amazon ↗</a>' if amazon_tag() else ''}
       <a class="btn btn-ghost" href="{up}taste/?tea={esc(t["id"])}">Find teas like this →</a></p>
   </div>
 </section>
@@ -546,6 +568,7 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
   {f'<div class="tgrid{" borrowed" if borrowed else ""}" role="table" aria-label="Taste, read from the shop&rsquo;s description">{bars}</div>' if (own or borrowed) else ''}
   {f'<p class="small">Typical of {esc(cvs[0])}: the rounded average across its teas with tasting notes. This tea may differ. <a href="{up}cultivars/{cults_by_name[cvs[0]]["slug"]}/">See {esc(cvs[0])}</a></p>' if borrowed else ''}
   <p class="small">Read from the shop&rsquo;s own words, not measured in a lab. <a href="{up}taste/#how">How</a></p>
+  {disclosure()}
 </section>
 <section class="lesson" id="why"><p class="layer">Level 2 · Go deeper</p><h2>Why it tastes this way</h2>
   <h3 class="sub">The plant</h3>{cult_html}

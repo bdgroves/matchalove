@@ -1,18 +1,29 @@
 # Shop links on the site go through one place, so a referral code can be added
 # once a shop approves MatchaLove. Leave `param` empty until then: links go
-# straight to the shop with nothing added.
+# straight to the shop with nothing added. As soon as any code is set, every
+# page with buy links says so in one line (FTC), next to the links.
 #
 #   param: query string added to every product link, e.g. "ref=matchalove"
-#   program: where to apply
+#   program: where to apply · terms: what we found (Dec 2026)
 yunomi:
   param: ""
   program: https://yunomi.life/pages/yunomi-curators
+  terms: "Yunomi Curators, open beta: 20% on referrals, paid in store credit; log in, then register as a curator."
 ippodo:
   param: ""
   program: https://ippodotea.com/pages/affiliate-agreement
+  terms: "10% of subtotal, 14-day click window, paid monthly; run by Menos US Inc. Rules: disclose next to every link; no health claims of any kind."
 kettl:
   param: ""
   program: null
+  terms: "No public program found; ask."
 nio:
   param: ""
   program: null
+  terms: "No public program found; ask (info@nioteas.com)."
+# Amazon Associates: once `tag` holds a tracking ID (e.g. matchalove-20), each tea page adds an
+# "Also look on Amazon" search link, and the Amazon line joins the disclosure. Amazon reviews an
+# account after its first three qualifying sales, which must come within 180 days.
+amazon:
+  tag: ""
+  program: https://affiliate-program.amazon.com/

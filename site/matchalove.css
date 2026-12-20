@@ -363,3 +363,11 @@ a.chip:hover { background: var(--b4); }
 .from-tea { font-size: .92rem; background: var(--paper-lift); border-left: 3px solid var(--matcha); padding: .5rem .8rem; margin: 0 0 .6rem; }
 .tea h3 a { color: inherit; text-decoration: none; } .tea h3 a:hover { color: var(--matcha); text-decoration: underline; }
 .tgrid.borrowed { opacity: .85; border-left: 3px dashed var(--wire); padding-left: .8rem; }
+/* the whole tea card opens its page; the buy button stays its own link */
+.tea { position: relative; }
+.tea h3 a::after { content: ""; position: absolute; inset: 0; }
+.tea:hover { background: var(--paper-lift); }
+.tea .buy a { position: relative; z-index: 1; }
+.tea .more { font: .72rem var(--font-mono); color: var(--matcha); text-decoration: none; }
+.tea:hover .more { text-decoration: underline; }
+.disclose { font-size: .78rem; color: var(--ink-faint); margin-top: 1rem; }

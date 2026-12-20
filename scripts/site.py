@@ -327,6 +327,7 @@ def page(teas, summary, aff, mine, geo):
   </div>
   <ol class="list" id="list"></ol>
   <button type="button" id="more" class="more" hidden>Show more</button>
+  {pages.disclosure()}
 </section>
 
 <section id="disagree" class="disagree">
@@ -363,6 +364,7 @@ def page(teas, summary, aff, mine, geo):
 
 def main():
     teas, summary, aff, mine, geo = load()
+    pages.AFF = aff or {}
     DOCS.mkdir(exist_ok=True)
     (DOCS / 'cards').mkdir(exist_ok=True)
     for m in mine:
@@ -381,7 +383,7 @@ def main():
     (DOCS / 'learn').mkdir(exist_ok=True)
     (DOCS / 'learn' / 'index.html').write_text((ROOT / 'site' / 'learn.html').read_text())
     (DOCS / 'taste.js').write_text((ROOT / 'site' / 'taste.js').read_text())
-    made = pages.build(teas, lambda url, shop: shop_link(url, shop, aff), clean_name)
+    made = pages.build(teas, lambda url, shop: shop_link(url, shop, aff), clean_name, aff)
     print(f"cultivar pages: {made['cultivars']} · tea pages: {made['tea_pages']} · Find your matcha: {made['described']} of {made['teas']} teas placed")
     print(f"docs/index.html: {len(teas)} teas")
 
