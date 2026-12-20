@@ -201,7 +201,7 @@ def cultivar_page(c, stats, overall, n_all, src, shop_link, clean_name):
         lv = t['_lv']
         has = any(v is not None for v in lv)
         note = (t.get('taste') or {}).get('value')
-        rows += (f'<li class="ct"><a href="{esc(shop_link(t["url"], t["shop"]))}" rel="noopener">{esc(clean_name(t["name"])[:90])}</a>'
+        rows += (f'<li class="ct"><a href="{up}{tea_path(t)}">{esc(clean_name(t["name"])[:90])}</a>'
                  f'<span class="ct-m">{SHOP_NAMES[t["shop"]]}{" · " + esc(", ".join(t.get("prefecture") or [])) if t.get("prefecture") else ""}</span>'
                  + (mini(lv, clean_name(t['name'])) if has else '<span class="small">no tasting notes from the shop</span>')
                  + (f'<span class="ct-note">“{esc(note[:140])}”</span>' if note else '') + '</li>')
@@ -368,7 +368,7 @@ def build(teas, shop_link_fn, clean_name):
             return 'no ' + o['w']
         why = {a: sorted({say(o) for o in ev[a]})[:4] for a in T.AXIS_KEYS if ev[a]}
         cv = (t.get('cultivar_best') or [None])[0]
-        rows.append({'id': t['id'], 'n': clean_name(t['name']), 's': t['shop'], 'u': shop_link_fn(t['url'], t['shop']),
+        rows.append({'id': t['id'], 'n': clean_name(t['name']), 's': t['shop'], 'u': shop_link_fn(t['url'], t['shop']), 'pg': tea_path(t),
                      'c': t.get('cultivar_best') or [], 'cs': slug_of.get(cv), 'f': t.get('prefecture') or [],
                      'lv': lv, 'cl': cult_lv.get(cv) if cv else None, 'w': why,
                      'x': round(t['price_per_g'] * 30, 2) if t.get('price_per_g') else None, 'cur': t.get('currency')})
@@ -380,4 +380,208 @@ def build(teas, shop_link_fn, clean_name):
     (DOCS / 'taste').mkdir(exist_ok=True)
     (DOCS / 'taste' / 'index.html').write_text(taste_page(len(rows), n_desc).replace(
         '<script src="../taste.js" defer></script>', '<script src="../taste-data.js" defer></script><script src="../taste.js" defer></script>'))
-    return {'cultivars': len(cults), 'described': n_desc, 'teas': len(rows)}
+    n_pages = build_teas(teas, shop_link_fn, clean_name, cult_lv)
+    return {'cultivars': len(cults), 'described': n_desc, 'teas': len(rows), 'tea_pages': n_pages}
+
+
+# ── one page per tea ───────────────────────────────────────────────────────
+
+def tea_path(t):
+    """tea/<shop>/<handle>/ : stable, from the shop's own product handle."""
+    shop, handle = t['id'].split('/', 1)
+    h = re.sub(r'-+', '-', re.sub(r'[^a-z0-9-]', '-', handle.lower())).strip('-')[:90] or 'tea'
+    return f'tea/{shop}/{h}/'
+
+
+AXIS_PLAIN = {'sweet': 'sweet', 'umami': 'savoury (umami)', 'astringent': 'astringent', 'creamy': 'creamy',
+              'vegetal': 'green and vegetal', 'nutty': 'nutty'}
+
+
+def plain_summary(lv):
+    """One plain sentence from the levels."""
+    hi = [AXIS_PLAIN[a] for a, v in zip(T.AXIS_KEYS, lv) if v and v >= 2]
+    mid = [AXIS_PLAIN[a] for a, v in zip(T.AXIS_KEYS, lv) if v == 1]
+    low = [AXIS_PLAIN[a] for a, v in zip(T.AXIS_KEYS, lv) if v == 0]
+    def join(x):
+        return x[0] if len(x) == 1 else ', '.join(x[:-1]) + ' and ' + x[-1]
+    bits = []
+    if hi:
+        bits.append('mostly ' + join(hi))
+    if mid:
+        bits.append(('with a little ' if hi else 'a little ') + join(mid).replace('savoury (umami)', 'umami'))
+    s = 'The shop describes it as ' + ', '.join(bits) if bits else ''
+    if low:
+        s += ('; ' if s else 'The shop says it is ') + ('low in ' if s else 'low in ') + join(low).replace('astringent', 'astringency').replace('sweet', 'sweetness')
+    return (s + '.') if s else 'The shop gives no tasting notes for this tea.'
+
+
+def why_lines(lv):
+    """Short, plain links from the profile to the science on the Learn page."""
+    out = []
+    lvd = dict(zip(T.AXIS_KEYS, lv))
+    if (lvd['umami'] or 0) >= 1 or (lvd['sweet'] or 0) >= 1:
+        out.append(('Sweet and savoury come from shade.', 'Weeks under cover push the leaf toward theanine, the savoury amino acid, and away from bitter catechins.', 'shade'))
+    if lvd['astringent'] is not None and lvd['astringent'] >= 2:
+        out.append(('The astringency is catechins.', 'They are the compounds mostly behind tea\'s bitter, puckery edge, and a leaf that gets more sun makes more of them.', 'shade'))
+    if lvd['astringent'] == 0:
+        out.append(('Smooth means few catechins.', 'A well-shaded leaf makes fewer of the compounds that turn tea bitter and dry.', 'shade'))
+    if (lvd['vegetal'] or 0) >= 1:
+        out.append(('That green taste comes with a green colour.', 'Shaded leaves build extra chlorophyll, which light and heat break down: keep the tin cold and dark.', 'green'))
+    out.append(('The grade on the tin is the shop\'s own call.', 'No official standard defines "ceremonial"; colour, aroma, taste and freshness tell you more.', 'grades'))
+    return out
+
+
+def nearest(t, teas, k=5, lv=None):
+    lv = lv or t['_lv']
+    if sum(v is not None for v in lv) < 2:
+        return []
+    def d(o):
+        s = n = 0
+        for a, b in zip(lv, o['_lv']):
+            if a is None and b is None:
+                continue
+            s += 0.9 if (a is None or b is None) else abs(a - b); n += 1
+        return s / n if n else 9
+    cands = [o for o in teas if o['id'] != t['id'] and sum(v is not None for v in o['_lv']) >= 3]
+    return sorted(cands, key=lambda o: (d(o), o['name']))[:k]
+
+
+def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None):
+    up = '../../../'
+    idx = {}
+    name = clean_name(t['name'])
+    lv = t['_lv']
+    prof = T.profile(t.get('taste_words'))
+    cvs = t.get('cultivar_best') or []
+    grade = next((g for k in ('tag', 'title', 'tags') for g in (t['grade'].get(k) or [])), None)
+    price = (f'{"¥" + format(round(t["price_per_g"] * 30), ",") if t.get("currency") == "JPY" else "$" + format(t["price_per_g"] * 30, ".2f")} per 30 g'
+             if t.get('price_per_g') else None)
+    buy = shop_link_fn(t['url'], t['shop'])
+    note = (t.get('taste') or {}).get('value')
+
+    # at a glance: one bar per taste. With no notes of its own, show its cultivar's typical profile, labelled.
+    own = sum(v is not None for v in lv) >= 1
+    borrowed = None
+    if not own and cvs and cult_lv and cult_lv.get(cvs[0]) and sum(v is not None for v in cult_lv[cvs[0]]) >= 2:
+        borrowed = cult_lv[cvs[0]]
+    show = lv if own else (borrowed or lv)
+    bars = ''
+    for (a, label, blurb), v in zip(T.AXES, show):
+        words = sorted({('no ' + o['w'] if o['mod'] == 'not' and not re.fullmatch(T.SOFTENERS, o['w']) else o['w']) for o in prof['evidence'][a]})[:4]
+        w = '' if v is None else ' '.join('<i class="on"></i>' if i < v else '<i></i>' for i in range(3)) if v else '<span class="md-low">low</span>'
+        bars += (f'<div class="tg"><span class="tg-l" title="{esc(blurb)}">{label}</span><span class="tg-d">{w or "<span class=md-na>not described</span>"}</span>'
+                 f'<span class="tg-w">{esc(", ".join(words))}</span></div>')
+    tags = ', '.join(t_ for t_ in prof['tags'] if t_ in ('floral', 'fruity', 'bright', 'bold', 'delicate'))
+
+    # cultivar blocks
+    cult_html = ''
+    for cv in cvs:
+        c = cults_by_name.get(cv)
+        if not c:
+            cult_html += f'<div class="cv"><h3>{esc(cv)}</h3><p>No cultivar page yet.</p></div>'
+            continue
+        facts = ''.join(f'<li><b>{esc(f["k"])}:</b> {esc(f["v"])}{cite(f["refs"], src, idx)}</li>' for f in c.get('facts', [])[:3])
+        lit = ''.join(f'<li>{esc(x["text"])}{cite(x["refs"], src, idx)}</li>' for x in c.get('taste', [])[:2])
+        sci = ''.join(f'<li>{esc(x["text"])}{cite(x["refs"], src, idx)}</li>' for x in c.get('science', []))
+        cult_html += f'''<div class="cv"><h3><a href="{up}cultivars/{c["slug"]}/">{esc(c["name"])}</a> <span class="jp">{esc(c.get("jp", ""))}</span></h3>
+  <p class="small">{esc(c.get("family", ""))}</p><ul class="lit">{facts}</ul>
+  <p class="sub-k">What it tastes like, by reputation</p><ul class="lit">{lit}</ul>
+  {f'<p class="sub-k">The chemistry</p><ul class="lit">{sci}</ul>' if sci else ''}
+  <p><a href="{up}cultivars/{c["slug"]}/">All about {esc(c["name"])} →</a></p></div>'''
+    if len(cvs) > 1:
+        cult_html = f'<p>A blend of {len(cvs)} cultivars, each bringing its own character:</p>' + cult_html
+    if not cvs:
+        cult_html = '<p>The shop doesn&rsquo;t say which cultivar this is. <a href="' + up + 'cultivars/">Meet the cultivars</a> to see what&rsquo;s out there.</p>'
+
+    why = ''.join(f'<li><b>{esc(h)}</b> {esc(b)} <a href="{up}learn/#{sec}">The science, with sources →</a></li>' for h, b, sec in why_lines(lv))
+
+    # similar
+    sims = nearest(t, teas, lv=None if own else borrowed)
+    sim_html = ''.join(f'<li class="ct"><a href="{up}{tea_path(o)}">{esc(clean_name(o["name"])[:80])}</a> <span class="ct-m">{SHOP_NAMES[o["shop"]]}{" · " + esc(", ".join(o.get("cultivar_best") or [])) if o.get("cultivar_best") else ""}</span>{mini(o["_lv"], clean_name(o["name"]))}</li>' for o in sims)
+    same = [o for o in teas if o['id'] != t['id'] and cvs and set(cvs) & set(o.get('cultivar_best') or [])][:6]
+    same_html = ''.join(f'<li class="ct"><a href="{up}{tea_path(o)}">{esc(clean_name(o["name"])[:80])}</a> <span class="ct-m">{SHOP_NAMES[o["shop"]]}</span></li>' for o in same)
+
+    # deep dive
+    ev_rows = ''.join(f'<tr><td>{esc(o["w"])}</td><td>{esc(o["taste"])}</td><td>{ {"": "counts 1", "hint": "hedged: ½", "not": "says low"}[o["mod"]] }</td><td>{esc(o.get("src", ""))}</td><td class="q">{esc(o["q"])}</td></tr>'
+                      for o in (t.get('taste_words') or []))
+    scoring = ''
+    for a, label, _ in T.AXES:
+        e = prof['evidence'][a]
+        pos = sum(0.5 if o['mod'] == 'hint' else 1 for o in e if o['mod'] != 'not')
+        neg = sum(1 for o in e if o['mod'] == 'not')
+        scoring += f'<tr><td>{label}</td><td>{pos:g}</td><td>{neg}</td><td>{LEVEL_WORD[prof["levels"][a]]}</td></tr>'
+    def where(field):
+        f = t.get(field) or {}
+        if isinstance(f, dict) and 'value' in f:
+            return f'{esc(f["value"])} <span class="small">(from the {esc(f["from"])})</span>'
+        if isinstance(f, dict):
+            return '; '.join(f'{esc(", ".join(v))} <span class="small">(from the {esc(k)})</span>' for k, v in f.items()) or '–'
+        return esc(f)
+    record = ''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k, v in (
+        ('Shop', SHOP_NAMES[t['shop']]), ('Producer', where('producer')), ('Cultivar', where('cultivar')),
+        ('Single cultivar', {True: 'yes', False: 'no (a blend)', None: 'not stated'}[t.get('single_cultivar')]),
+        ('Place', where('place')), ('Prefecture', esc(', '.join(t.get('prefecture') or [])) or '–'),
+        ('Grade', where('grade')), ('Organic', 'yes' if t.get('organic') else 'not stated'),
+        ('Price', esc(price or '–')), ('Disagreements', esc('; '.join(t.get('disagrees') or [])) or 'none')))
+    raw = json.dumps({k: v for k, v in t.items() if not k.startswith('_')}, ensure_ascii=False, indent=1)
+
+    meta = ' · '.join(x for x in [SHOP_NAMES[t['shop']], esc((t.get('producer') or {}).get('value', '')), esc(', '.join(t.get('prefecture') or [])), esc(grade or ''), 'organic' if t.get('organic') else ''] if x)
+    chips = ''.join(f'<a class="chip" href="{up}cultivars/{cults_by_name[c]["slug"]}/">{esc(c)}</a>' if c in cults_by_name else f'<span class="chip">{esc(c)}</span>' for c in cvs)
+    desc = f'{name}: how it tastes, the cultivar and the science behind it, teas like it, and every source.'
+    return head(name, desc, tea_path(t), up, 'teapage') + f'''
+<section class="hero hero-learn hero-tea">
+  <div class="hero-in">
+    <p class="kicker"><a href="{up}#teas">Every tea</a> · {meta}</p>
+    <h1 class="tea-h1">{esc(name)}</h1>
+    <p class="chips">{chips}</p>
+    <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="noopener">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
+      <a class="btn btn-ghost" href="{up}taste/?tea={esc(t["id"])}">Find teas like this →</a></p>
+  </div>
+</section>
+<main class="learn-main lesson-wrap">
+<nav class="toc toc-paper" aria-label="On this page"><a href="#glance">At a glance</a><a href="#why">Why it tastes this way</a><a href="#like">Teas like this</a><a href="#deep">Deep dive</a></nav>
+<section class="lesson" id="glance"><p class="layer">Level 1 · The basics</p><h2>At a glance</h2>
+  <p class="plain">{esc(plain_summary(lv)) if own else ("The shop gives no tasting notes for this tea." + (f" Here is how the shops describe {esc(cvs[0])} teas in general, as a starting point:" if borrowed else ""))}{(" Also called " + esc(tags) + ".") if tags else ""}</p>
+  {f'<blockquote class="shopnote">“{esc(note)}”<cite>{SHOP_NAMES[t["shop"]]}</cite></blockquote>' if note else ''}
+  {f'<div class="tgrid{" borrowed" if borrowed else ""}" role="table" aria-label="Taste, read from the shop&rsquo;s description">{bars}</div>' if (own or borrowed) else ''}
+  {f'<p class="small">Typical of {esc(cvs[0])}: the rounded average across its teas with tasting notes. This tea may differ. <a href="{up}cultivars/{cults_by_name[cvs[0]]["slug"]}/">See {esc(cvs[0])}</a></p>' if borrowed else ''}
+  <p class="small">Read from the shop&rsquo;s own words, not measured in a lab. <a href="{up}taste/#how">How</a></p>
+</section>
+<section class="lesson" id="why"><p class="layer">Level 2 · Go deeper</p><h2>Why it tastes this way</h2>
+  <h3 class="sub">The plant</h3>{cult_html}
+  <h3 class="sub">The growing</h3><ul class="lit why">{why}</ul>
+</section>
+<section class="lesson" id="like"><h2>Teas like this</h2>
+  {f'<p class="small">Closest by taste{" to a typical " + esc(cvs[0]) if borrowed else ""}, across every shop:</p><ul class="ct-list sim">{sim_html}</ul>' if sim_html else '<p>Not enough tasting notes to match this one by taste.</p>'}
+  {f'<h3 class="sub">Also {esc(" and ".join(cvs))}</h3><ul class="ct-list same">{same_html}</ul>' if same_html else ''}
+</section>
+<section class="lesson" id="deep"><p class="layer">Level 3 · The deep dive</p><h2>For the nerds</h2>
+  <p>Everything behind this page, so you can check the work.</p>
+  <details open><summary>The record, field by field, and where each came from</summary><table class="rec">{record}</table></details>
+  <details><summary>Every taste word the shop used ({len(t.get("taste_words") or [])})</summary>
+    {f'<div class="tblwrap"><table class="ev"><thead><tr><th>Word</th><th>Taste</th><th>Counts as</th><th>From</th><th>Sentence</th></tr></thead><tbody>{ev_rows}</tbody></table></div>' if ev_rows else '<p>None.</p>'}</details>
+  <details><summary>How the levels were worked out</summary>
+    <p>Each mention counts 1, a hedged one (&ldquo;a hint of&rdquo;) &frac12;. A taste with no mentions but a denial (&ldquo;no bitterness&rdquo;; for astringency also &ldquo;smooth&rdquo;, &ldquo;mellow&rdquo;) is <em>low</em>; so is astringency when denials outnumber mentions. Otherwise under 1.5 is a little, under 3 some, 3 or more lots.</p>
+    <table class="rec"><thead><tr><th>Taste</th><th>Mentions</th><th>Denials</th><th>Level</th></tr></thead><tbody>{scoring}</tbody></table>
+    <p class="small">Code: <a href="https://github.com/bdgroves/matchalove/blob/main/scripts/taste.py">scripts/taste.py</a>.</p></details>
+  <details><summary>The raw observation (JSON)</summary><pre class="raw">{esc(raw)}</pre>
+    <p class="small">From <a href="https://github.com/bdgroves/matchalove/blob/main/data/observations/{t["shop"]}.json">data/observations/{t["shop"]}.json</a>, rebuilt every Monday from the shop&rsquo;s catalog. Data CC BY 4.0.</p></details>
+</section>
+{f'<section class="lesson sources"><h2>Sources</h2>{source_list(idx, src)}<p class="small">The growing notes link to the Learn page, which cites its own sources.</p></section>' if idx else ''}
+</main>
+''' + foot(up)
+
+
+def build_teas(teas, shop_link_fn, clean_name, cult_lv=None):
+    src = yaml.safe_load((DATA / 'sources.yml').read_text())
+    cults = yaml.safe_load((DATA / 'cultivars.yml').read_text())
+    by_name = {c['name']: c for c in cults}
+    seen = set()
+    for t in teas:
+        p = tea_path(t)
+        assert p not in seen, p
+        seen.add(p)
+        d = DOCS / p
+        d.mkdir(parents=True, exist_ok=True)
+        (d / 'index.html').write_text(tea_page(t, teas, by_name, src, shop_link_fn, clean_name, cult_lv))
+    return len(seen)

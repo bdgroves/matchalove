@@ -12,6 +12,7 @@
     set(v) { try { localStorage.setItem('matchalove.tried', JSON.stringify(v)); } catch (e) {} },
   };
   let tried = store.get().filter(x => byId[x.id]);
+  const fromTea = byId[new URLSearchParams(location.search).get('tea')];
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   /* which levels to use for a tea: its own, or (if asked, and it has none) its cultivar's */
@@ -44,6 +45,7 @@
     const res = [];
     for (const t of D.teas) {
       if (shop && t.s !== shop) continue;
+      if (fromTea && t.id === fromTea.id) continue;          // don't recommend the tea you started from
       const L = levels(t, allowCult); if (!L) continue;
       let pen = 0, w = 0;
       for (const [a, v] of Object.entries(want)) { pen += gap(v, L.lv[AX.indexOf(a)]); w += 1; }
@@ -86,8 +88,8 @@
       const t = r.t, price = t.x ? ` · ${t.cur === 'JPY' ? '¥' + Math.round(t.x).toLocaleString() : '$' + t.x.toFixed(2)} / 30 g` : '';
       const cult = t.c.length ? (t.cs ? `<a href="../cultivars/${t.cs}/">${esc(t.c.join(', '))}</a>` : esc(t.c.join(', '))) : 'cultivar not named';
       return `<li class="m">${hasPrefs ? `<span class="m-pct" aria-label="${r.pct} percent match">${r.pct}</span>` : ''}
-        <div class="m-body"><a class="m-name" href="${esc(t.u)}" rel="noopener">${esc(t.n)}</a>
-        <span class="m-meta">${esc(D.shops[t.s])} · ${cult}${t.f.length ? ' · ' + esc(t.f.join(', ')) : ''}${price}</span>
+        <div class="m-body"><a class="m-name" href="../${esc(t.pg)}">${esc(t.n)}</a>
+        <span class="m-meta"><a href="${esc(t.u)}" rel="noopener">${esc(D.shops[t.s])} ↗</a> · ${cult}${t.f.length ? ' · ' + esc(t.f.join(', ')) : ''}${price}</span>
         ${mini(r.L.lv)}${r.L.from === 'cultivar' ? '<span class="small"> profile from its cultivar: the shop has no tasting notes</span>' : ''}
         ${hasPrefs ? `<span class="m-why">${why(r, want)}</span>` : ''}</div>
         <span class="m-rate"><button type="button" data-rate="1" data-id="${esc(t.id)}" aria-label="I loved ${esc(t.n)}">👍</button><button type="button" data-rate="-1" data-id="${esc(t.id)}" aria-label="Not for me: ${esc(t.n)}">👎</button></span></li>`;
@@ -98,7 +100,7 @@
     $('#tried').innerHTML = tried.map(x => {
       const t = byId[x.id], L = levels(t, true);
       return `<li class="tr ${x.r > 0 ? 'yes' : 'no'}"><span class="tr-r">${x.r > 0 ? '👍' : '👎'}</span>
-        <span class="tr-n">${esc(t.n)} <span class="small">${esc(D.shops[t.s])}</span></span>
+        <span class="tr-n"><a href="../${esc(t.pg)}">${esc(t.n)}</a> <span class="small">${esc(D.shops[t.s])}</span></span>
         ${L ? mini(L.lv) + (L.from === 'cultivar' ? `<span class="small">no notes from the shop; using ${esc(t.c[0])}’s profile</span>` : '')
             : '<span class="small">no notes from the shop and no cultivar profile, so it can’t steer the ranking yet</span>'}
         <button type="button" class="tr-x" data-del="${esc(x.id)}" aria-label="Remove ${esc(t.n)}">×</button></li>`;
@@ -142,6 +144,15 @@
   if (like && D.cultivars[like]) {
     D.cultivars[like].lv.forEach((v, i) => { if (v !== null) { const inp = document.querySelector(`input[name="d-${AX[i]}"][value="${v}"]`); if (inp) inp.checked = true; } });
     $('#match-count').dataset.like = D.cultivars[like].name;
+  }
+  // ?tea=<id> : start from one tea's taste ("Find teas like this")
+  if (fromTea) {
+    const L = levels(fromTea, true);
+    if (L) L.lv.forEach((v, i) => { if (v !== null) { const inp = document.querySelector(`input[name="d-${AX[i]}"][value="${v}"]`); if (inp) inp.checked = true; } });
+    const note = document.createElement('p'); note.className = 'from-tea';
+    note.innerHTML = L ? `Dials set from <a href="../${esc(fromTea.pg)}">${esc(fromTea.n)}</a>. Change any of them, or rate teas below.`
+                       : `<a href="../${esc(fromTea.pg)}">${esc(fromTea.n)}</a> has no tasting notes yet, so there's no taste to start from.`;
+    $('#dials').prepend(note);
   }
   renderTried(); rank();
 })();

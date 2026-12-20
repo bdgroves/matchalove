@@ -9,6 +9,7 @@ import html, json, math, re
 from datetime import date
 from pathlib import Path
 import yaml
+import pages
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
@@ -95,6 +96,7 @@ def compact(teas, aff):
             't': (t.get('taste') or {}).get('value'),
             'd': t.get('disagrees') or [],
             'sc': t.get('single_cultivar'),
+            'pg': pages.tea_path(t),
         })
     rows.sort(key=lambda r: r['n'].lower())
     return rows
@@ -310,6 +312,7 @@ def page(teas, summary, aff, mine, geo):
 
 <section id="teas" class="teas">
   <h2>Every tea</h2>
+  <p class="intro">Tap a tea for its own page: how it tastes, the cultivar and the science behind it, teas like it, and every source, from the basics down to the raw data. Or <a href="taste/">dial in your taste</a> and let MatchaLove find yours.</p>
   <div class="controls">
     <label class="search"><span class="vh">Search</span><input type="search" id="q" placeholder="Search a tea, farm, cultivar or place…" autocomplete="off"></label>
     <div class="selects">
@@ -378,9 +381,8 @@ def main():
     (DOCS / 'learn').mkdir(exist_ok=True)
     (DOCS / 'learn' / 'index.html').write_text((ROOT / 'site' / 'learn.html').read_text())
     (DOCS / 'taste.js').write_text((ROOT / 'site' / 'taste.js').read_text())
-    import pages
     made = pages.build(teas, lambda url, shop: shop_link(url, shop, aff), clean_name)
-    print(f"cultivar pages: {made['cultivars']} · Find your matcha: {made['described']} of {made['teas']} teas placed")
+    print(f"cultivar pages: {made['cultivars']} · tea pages: {made['tea_pages']} · Find your matcha: {made['described']} of {made['teas']} teas placed")
     print(f"docs/index.html: {len(teas)} teas")
 
 

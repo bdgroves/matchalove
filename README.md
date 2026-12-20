@@ -44,6 +44,11 @@ hillside, how it tastes, and where the sellers disagree.
   where it came from, its parents, when it is picked, what growers, researchers and sellers say it tastes like,
   and how the shops describe its teas. Every fact cites `data/sources.yml`; the plants live in
   [`data/cultivars.yml`](data/cultivars.yml), and disagreements (Gokou's year, Seimei's harvest) keep every answer.
+- **A page for every tea** (`docs/tea/<shop>/<handle>/`): at a glance (taste in plain words, the shop's note,
+  buy link), why it tastes this way (its cultivar's facts, reputation and chemistry, cited; the shade science
+  linked to the Learn page), teas like it, and a deep dive for the nerds: every field and where it came from,
+  every taste word with its sentence, the level arithmetic and the raw JSON. Teas with no notes show their
+  cultivar's typical profile, labelled as such.
 - **[Find your matcha](https://brooksgroves.com/matchalove/taste/)**: six dials (sweet, umami, astringent,
   creamy, vegetal, nutty) and a 👍 / 👎 list of teas you've tried rank every tea with tasting notes.
 - **How taste profiles are made:** [`scripts/taste.py`](scripts/taste.py) reads each shop description for
