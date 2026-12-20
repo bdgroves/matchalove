@@ -36,6 +36,16 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The resulting matcha is vibrant, smooth, rich, and verdant—expressing the terroir that Kagoshima is known for and showcasing the Yamaguchi family’s dedication to organic craft production.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Asanoka"
    ]
@@ -67,6 +77,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -94,6 +105,16 @@
    "single_cultivar": false,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Remarkably rich, smooth, and fresh, Fuujun is a matcha of unparalleled quality.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -127,6 +148,24 @@
     "Kyoto",
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "When whisked as usucha, a sweet and plush profile presents flavors of marshmallow root and butter.",
+     "src": "description"
+    },
+    {
+     "w": "butter",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "When whisked as usucha, a sweet and plush profile presents flavors of marshmallow root and butter.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Asahi",
     "Saemidori"
@@ -158,6 +197,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -186,6 +226,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A blend of regional cultivars, Hakusan is a powerful matcha with a deep green hue and velvety texture.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "A blend of regional cultivars, Hakusan is a powerful matcha with a deep green hue and velvety texture.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -209,6 +267,56 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Hanaka is a smooth and decadent Matcha with a satisfying dark chocolate aroma.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Hanaka translates to \"Summer flower\" and embodies the soft, sweet breezes of southern Japan.",
+     "src": "description"
+    },
+    {
+     "w": "flower",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "Hanaka translates to \"Summer flower\" and embodies the soft, sweet breezes of southern Japan.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Hanaka translates to \"Summer flower\" and embodies the soft, sweet breezes of southern Japan.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Yame represents the future of Matcha production and Hanaka embodies what we love about this region: incredible fragrance, low astringency, a soft cocoa-y nuttiness, and an undeniable value.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Yame represents the future of Matcha production and Hanaka embodies what we love about this region: incredible fragrance, low astringency, a soft cocoa-y nuttiness, and an undeniable value.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -235,6 +343,24 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This process gently caramelizes sugars in the leaf, resulting in a matcha with intense aromatics, a remarkable depth of flavor, and a profound lingering umami.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This process gently caramelizes sugars in the leaf, resulting in a matcha with intense aromatics, a remarkable depth of flavor, and a profound lingering umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -259,6 +385,16 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "A rich and nutty profile balanced by a bracing freshness makes this one of the most balanced and satisfying latte options in out catalog.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -282,6 +418,56 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Celebrated for its nutty aroma, velvety texture, and delicate, sweet finish, Hukuju has become an ultra-limited offering due to its enduring popularity.",
+     "src": "description"
+    },
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Celebrated for its nutty aroma, velvety texture, and delicate, sweet finish, Hukuju has become an ultra-limited offering due to its enduring popularity.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Celebrated for its nutty aroma, velvety texture, and delicate, sweet finish, Hukuju has become an ultra-limited offering due to its enduring popularity.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Celebrated for its nutty aroma, velvety texture, and delicate, sweet finish, Hukuju has become an ultra-limited offering due to its enduring popularity.",
+     "src": "description"
+    },
+    {
+     "w": "milky",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "For those seeking a luxurious, everyday matcha, with notes of chestnut, pistachio, and a refined milky texture Hukuju remains the pinnacle.",
+     "src": "description"
+    },
+    {
+     "w": "chestnut",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "For those seeking a luxurious, everyday matcha, with notes of chestnut, pistachio, and a refined milky texture Hukuju remains the pinnacle.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -316,6 +502,16 @@
     "Kyoto",
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Made from a blend of Asahi, Saemidori, Okumidori—three of our favorite cultivars—Kasumi is an exquisite koicha grade matcha with a rich profile and creamy profile.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Asahi",
     "Okumidori",
@@ -343,6 +539,24 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "cream",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A koicha matcha of the highest order, Kiwami presents notes of dark chocolate and melted cream with an incredibly smooth and decadent texture.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A koicha matcha of the highest order, Kiwami presents notes of dark chocolate and melted cream with an incredibly smooth and decadent texture.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -377,6 +591,48 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Utilizing a blend of Samidori, Asahi, Uji Hikari, and Yabukita tea cultivars, Kiyona boasts a sweet and nutty profile with a perfectly balanced umami and intense jade hue—everything we love about the very best Uji Matcha",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Utilizing a blend of Samidori, Asahi, Uji Hikari, and Yabukita tea cultivars, Kiyona boasts a sweet and nutty profile with a perfectly balanced umami and intense jade hue—everything we love about the very best Uji Matcha",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Utilizing a blend of Samidori, Asahi, Uji Hikari, and Yabukita tea cultivars, Kiyona boasts a sweet and nutty profile with a perfectly balanced umami and intense jade hue—everything we love about the very best Uji Matcha",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Utilizing a blend of Samidori, Asahi, Uji Hikari, and Yabukita tea cultivars, Kiyona boasts a sweet and nutty profile with a perfectly balanced umami and intense jade hue—everything we love about the very best Uji Matcha",
+     "src": "description"
+    },
+    {
+     "w": "nut",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "The profile of this matcha allows for usucha preparation while pairing beautifully with milk and nut milks, making it an offering with unrivaled versatility.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Asahi",
     "Samidori",
@@ -409,6 +665,16 @@
     "Kyoto",
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Lead by a fragrant toasty aroma, Kogetsu offers a rich profile at an incredible value.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -436,6 +702,48 @@
    "currency": "USD",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Kohata is built on the Samidori cultivar which is famed for its soft sweetness, bright green color, and elegant finish.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Kohata is built on the Samidori cultivar which is famed for its soft sweetness, bright green color, and elegant finish.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Kohata is built on the Samidori cultivar which is famed for its soft sweetness, bright green color, and elegant finish.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "We love this matcha for a lighter more refreshing experience that boasts a pillowy mouthfeel, rich fragrance, and a balanced umami.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "We love this matcha for a lighter more refreshing experience that boasts a pillowy mouthfeel, rich fragrance, and a balanced umami.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Samidori"
@@ -466,6 +774,24 @@
     "Kyoto",
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, creamy, and packed with a dynamic umami, this matcha represents an exceptional value for an elevated daily offering.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, creamy, and packed with a dynamic umami, this matcha represents an exceptional value for an elevated daily offering.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -493,6 +819,40 @@
    "currency": "USD",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Produced in collaboration with one of our most trusted partners in Uji, Okuju Matcha is based on 100% Okumidori tencha that is gently fired to impart a subtle, nutty perfume.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Produced in collaboration with one of our most trusted partners in Uji, Okuju Matcha is based on 100% Okumidori tencha that is gently fired to impart a subtle, nutty perfume.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A clean, supple mouthfeel and soaring sweetness come together to create a luxurious experience—equally compelling as a hot latte, sparkling matcha, or iced shot.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "A clean, supple mouthfeel and soaring sweetness come together to create a luxurious experience—equally compelling as a hot latte, sparkling matcha, or iced shot.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -531,6 +891,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -559,6 +920,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -592,6 +954,32 @@
    "currency": "USD",
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The profile of the tea is incredibly balanced, with low astringency and a rich texture, making it a perfect platform for presenting terroir and expert processing.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "We recommend enjoying this tea as an usucha or sparkling matcha, where a rich sweetness and lingering umami shine.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "We recommend enjoying this tea as an usucha or sparkling matcha, where a rich sweetness and lingering umami shine.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -627,6 +1015,40 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Originally developed for high-grade sencha production, the cultivar is an excellent base for matcha due to its naturally low catechin and high amino acid levels, resulting in a tea with low bitterness and heightened swee",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Originally developed for high-grade sencha production, the cultivar is an excellent base for matcha due to its naturally low catechin and high amino acid levels, resulting in a tea with low bitterness and heightened swee",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "We recommend enjoying this tea as an usucha or sparkling matcha, where the soft spice and lingering umami can shine in full fidelity.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "We recommend enjoying this tea as an usucha or sparkling matcha, where the soft spice and lingering umami can shine in full fidelity.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okuyutaka"
    ]
@@ -656,6 +1078,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Ryokka is a rich and bold Matcha, meticulously selected from the very finest of this year’s harvest.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "With a complex and sophisticated profile, it captivates with its gentle, rounded sweetness and a delicate white sesame–like aroma — a harmony of depth and elegance.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "With a complex and sophisticated profile, it captivates with its gentle, rounded sweetness and a delicate white sesame–like aroma — a harmony of depth and elegance.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "With a complex and sophisticated profile, it captivates with its gentle, rounded sweetness and a delicate white sesame–like aroma — a harmony of depth and elegance.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -684,6 +1140,32 @@
    "single_cultivar": false,
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "almond",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Crafted from a blend of regional cultivars anchored by Yabukita, Ryokuan offers a soft, almond forward profile and a clean, lasting finish.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Crafted from a blend of regional cultivars anchored by Yabukita, Ryokuan offers a soft, almond forward profile and a clean, lasting finish.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Crafted from a blend of regional cultivars anchored by Yabukita, Ryokuan offers a soft, almond forward profile and a clean, lasting finish.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita"
@@ -722,6 +1204,32 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This specific selection presents a balanced and soft profile with a gentle nutiness and near endless umami.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This specific selection presents a balanced and soft profile with a gentle nutiness and near endless umami.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This specific selection presents a balanced and soft profile with a gentle nutiness and near endless umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -751,6 +1259,24 @@
    "currency": "USD",
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Fragrant, refreshing, and exceptionally smooth, it showcases the promising future of emerging Matcha production regions in Japan.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Fragrant, refreshing, and exceptionally smooth, it showcases the promising future of emerging Matcha production regions in Japan.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -793,6 +1319,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -836,6 +1363,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Tsuyuhikari"
    ]
@@ -862,6 +1390,48 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Seion is a beautiful, soft, and rich matcha from Nishio with an integrated profile reminiscent of creamy oats, fragrant California almonds, and fresh, savory hearts of palm.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Seion is a beautiful, soft, and rich matcha from Nishio with an integrated profile reminiscent of creamy oats, fragrant California almonds, and fresh, savory hearts of palm.",
+     "src": "description"
+    },
+    {
+     "w": "almonds",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Seion is a beautiful, soft, and rich matcha from Nishio with an integrated profile reminiscent of creamy oats, fragrant California almonds, and fresh, savory hearts of palm.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Seion is a beautiful, soft, and rich matcha from Nishio with an integrated profile reminiscent of creamy oats, fragrant California almonds, and fresh, savory hearts of palm.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Remarkably fragrant and sweet, Seion integrates seamlessly with milk and can shine on its own when whisked traditionally.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -880,6 +1450,16 @@
    "price_per_g": 1.6,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "An usucha grade matcha that possesses a character rich enough to shine through milk, Seisho showcases a complex profile of evergreen and pine with a pleasing, rich texture and lingering sweet finish.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -907,6 +1487,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -930,6 +1511,16 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Comprised of select first harvest leaves that are shaded for upwards of three weeks prior to harvest, Shinme is a dynamic matcha with that balances an invigorating freshness with a pervasive sweetness and lingering finis",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -966,6 +1557,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "which translates to a heightened umami and lingering sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "which translates to a heightened umami and lingering sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Coupled with the unique character that makes Asahi the most prestigious cultivar grown in Japan, the resulting tea rewards drinkers with a ultra refined experience, balancing the ambrosial qualities of Uji terroir with g",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Coupled with the unique character that makes Asahi the most prestigious cultivar grown in Japan, the resulting tea rewards drinkers with a ultra refined experience, balancing the ambrosial qualities of Uji terroir with g",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Asahi"
    ]
@@ -999,6 +1624,24 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Gokou is a cultivar local to Uji that is known for its remarkably rich texture, balanced sweetness, and intense aroma.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Gokou is a cultivar local to Uji that is known for its remarkably rich texture, balanced sweetness, and intense aroma.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Gokou"
@@ -1036,6 +1679,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "A piercing freshness and baked nutty aroma greet you at first sip.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Shirakawa Legacy is our pinnacle latte matcha suitable for whisking on its own, crafting a decadent matcha latte, or shaking with ice for a frothy, refreshing iced matcha.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori",
     "Yabukita",
@@ -1068,6 +1729,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -1103,6 +1765,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Samidori matcha is the most gentle of all of Tsuji san's offerings.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -1132,6 +1804,32 @@
     "Kyoto",
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "Crafted by one of the preeminent producers working today, Shiromatsu boasts an alpine fragrance that borders on floral and is counterweighted by a light nuttiness and delicate finish.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Crafted by one of the preeminent producers working today, Shiromatsu boasts an alpine fragrance that borders on floral and is counterweighted by a light nuttiness and delicate finish.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Crafted by one of the preeminent producers working today, Shiromatsu boasts an alpine fragrance that borders on floral and is counterweighted by a light nuttiness and delicate finish.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1155,6 +1853,56 @@
    "currency": "USD",
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    },
+    {
+     "w": "cream",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    },
+    {
+     "w": "almond",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A gentle profile of fragrant almond and sweet cream makes for a delicate usucha or soft and elegant latte.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1181,6 +1929,40 @@
    "price_per_g": 1.9,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "A fascinating Matcha from the Sakamoto family, this otherworldly offering boasts one of the most floral profiles we’ve ever encountered.",
+     "src": "description"
+    },
+    {
+     "w": "flowers",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "Notes of delicate white flowers and jasmine mingle with an almost oolong-like finish, creating a refreshing and elegant tea you’ll want to return to again and again.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Notes of delicate white flowers and jasmine mingle with an almost oolong-like finish, creating a refreshing and elegant tea you’ll want to return to again and again.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Notes of delicate white flowers and jasmine mingle with an almost oolong-like finish, creating a refreshing and elegant tea you’ll want to return to again and again.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -1214,6 +1996,24 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Silky, sweet, and brimming with umami rarely found outside Japan’s traditional Matcha-producing regions, this tea is a true standout.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Silky, sweet, and brimming with umami rarely found outside Japan’s traditional Matcha-producing regions, this tea is a true standout.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Seimei"
    ]
@@ -1243,6 +2043,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A distinct dark chocolate note emerges, balanced by a cocoa-like sweetness and a soft, lingering finish.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A distinct dark chocolate note emerges, balanced by a cocoa-like sweetness and a soft, lingering finish.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1266,6 +2084,32 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our gentlest offering to date, Soukou offers a bracingly fresh profile with a velvety and soft finish and lingering toasty finish, making this matcha an unrivaled daily drinker.",
+     "src": "description"
+    },
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our gentlest offering to date, Soukou offers a bracingly fresh profile with a velvety and soft finish and lingering toasty finish, making this matcha an unrivaled daily drinker.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Our gentlest offering to date, Soukou offers a bracingly fresh profile with a velvety and soft finish and lingering toasty finish, making this matcha an unrivaled daily drinker.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1292,6 +2136,40 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A best-in-class Matcha from Nishio in Aichi prefecture, Suiteki is a 100% hand-harvested matcha with a soft sweetness and super-silky texture.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A best-in-class Matcha from Nishio in Aichi prefecture, Suiteki is a 100% hand-harvested matcha with a soft sweetness and super-silky texture.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "The flavor profile we would use is \"ultra classic\"—a sweet baked grassiness with a tempered umami.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The flavor profile we would use is \"ultra classic\"—a sweet baked grassiness with a tempered umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1311,6 +2189,40 @@
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "A new addition to our slate of offerings from the master tea blender Hiroshi Kobayashi, Tenkuu showcases the deep and vegetal profile of Kansai matcha.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A toasted, pastry-like fragrance is followed by a rich and buttery note that blissfully fades into a sweet summer squash finish.",
+     "src": "description"
+    },
+    {
+     "w": "buttery",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A toasted, pastry-like fragrance is followed by a rich and buttery note that blissfully fades into a sweet summer squash finish.",
+     "src": "description"
+    },
+    {
+     "w": "toasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "A toasted, pastry-like fragrance is followed by a rich and buttery note that blissfully fades into a sweet summer squash finish.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1335,6 +2247,48 @@
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its snap pea–like sweetness and toasty, nutty fragrance create a beautifully layered profile that lasts and lasts.",
+     "src": "description"
+    },
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its snap pea–like sweetness and toasty, nutty fragrance create a beautifully layered profile that lasts and lasts.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its snap pea–like sweetness and toasty, nutty fragrance create a beautifully layered profile that lasts and lasts.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "A rich color and gentle umami make it a striking latte matcha with unparalleled depth, born from the partnership that paved the way for Kettl.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A rich color and gentle umami make it a striking latte matcha with unparalleled depth, born from the partnership that paved the way for Kettl.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1369,6 +2323,24 @@
    "prefecture": [
     "Shiga"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Comprised entirely of Okumidori—one of our favorite cultivars for matcha—grown within Shiga prefecture, Tsuchiyma is nutty and sweet with a finish that seems to last forever.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Comprised entirely of Okumidori—one of our favorite cultivars for matcha—grown within Shiga prefecture, Tsuchiyma is nutty and sweet with a finish that seems to last forever.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -1396,6 +2368,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -1414,6 +2387,16 @@
    "price_per_g": 1.375,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "This offering has everything we love about matcha from Kyushu—a rich texture, deep nuttiness, and elegant astringency that cuts through milk for an incredibly satisfying experience.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1452,6 +2435,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Traditionally used in Gyokuro production, Uji Hikari presents a complex profile with an intense umami and gentle sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Traditionally used in Gyokuro production, Uji Hikari presents a complex profile with an intense umami and gentle sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Traditionally used in Gyokuro production, Uji Hikari presents a complex profile with an intense umami and gentle sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Traditionally used in Gyokuro production, Uji Hikari presents a complex profile with an intense umami and gentle sweetness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Ujihikari"
    ]
@@ -1481,6 +2498,32 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Uji Homare is a creamy and elegant single-source matcha from Uji, produced from select first harvest leaves.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "With over 350 years of tea production knowledge and experience, this matcha pairs beautifully with milk and has a distinct nuttiness with balanced umami and a pleasant astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "With over 350 years of tea production knowledge and experience, this matcha pairs beautifully with milk and has a distinct nuttiness with balanced umami and a pleasant astringency.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1507,6 +2550,16 @@
    "currency": "USD",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Showcasing the bright, playful character of Uji, this tea delivers a rewarding and complex everyday cup.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   }

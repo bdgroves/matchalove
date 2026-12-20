@@ -26,6 +26,40 @@
    "price_per_g": 0.81,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -51,6 +85,40 @@
    "price_per_g": 0.85,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Ikuyo is a medium-bodied matcha with a refreshing bitterness that is slightly more noticeable than its sweetness and umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -76,6 +144,40 @@
    "price_per_g": 1.1,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its plentiful sweetness and umami richness are paralleled by slight refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its plentiful sweetness and umami richness are paralleled by slight refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its plentiful sweetness and umami richness are paralleled by slight refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "hint",
+     "q": "Its plentiful sweetness and umami richness are paralleled by slight refreshing bitterness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -101,6 +203,32 @@
    "price_per_g": 5.2,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its beautifully strong fragrance, unwavering umami, clean aftertaste, and silky character are unparalleled in our collection.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Its beautifully strong fragrance, unwavering umami, clean aftertaste, and silky character are unparalleled in our collection.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Its beautifully strong fragrance, unwavering umami, clean aftertaste, and silky character are unparalleled in our collection.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -126,6 +254,24 @@
    "price_per_g": 3.2,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Kuon has a vivid green color, a long aftertaste, and rich umami - hallmarks of a high-class matcha.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "It stands out for its wonderfully bright fragrance.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -151,6 +297,7 @@
    "price_per_g": null,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -177,6 +324,7 @@
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -203,6 +351,24 @@
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Medium-bodied, with clean, fresh astringency.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Medium-bodied, with clean, fresh astringency.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -228,6 +394,24 @@
    "price_per_g": 1.4,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Available only in spring, Nodoka has a pleasant balance of umami and subtle sharpness.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Available only in spring, Nodoka has a pleasant balance of umami and subtle sharpness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -253,6 +437,24 @@
    "price_per_g": 1.0,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our organic matcha has a green, snappy character with more astringency than sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our organic matcha has a green, snappy character with more astringency than sweetness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -282,6 +484,24 @@
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our higher-grade organic matcha blend with a balance of sweet undertones and astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Our higher-grade organic matcha blend with a balance of sweet undertones and astringency.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -317,6 +537,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "It offers high-class richness, delicate sweetness, and unique tasting notes each year.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "It offers high-class richness, delicate sweetness, and unique tasting notes each year.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -342,6 +580,40 @@
    "price_per_g": 1.19,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -367,6 +639,40 @@
    "price_per_g": 1.225,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -392,6 +698,40 @@
    "price_per_g": 1.25,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Our recommendation for people new to our matcha, Sayaka is a more light-hearted, smooth tea in the rich category.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Its sweetness and umami are accompanied by a hint of bitterness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -417,6 +757,16 @@
    "price_per_g": 1.675,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Its lingering finish and full umami character make it a wise choice for fans of a reflective, satisfying matcha teatime.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -442,6 +792,24 @@
    "price_per_g": 1.4,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Available only in the fall, Tsukikage has a pleasant balance of umami and subtle sharpness.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Available only in the fall, Tsukikage has a pleasant balance of umami and subtle sharpness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -467,6 +835,32 @@
    "price_per_g": 2.025,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -492,6 +886,32 @@
    "price_per_g": 2.05,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Ummon has a powerful umami, deep emerald green color, and sweet aroma.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -517,6 +937,24 @@
    "price_per_g": 0.55,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Wakaki is a matcha with a short finish, pointed astringency, and just a hint of sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Wakaki is a matcha with a short finish, pointed astringency, and just a hint of sweetness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   }
  ]

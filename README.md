@@ -38,6 +38,19 @@ hillside, how it tastes, and where the sellers disagree.
 - **Cultivar pages:** Okumidori, Samidori, Saemidori, Asahi, Yabukita…
 - **My tins:** what's in the cupboard, and how I rated it.
 
+## Learn the cultivars, dial in your taste
+
+- **[Cultivars](https://brooksgroves.com/matchalove/cultivars/)**: a page for each of the 14 cultivars in the shops:
+  where it came from, its parents, when it is picked, what growers, researchers and sellers say it tastes like,
+  and how the shops describe its teas. Every fact cites `data/sources.yml`; the plants live in
+  [`data/cultivars.yml`](data/cultivars.yml), and disagreements (Gokou's year, Seimei's harvest) keep every answer.
+- **[Find your matcha](https://brooksgroves.com/matchalove/taste/)**: six dials (sweet, umami, astringent,
+  creamy, vegetal, nutty) and a 👍 / 👎 list of teas you've tried rank every tea with tasting notes.
+- **How taste profiles are made:** [`scripts/taste.py`](scripts/taste.py) reads each shop description for
+  taste words and stores them as observations with the sentence they came from ("a hint of" counts half;
+  "no bitterness", "smooth" say *low*; sentences a shop pastes on many teas are skipped). The build turns
+  them into levels. It's how a shop *describes* a tea, not a lab measurement, and the page says so.
+
 ## Where the data comes from
 
 Four shops that sell matcha from named farms, fetched every Monday by

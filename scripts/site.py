@@ -40,6 +40,9 @@ CULTIVAR_NOTES = {
 }
 
 
+CULT_SLUGS = {c['name']: c['slug'] for c in yaml.safe_load((DATA / 'cultivars.yml').read_text())}
+
+
 def load():
     teas = []
     for f in sorted((DATA / 'observations').glob('*.json')):
@@ -178,6 +181,7 @@ def page(teas, summary, aff, mine, geo):
                        f'<span class="cult-n">{n}</span><span class="cult-name">{esc(c)}</span></button>'
                        f'<span class="cult-bar"><span style="width:{100 * n / cmax:.0f}%"></span></span>'
                        + (f'<p>{esc(note[0])} <a href="{esc(note[2])}" rel="noopener">{esc(note[1])}</a></p>' if note else '')
+                       + (f'<p class="cult-more"><a href="cultivars/{CULT_SLUGS[c]}/">All about {esc(c)} →</a></p>' if c in CULT_SLUGS else '')
                        + '</article>')
     rest = ', '.join(f'{esc(c)} ({n})' for c, n in list(cultivars.items())[8:])
 
@@ -244,7 +248,7 @@ def page(teas, summary, aff, mine, geo):
 <body>
 <header class="top">
   <a class="home" href="https://brooksgroves.com/">Brooks Groves</a>
-  <nav><a href="#map">Map</a><a href="#cultivars">Cultivars</a><a href="#teas">Every tea</a><a href="learn/">Learn</a><a href="#cupboard">Cupboard</a><a href="#about">About</a></nav>
+  <nav><a href="#map">Map</a><a href="cultivars/">Cultivars</a><a href="taste/">Find your matcha</a><a href="#teas">Every tea</a><a href="learn/">Learn</a><a href="#cupboard">Cupboard</a></nav>
 </header>
 
 <section class="hero">
@@ -301,6 +305,7 @@ def page(teas, summary, aff, mine, geo):
   <p class="intro">A cultivar is a named variety of the tea plant, like Citra is to hops. {summary["with_cultivar"]} of these teas say which one they're made from. Tap one to see its teas.</p>
   <div class="cult-grid">{cult_cards}</div>
   <p class="small">Also named: {rest}.</p>
+  <p><a class="btn" href="cultivars/">Meet the cultivars: where each came from and how it tastes →</a> <a class="btn" href="taste/">Find your matcha →</a></p>
 </section>
 
 <section id="teas" class="teas">
@@ -372,6 +377,10 @@ def main():
     (DOCS / '.nojekyll').write_text('')
     (DOCS / 'learn').mkdir(exist_ok=True)
     (DOCS / 'learn' / 'index.html').write_text((ROOT / 'site' / 'learn.html').read_text())
+    (DOCS / 'taste.js').write_text((ROOT / 'site' / 'taste.js').read_text())
+    import pages
+    made = pages.build(teas, lambda url, shop: shop_link(url, shop, aff), clean_name)
+    print(f"cultivar pages: {made['cultivars']} · Find your matcha: {made['described']} of {made['teas']} teas placed")
     print(f"docs/index.html: {len(teas)} teas")
 
 

@@ -70,3 +70,181 @@ maff-tea-stats:
   tier: government
   weight: 1.0
   note: Tencha (the leaf ground into matcha) output by prefecture, for the map.
+
+# ── Cultivar sources (data/cultivars.yml) ──
+naro-okumidori-1975:
+  publisher: National Research Institute of Tea (Chagyo Kenkyu Hokoku 43)
+  title: '"Okumidori", a new tea variety (registration report)'
+  url: https://www.jstage.jst.go.jp/browse/cha/1975/43/_contents/-char/en
+  kind: paper
+  tier: government
+  weight: 1.0
+naro-kanayamidori-1971:
+  publisher: Tea Research Station (Chagyo Kenkyu Hokoku 35)
+  title: '"Kanayamidori", a new tea variety (registration report)'
+  url: https://www.jstage.jst.go.jp/article/cha1953/1971/35/1971_35_23/_article/-char/ja
+  kind: paper
+  tier: government
+  weight: 1.0
+naro-sayamakaori-1972:
+  publisher: Chagyo Kenkyu Hokoku 37
+  title: '"Sayamakaori", a new tea variety'
+  url: https://www.jstage.jst.go.jp/article/cha1953/1972/37/1972_37_12/_article/-char/en
+  kind: paper
+  tier: government
+  weight: 1.0
+naro-seimei-paper:
+  publisher: NARO Institute of Fruit Tree and Tea Science
+  title: "New Green Tea Cultivar 'Seimei' for Sencha, Kabuse-cha, Matcha and Powdered tea"
+  url: https://repository.naro.go.jp/records/287
+  kind: paper
+  tier: government
+  weight: 1.0
+naro-seimei-pamphlet:
+  publisher: NARO
+  title: せいめい — new cultivar pamphlet (2019)
+  url: https://www.naro.go.jp/PUBLICITY_REPORT/publication/files/nifts_teaikusei_pamph201903031.pdf
+  kind: pamphlet
+  tier: government
+  weight: 1.0
+naro-seimei-2017:
+  publisher: NARO
+  title: Green tea cultivar "Seimei" suitable for Matcha and powdered tea (May 23, 2017)
+  url: https://www.naro.go.jp/english/topics/laboratory/fruit/075576.html
+  kind: web
+  tier: government
+  weight: 1.0
+miyazaki-kirari31-2015:
+  publisher: Miyazaki Agricultural Research Institute (Chagyo Kenkyu Hokoku 120)
+  title: "'Kirari31': A New Green Tea Cultivar for Sencha, Kabusecha, and Gyokuro"
+  url: https://www.jstage.jst.go.jp/article/cha/2015/120/2015_1/_article/-char/en
+  kind: paper
+  tier: government
+  weight: 1.0
+sakimidori-1999:
+  publisher: Chagyo Kenkyu Hokoku 87
+  title: "A new cultivar 'Sakimidori' for green tea"
+  url: https://agris.fao.org/search/fr/records/647236dc53aa8c8963027101
+  kind: paper
+  tier: government
+  weight: 1.0
+parentage-2021:
+  publisher: Breeding Science 71(5)
+  title: Parentage analysis of 79 tea cultivars in Japan using SSR markers
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8784347
+  kind: paper
+  tier: lab
+  weight: 0.9
+ctahr-2010:
+  publisher: University of Hawaiʻi CTAHR
+  title: Characteristics of Eight Japanese Tea Cultivars (F_N-15, 2010)
+  url: https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-15.pdf
+  kind: paper
+  tier: literature
+  weight: 0.8
+tealife-okumidori:
+  publisher: Tealife (japanesetea.sg)
+  title: Okumidori
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/okumidori/
+  kind: web
+  tier: merchant
+  weight: 0.6
+  note: A seller that blends Okumidori into its own matcha.
+tealife-saemidori:
+  publisher: Tealife (japanesetea.sg)
+  title: Saemidori
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/saemidori/
+  kind: web
+  tier: merchant
+  weight: 0.6
+tealife-yabukita:
+  publisher: Tealife (japanesetea.sg)
+  title: Yabukita
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/Yabukita/
+  kind: web
+  tier: merchant
+  weight: 0.6
+tealife-gokou:
+  publisher: Tealife (japanesetea.sg)
+  title: Gokou
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/gokou/
+  kind: web
+  tier: merchant
+  weight: 0.6
+tealife-asahi:
+  publisher: Tealife (japanesetea.sg)
+  title: "Asahi (朝日): Uji's Most Demanding Cultivar"
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/asahi/
+  kind: web
+  tier: merchant
+  weight: 0.6
+tealife-tsuyuhikari:
+  publisher: Tealife (japanesetea.sg)
+  title: Tsuyuhikari
+  url: https://japanesetea.sg/japanese-tea-pedia/cultivars/Tsuyuhikari/
+  kind: web
+  tier: merchant
+  weight: 0.6
+yamamotoyama-varieties:
+  publisher: Yamamotoyama
+  title: 'Not just "Yabukita"! Tea Variety Guide'
+  url: https://ec.yamamotoyama.co.jp/en/blogs/column/reading126
+  kind: web
+  tier: merchant
+  weight: 0.6
+mjgt-samidori:
+  publisher: My Japanese Green Tea (Ricardo Caicedo)
+  title: The Samidori Tea Cultivar
+  url: https://www.myjapanesegreentea.com/?p=7268
+  kind: web
+  tier: literature
+  weight: 0.7
+mjgt-gokou:
+  publisher: My Japanese Green Tea (Ricardo Caicedo)
+  title: The Gokou Tea Cultivar
+  url: https://www.myjapanesegreentea.com/gokou
+  kind: web
+  tier: literature
+  weight: 0.7
+mjgt-seimei:
+  publisher: My Japanese Green Tea (Ricardo Caicedo)
+  title: The Seimei Tea Cultivar
+  url: https://myjapanesegreentea.com/seimei
+  kind: web
+  tier: literature
+  weight: 0.7
+mjgt-kanayamidori:
+  publisher: My Japanese Green Tea (Ricardo Caicedo)
+  title: The Kanayamidori Tea Cultivar
+  url: https://myjapanesegreentea.com/kanayamidori
+  kind: web
+  tier: literature
+  weight: 0.7
+mjgt-tenmyo:
+  publisher: My Japanese Green Tea (Ricardo Caicedo)
+  title: The Tenmyou Tea Cultivar
+  url: https://www.myjapanesegreentea.com/?p=18065
+  kind: web
+  tier: literature
+  weight: 0.7
+rishi-samidori:
+  publisher: Rishi Tea
+  title: Hekisuien Matcha Samidori
+  url: https://www.rishi-tea.com/products/matcha-samidori
+  kind: web
+  tier: merchant
+  weight: 0.6
+naro-seimei-genome:
+  publisher: NARO
+  title: "Whole Genome Sequencing of the Japanese Green Tea Cultivar 'Seimei' (Sept 5, 2025)"
+  url: https://www.naro.go.jp/english/topics/laboratory/fruit/171007.html
+  kind: web
+  tier: government
+  weight: 1.0
+yunomi-cultivar-list:
+  publisher: Yunomi.life
+  title: List of Japanese Tea Cultivars
+  url: https://yunomi.life/en-gb/pages/list-of-japanese-tea-cultivars
+  kind: web
+  tier: merchant
+  weight: 0.6

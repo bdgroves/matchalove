@@ -9,6 +9,7 @@ prefecture and grade for the site.
 import html, json, re
 from collections import Counter, defaultdict
 from pathlib import Path
+import taste as T
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW, OUT = ROOT / 'data' / 'raw', ROOT / 'data' / 'observations'
@@ -61,6 +62,7 @@ CULTIVARS = {
     'Harumoegi': ['harumoegi'], 'Benifuki': ['benifuki'], 'Sakimidori': ['sakimidori'],
     'Saeakari': ['saeakari', 'sae akari'], 'Kurasawa': ['kurasawa'], 'Yamanami': ['yamanami'],
     'Houryoku': ['houryoku', 'horyoku'], 'Narino': ['narino'], 'Fujikaori': ['fujikaori'],
+    'Asatsuyu': ['asatsuyu', 'asa tsuyu'],
     'Zairai': ['zairai'],
 }
 # Places → prefecture
@@ -116,7 +118,7 @@ def price_per_g(p):
         best = per if best is None else min(best, per)
     return round(best, 3) if best else None
 
-def obs(shop, url, p):
+def obs(shop, url, p, skip=frozenset()):
     title, body, tags = p['title'], text(p['body_html']), p['tags']
     tagmap = defaultdict(list)
     for t in tags:
@@ -140,7 +142,9 @@ def obs(shop, url, p):
         if shop == 'ippodo':
             o['producer'] = {'value': 'Ippodo', 'from': 'seller'}
     # cultivar: each place it is named, kept apart
-    for frm, s in (('tag', ' '.join(tagmap.get('cultivar', []))),
+    # Nio names cultivars as plain tags ("Okumidori", "Asatsuyu"), not Cultivar_ tags
+    plain = [t for t in tags if '_' not in t] if shop == 'nio' else []
+    for frm, s in (('tag', ' '.join(tagmap.get('cultivar', []) + [t for t in plain if find_cultivars(t) and len(t) < 20])),
                    ('title', title),
                    ('description', body[:1500])):
         c = find_cultivars(s)
@@ -185,6 +189,11 @@ def obs(shop, url, p):
         o['taste'] = {'value': v[:240], 'from': 'description'}
     elif flav:
         o['taste'] = {'value': ', '.join(flav), 'from': 'tag'}
+    # every taste word in the description (and flavour tags), kept as observations; site.py scores them
+    tw = [dict(w, src='description') for w in T.words(p['body_html'] and re.sub(r'<[^>]+>', ' | ', html.unescape(p['body_html'])), skip)]
+    if flav:
+        tw += [dict(w, src='tag') for w in T.words(' | '.join(flav))]
+    o['taste_words'] = tw
     o['cultivar_best'] = best(o['cultivar'], CULTIVAR_RANK) or None
     # disagreements worth showing
     vals = {k: set(v) for k, v in o['cultivar'].items()}
@@ -198,7 +207,8 @@ def main():
     allobs = []
     for f in sorted(RAW.glob('*.json')):
         d = json.loads(f.read_text())
-        rows = [obs(d['shop'], d['url'], p) for p in d['products']
+        skip = T.boilerplate([re.sub(r'<[^>]+>', ' | ', html.unescape(p['body_html'] or '')) for p in d['products']])
+        rows = [obs(d['shop'], d['url'], p, skip) for p in d['products']
                 if is_tea(d['shop'], p) and not SKIP.search(p['title']) and not NOT_PLAIN.search(p['title'])]
         (OUT / f.name).write_text(json.dumps({'shop': d['shop'], 'fetched': d['fetched'],
                                               'count': len(rows), 'teas': rows},
@@ -225,6 +235,7 @@ def main():
         'by_cultivar': dict(cult.most_common()),
         'by_prefecture': dict(pref.most_common()),
         'by_grade': dict(grade.most_common()),
+        'with_taste_words': sum(1 for o in allobs if any(w['kind'] == 'axis' for w in o['taste_words'])),
     }
     (ROOT / 'data' / 'summary.json').write_text(json.dumps(summary, indent=1, ensure_ascii=False) + '\n')
     print(json.dumps({k: v for k, v in summary.items() if k != 'disagreements'}, indent=1))

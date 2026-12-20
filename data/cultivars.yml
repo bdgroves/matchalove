@@ -1,0 +1,208 @@
+# The plants behind the powder. Every line cites keys in data/sources.yml.
+# Same rule as the teas: when sources disagree, both answers stay, with who said what.
+# "taste" is what growers, researchers and sellers write about the cultivar itself;
+# the shop-by-shop tasting words for its teas are worked out at build time from the observations.
+
+- slug: okumidori
+  name: Okumidori
+  jp: おくみどり
+  meaning: { text: 'Oku means inner, deep or late, so "deep green, late green": it buds late.', refs: [tealife-okumidori] }
+  family: Shizuoka cross
+  facts:
+    - { k: Parents, v: 'Yabukita × Shizuoka native No. 16', refs: [naro-okumidori-1975, tealife-okumidori] }
+    - { k: Bred, v: 'National Research Institute of Tea, Kanaya, Shizuoka; crossing began in 1953', refs: [naro-okumidori-1975, tealife-okumidori] }
+    - { k: Registered, v: 'June 1974, Tea Norin No. 32', refs: [naro-okumidori-1975, tealife-okumidori] }
+    - { k: Harvest, v: 'Late: buds open about 11 days after Yabukita, picked about 8 days after', refs: [naro-okumidori-1975] }
+    - { k: Grown, v: 'Bred for the tea areas of Tokai, Kinki and Kyushu; used for tencha in Kagoshima and Uji', refs: [naro-okumidori-1975, tealife-okumidori] }
+  taste:
+    - { text: 'Shaded, as matcha: "rich sweetness, deep umami, and very low astringency."', refs: [tealife-okumidori] }
+    - { text: 'A "refreshing, clean taste with little astringency."', refs: [yamamotoyama-varieties] }
+    - { text: 'Described as "without defects or peculiarities," and as less individual than Saemidori: a dependable all-rounder that blenders rely on.', refs: [tealife-okumidori] }
+  science:
+    - { text: 'Naturally deep green; shading raises its chlorophyll further, which is why blenders add it for colour.', refs: [tealife-okumidori] }
+  good_to_know: { text: 'A 2021 DNA study suggests its father may not be Shizuoka native No. 16 after all. Both answers stay here until the record settles.', refs: [parentage-2021] }
+
+- slug: yabukita
+  name: Yabukita
+  jp: やぶきた
+  meaning: { text: '"North of the bamboo grove": the seedling grew on the north side of a thicket.', refs: [tealife-yabukita] }
+  family: Shizuoka selection
+  facts:
+    - { k: Selected, v: 'By Hikosaburo Sugiyama, a grower in Abe County, Shizuoka, in 1908', refs: [ctahr-2010, tealife-yabukita] }
+    - { k: Registered, v: '1953, Tea Norin No. 6', refs: [ctahr-2010, tealife-yabukita] }
+    - { k: Harvest, v: 'Mid-season: the yardstick every other cultivar is timed against', refs: [tealife-yabukita] }
+    - { k: Grown, v: "About three-quarters of Japan's tea fields (77 % in a 2010 report; about 75 % today)", refs: [ctahr-2010, tealife-yabukita] }
+  taste:
+    - { text: 'Clean, fresh and vegetal, with gentle sweetness, moderate astringency and umami that does not dominate; a bright, grassy aroma.', refs: [tealife-yabukita] }
+    - { text: 'Widely used for everyday and culinary matcha, and holds up well in lattes.', refs: [tealife-yabukita] }
+  science:
+    - { text: 'Moderate to high theanine and catechins; shaded, it makes a clean, round cup, but with less umami depth than cultivars bred for shade.', refs: [tealife-yabukita] }
+
+- slug: samidori
+  name: Samidori
+  jp: さみどり
+  meaning: { text: '"Early green."', refs: [rishi-samidori] }
+  family: Uji selection
+  facts:
+    - { k: Selected, v: 'From native Uji seed plants in the garden of Masajiro Koyama, in the 1930s', refs: [mjgt-samidori, rishi-samidori, parentage-2021] }
+    - { k: Status, v: 'Encouraged by the Kyoto Prefecture Tea Research Institute in 1954; never put on the national register', refs: [mjgt-samidori, rishi-samidori] }
+    - { k: Harvest, v: 'Normal budding, picked about when Yabukita is', refs: [mjgt-samidori] }
+    - { k: Grown, v: 'Kyoto: the most widely grown tencha cultivar in Japan', refs: [yamamotoyama-varieties, rishi-samidori] }
+  taste:
+    - { text: '"Elegant flavor and aroma," and little variation from year to year.', refs: [yamamotoyama-varieties] }
+    - { text: 'Makes a matcha with good aroma and umami.', refs: [mjgt-samidori] }
+  science:
+    - { text: 'Parent of two newer Uji cultivars, Houshun and Tenmyo, both grown from its open-pollinated seed.', refs: [parentage-2021] }
+  good_to_know: { text: 'Not Saemidori: one letter apart, but Saemidori was bred in Kagoshima from Yabukita and Asatsuyu.', refs: [tealife-saemidori] }
+
+- slug: saemidori
+  name: Saemidori
+  jp: さえみどり
+  meaning: { text: '"Vivid green," for the brightness of its first leaves.', refs: [tealife-saemidori] }
+  family: Kagoshima cross
+  facts:
+    - { k: Parents, v: 'Yabukita × Asatsuyu', refs: [tealife-saemidori, yamamotoyama-varieties] }
+    - { k: Bred, v: '1969 at the national Tea Research Station in Makurazaki, Kagoshima', refs: [tealife-saemidori] }
+    - { k: Registered, v: 'June 1990, Tea Norin No. 40', refs: [tealife-saemidori] }
+    - { k: Harvest, v: 'Early: budding a few days ahead of Yabukita', refs: [tealife-saemidori] }
+    - { k: Grown, v: 'Mainly Kagoshima (Chiran) and Miyazaki; about 4 % of Japan''s tea', refs: [tealife-saemidori, yamamotoyama-varieties] }
+  taste:
+    - { text: 'Intense umami, natural sweetness and very low astringency; a grain-like aroma some buyers found unusual at first.', refs: [tealife-saemidori] }
+    - { text: '"Vivid green color, elegant fragrance, low astringency and high umami content."', refs: [yamamotoyama-varieties] }
+  science:
+    - { text: 'High in theanine and amino acids, low in catechins relative to them, which is where the softness comes from.', refs: [tealife-saemidori] }
+    - { text: 'As matcha its green is lighter and more yellow-toned than Okumidori or Gokou, from relatively lower chlorophyll.', refs: [tealife-saemidori] }
+
+- slug: gokou
+  name: Gokou
+  jp: ごこう (後光)
+  meaning: { text: 'The halo of light around a Buddha, chosen for the aroma of the shaded leaf.', refs: [tealife-gokou] }
+  family: Uji selection
+  facts:
+    - { k: Selected, v: 'From native Uji seed plants, trialled by the Kyoto Prefecture Tea Research Institute', refs: [mjgt-gokou, tealife-gokou] }
+    - { k: Year, v: '1953 (chosen as the best seedling) or 1954 (Kyoto recommended cultivar): the sources give both', refs: [mjgt-gokou, tealife-gokou] }
+    - { k: Status, v: 'Not on the national register', refs: [mjgt-gokou] }
+    - { k: Harvest, v: 'Mid-season, about with Yabukita, with a very short best window', refs: [tealife-gokou] }
+    - { k: Grown, v: 'Mainly Uji, Wazuka and Yamashiro in Kyoto', refs: [tealife-gokou] }
+  taste:
+    - { text: 'Shaded: "extraordinary umami with a distinctive milky, viscous body," very low astringency.', refs: [tealife-gokou] }
+    - { text: 'Dark green with a strong umami; its notable aroma is best when the leaves were shaded.', refs: [mjgt-gokou] }
+  science:
+    - { text: 'Suited to covered growing (gyokuro and tencha). Grown in full sun, its aroma turns earthy, like potato.', refs: [tealife-gokou] }
+
+- slug: asahi
+  name: Asahi
+  jp: あさひ (朝日)
+  meaning: { text: '"Morning sun." Its old trial name was Hirano No. 11.', refs: [tealife-asahi] }
+  family: Uji selection
+  facts:
+    - { k: Selected, v: 'By Uji farmer Jinnojō Hirano from native seedlings; named in 1954', refs: [tealife-asahi, yamamotoyama-varieties] }
+    - { k: Status, v: 'Not on the national register', refs: [tealife-asahi] }
+    - { k: Harvest, v: 'Early among the Uji cultivars, with a short best window', refs: [tealife-asahi] }
+    - { k: Grown, v: 'Uji, almost all for hand-picked tencha and gyokuro', refs: [tealife-asahi, yamamotoyama-varieties] }
+  taste:
+    - { text: 'Shaded: rich, concentrated umami and sweetness, deep and lingering; in good first-flush tencha bitterness is "essentially absent."', refs: [tealife-asahi] }
+    - { text: 'A "mellow taste" and "outstanding fragrance"; called the most expensive kind of matcha.', refs: [yamamotoyama-varieties] }
+  science:
+    - { text: 'DNA work found Asahi to be a parent of Tenmyo.', refs: [parentage-2021] }
+  good_to_know: { text: 'A main cultivar for competition teas, and counted among the best for koicha, the thick style.', refs: [tealife-asahi] }
+
+- slug: ujihikari
+  name: Ujihikari
+  jp: うじひかり
+  meaning: { text: '"Light of Uji."', refs: [yunomi-cultivar-list] }
+  family: Uji selection
+  facts:
+    - { k: Selected, v: 'By the Kyoto Prefectural Tea Research Institute from a native plant raised by Tokichi Nakamura', refs: [yamamotoyama-varieties] }
+    - { k: Grown, v: 'Kyoto, for tencha and gyokuro', refs: [yamamotoyama-varieties] }
+  taste:
+    - { text: 'A "light yet sophisticated taste with a good balance of savory and sweet flavors."', refs: [yamamotoyama-varieties] }
+
+- slug: tsuyuhikari
+  name: Tsuyuhikari
+  jp: つゆひかり
+  meaning: { text: '"Dew light"; the dew comes from its father, Asatsuyu.', refs: [tealife-tsuyuhikari] }
+  family: Shizuoka cross
+  facts:
+    - { k: Parents, v: 'Shizu 7132 (a natural cross of Yabukita) × Asatsuyu', refs: [tealife-tsuyuhikari] }
+    - { k: Bred, v: 'Shizuoka Prefectural Tea Research Station; crossed in 1970', refs: [tealife-tsuyuhikari] }
+    - { k: Registered, v: 'Shizuoka recommended 2001; national registration 2003', refs: [tealife-tsuyuhikari] }
+    - { k: Harvest, v: 'A day or two before Yabukita', refs: [tealife-tsuyuhikari] }
+  taste:
+    - { text: 'Shaded as matcha: "vivid color, clean sweetness" and a refreshing feel; very low astringency and bitterness.', refs: [tealife-tsuyuhikari] }
+    - { text: 'A refreshing aroma with a cherry-leaf note from Shizu 7132.', refs: [tealife-tsuyuhikari] }
+  science:
+    - { text: 'From its father Asatsuyu it takes high amino acids and lower catechins: a brighter, yellow-green colour and less bitterness.', refs: [tealife-tsuyuhikari] }
+
+- slug: seimei
+  name: Seimei
+  jp: せいめい (清茗)
+  meaning: { text: '"Clean, pure tea."', refs: [mjgt-seimei] }
+  family: Kagoshima cross
+  facts:
+    - { k: Parents, v: 'Fushun × Saemidori, crossed in 1992', refs: [naro-seimei-paper, naro-seimei-pamphlet] }
+    - { k: Bred, v: 'NARO Institute of Fruit Tree and Tea Science, Makurazaki, Kagoshima; released 2017', refs: [naro-seimei-paper] }
+    - { k: Harvest, v: 'A little before Yabukita: 4 days (NARO paper), 5 days (NARO pamphlet) or 2 days (another guide). In cold areas it is level with Yabukita or a day later.', refs: [naro-seimei-paper, naro-seimei-pamphlet, mjgt-seimei] }
+    - { k: Grown, v: 'From Kanto to Kyushu: hardier in the cold than Saemidori', refs: [naro-seimei-2017, naro-seimei-paper] }
+  taste:
+    - { text: 'Bred for matcha and powdered tea: good colour and umami under covering, with higher yields than Yabukita or Saemidori.', refs: [naro-seimei-2017, naro-seimei-paper] }
+  science:
+    - { text: 'The first Japanese green tea cultivar with a complete reference genome (NARO; published 2024).', refs: [naro-seimei-genome] }
+  good_to_know: { text: 'The newest cultivar here, bred to meet the growing demand for matcha and powdered tea.', refs: [naro-seimei-2017] }
+
+- slug: kanayamidori
+  name: Kanayamidori
+  jp: かなやみどり
+  meaning: { text: 'Named for Kanaya, the Shizuoka town where it was bred.', refs: [mjgt-kanayamidori] }
+  family: Shizuoka cross
+  facts:
+    - { k: Parents, v: 'Shizuoka native S6 × Yabukita', refs: [naro-kanayamidori-1971] }
+    - { k: Registered, v: 'April 1970, cultivar No. 30', refs: [naro-kanayamidori-1971, mjgt-kanayamidori] }
+    - { k: Harvest, v: 'Slightly late: buds about 8 days after Yabukita, picked about 4 days after', refs: [naro-kanayamidori-1971] }
+  taste:
+    - { text: '"A sweet aroma reminiscent of milk."', refs: [yamamotoyama-varieties] }
+    - { text: 'Known for sencha with body and a milky aroma.', refs: [mjgt-kanayamidori] }
+
+- slug: sayamakaori
+  name: Sayamakaori
+  jp: さやまかおり
+  family: Saitama selection
+  facts:
+    - { k: Parents, v: 'A natural cross from Yabukita seed', refs: [naro-sayamakaori-1972, yamamotoyama-varieties] }
+    - { k: Registered, v: '1971', refs: [yamamotoyama-varieties, naro-sayamakaori-1972] }
+    - { k: Grown, v: 'Sayama, Saitama: bred for the northern part of Japan''s green tea region', refs: [yamamotoyama-varieties, naro-sayamakaori-1972] }
+  taste:
+    - { text: 'A "rising fragrance and firm, full-bodied flavor."', refs: [yamamotoyama-varieties] }
+
+- slug: kirari-31
+  name: Kirari 31
+  jp: きらり31
+  family: Miyazaki cross
+  facts:
+    - { k: Parents, v: 'Sakimidori × Saemidori, crossed in 1994', refs: [miyazaki-kirari31-2015] }
+    - { k: Bred, v: 'Miyazaki Agricultural Research Institute; released 2013', refs: [miyazaki-kirari31-2015] }
+    - { k: Harvest, v: 'Early: about 3 days before Yabukita', refs: [miyazaki-kirari31-2015] }
+  taste:
+    - { text: 'Bred for sencha, kabusecha and gyokuro, which come out with "a bright green color and mild aroma and taste."', refs: [miyazaki-kirari31-2015] }
+
+- slug: sakimidori
+  name: Sakimidori
+  jp: さきみどり
+  family: national cross
+  facts:
+    - { k: Registered, v: '1996, Tea Norin No. 47', refs: [sakimidori-1999] }
+  taste:
+    - { text: 'Bright green, fresh aroma and a very mild taste.', refs: [sakimidori-1999] }
+  science:
+    - { text: 'Higher in amino acids and lower in catechins than Yabukita.', refs: [sakimidori-1999] }
+
+- slug: tenmyo
+  name: Tenmyo
+  jp: てんみょう
+  family: Uji selection
+  facts:
+    - { k: Parents, v: 'From open-pollinated Samidori seed; DNA work points to Asahi as the other parent', refs: [mjgt-tenmyo, parentage-2021] }
+    - { k: Registered, v: '2006, under the seed and seedling law', refs: [mjgt-tenmyo] }
+    - { k: Harvest, v: 'About 2 days after Yabukita', refs: [mjgt-tenmyo] }
+  taste:
+    - { text: 'Bred for tencha in Uji.', refs: [mjgt-tenmyo] }

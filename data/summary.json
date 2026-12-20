@@ -6,7 +6,7 @@
   "nio",
   "yunomi"
  ],
- "with_cultivar": 122,
+ "with_cultivar": 131,
  "with_prefecture": 196,
  "disagreements": [
   {
@@ -32,18 +32,19 @@
   }
  ],
  "by_cultivar": {
-  "Okumidori": 41,
-  "Yabukita": 25,
+  "Okumidori": 44,
+  "Yabukita": 31,
+  "Saemidori": 20,
   "Samidori": 20,
-  "Saemidori": 19,
   "Gokou": 8,
   "Asahi": 7,
   "Ujihikari": 7,
   "Tsuyuhikari": 6,
+  "Sayamakaori": 4,
   "Seimei": 3,
+  "Asatsuyu": 3,
   "Kirari 31": 2,
   "Kanayamidori": 2,
-  "Sayamakaori": 2,
   "Asanoka": 1,
   "Okuyutaka": 1,
   "Yutakamidori": 1,
@@ -73,5 +74,6 @@
   "latte": 15,
   "culinary": 4,
   "competition": 3
- }
+ },
+ "with_taste_words": 163
 }

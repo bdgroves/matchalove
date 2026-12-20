@@ -57,6 +57,32 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "The okumidori cultivar is known for having a strong taste and aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich,smooth, and vegital umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Rich,smooth, and vegital umami flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -115,6 +141,32 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Gokou is cultivar developed in Kyoto and known for providing matcha with a creamy, umami-rich flavor profile.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, sweet, and nutty taste.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, sweet, and nutty taste.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Gokou"
@@ -179,6 +231,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "The saemidori cultivar is known for having a strong taste and aroma.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori"
    ],
@@ -220,6 +282,40 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Registered in 1954, it is a very early flushing cultivar that has a fine balance of umami and bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Registered in 1954, it is a very early flushing cultivar that has a fine balance of umami and bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "As a tencha, the tea is delicate with a hint of sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "As a tencha, the tea is delicate with a hint of sweetness.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita"
@@ -266,6 +362,16 @@
    "prefecture": [
     "Nara"
    ],
+   "taste_words": [
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Using tea leaves from a certified organic tea farm in Nara, Kyoto, and Kyushu Island, tea master Nishide-san creates a delicate but rich",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori",
     "Yabukita"
@@ -305,6 +411,24 @@
    "single_cultivar": true,
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The benifuuki cultivar is known for having a large amount of methylated catechin, which is bitter tasting.",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Powdered, this makes a bitter drink.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -347,6 +471,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -403,6 +528,56 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 4/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 6/10 (10 = sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creaminess(15%)",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Lack of Astringency(15%)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  7/10 (10 = least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Bitterness(15%)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -442,6 +617,40 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The goddess is said to wear a white dress as soft as the spring mist.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 = least astringent)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -476,6 +685,16 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  6/10 (10 = least astringent)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -507,6 +726,64 @@
    "single_cultivar": false,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "grassy",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "ocean",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "鳴門 Naruto - The white ocean whirlpools caused by the rising tide famous in the Naruto Strait between Awajishima and Shikoku Islands in Japan's Inner Sea.",
+     "src": "description"
+    },
+    {
+     "w": "mellow",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Meanwhile, leaves that have aged over the past year will be more mellow and perfect for balancing the fresh leaf.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -559,6 +836,80 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This limited edition Gokou single cultivar Uji matcha from Nagatani Tea impressed us with its relatively creamy taste for an organic matcha.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth instead of rich, with a pleasant but not overwhelming umami flavor a light astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Smooth instead of rich, with a pleasant but not overwhelming umami flavor a light astringency.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Smooth instead of rich, with a pleasant but not overwhelming umami flavor a light astringency.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth instead of rich, with a pleasant but not overwhelming umami flavor a light astringency.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Organic matcha (in this case, the inner bag was certified, but we have not certified our own packaging) is generally very light in comparison with conventionally grown leaf which is heavily fertilized for great flavor bu",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "We hope to see more farms create more creamy flavor profiles in larger quantities in the future!",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  15/20 (20 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(10 being the smoothest grinding) - This is this matcha's weak point; the grinding is a little more rough than usual (hopefully we can ask for a better grind next year!)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Gokou"
@@ -613,6 +964,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori",
     "Ujihikari"
@@ -667,6 +1019,48 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 6/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "6/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "6/10 (10 being least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "7/10 (10 being the smoothest grinding)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -689,7 +1083,8 @@
     "description": [
      "Saemidori",
      "Seimei",
-     "Yutakamidori"
+     "Yutakamidori",
+     "Asatsuyu"
     ]
    },
    "place": {
@@ -712,6 +1107,7 @@
     "Kagoshima",
     "Kumamoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -760,6 +1156,96 @@
    "prefecture": [
     "Saga"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha lattes.",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha lattes.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha lattes.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Creamy with a nutty aroma and low astringency, but on the other hand quite strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creamy with a nutty aroma and low astringency, but on the other hand quite strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creamy with a nutty aroma and low astringency, but on the other hand quite strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creamy with a nutty aroma and low astringency, but on the other hand quite strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Creamy with a nutty aroma and low astringency, but on the other hand quite strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "The aftertaste appears after a few minutes of drinking and is slightly sweet.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Note: We reevaluated this product’s grade on 2025/12/26, downgrading to Standard Barista Grade due to the bitterness level",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "roasted, rolled/dried, then ground into powder.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -805,6 +1291,72 @@
    "prefecture": [
     "Saga"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha for",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha for",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light, sweet, and roasted taste will be a perfect matcha for",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has a slightly nutty aroma with medium astringency and strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has a slightly nutty aroma with medium astringency and strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "It has a slightly nutty aroma with medium astringency and strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It has a slightly nutty aroma with medium astringency and strong bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Note: We reevaluated this product’s grade on 2025/12/26, downgrading to Premium Culinary Grade due to the bitterness level.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -848,6 +1400,56 @@
    "single_cultivar": true,
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This matcha has a smooth and easy to drink flavour.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "There is very little bitterness and only a little bit of astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "There is very little bitterness and only a little bit of astringency.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "With its bright and fresh flavour, this matcha is perfect enjoyed without milk, maybe with a sweet treat on the side!",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "With its bright and fresh flavour, this matcha is perfect enjoyed without milk, maybe with a sweet treat on the side!",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Every leaf is grown, harvested and processed with care: nestled in the region’s highland terroir, their tea gardens benefit from altitude-driven climate, and the clean natural environment is reflected in each cup.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Saemidori"
@@ -895,6 +1497,48 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This vibrant matcha has a rich and umami flavour balanced perfectly by a subtle hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "This vibrant matcha has a rich and umami flavour balanced perfectly by a subtle hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "This vibrant matcha has a rich and umami flavour balanced perfectly by a subtle hint of bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The grain size is small, giving the matcha a smooth feel.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Every leaf is grown, harvested and processed with care: nestled in the region’s highland terroir, their tea gardens benefit from altitude-driven climate, and the clean natural environment is reflected in each cup.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -940,6 +1584,40 @@
    "single_cultivar": true,
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has refreshing bitterness that allows it to stand out beautifully on lattes.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "It has refreshing bitterness that allows it to stand out beautifully on lattes.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "It also has a vibrant aroma and smooth texture.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Every leaf is grown, harvested and processed with care: nestled in the region’s highland terroir, their tea gardens benefit from altitude-driven climate, and the clean natural environment is reflected in each cup.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita"
@@ -996,6 +1674,48 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "intense green color and rich umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "intense green color and rich umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "handpicked, then processed into tencha leaves, then aged for at least half a year in deep freeze to reduce bitterness even further.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Kneed the matcha against the bowl until you form a thick, even syrup.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Whisk with a bamboo whisk into a smooth liquor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Kirari 31"
    ],
@@ -1039,6 +1759,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -1086,6 +1807,56 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth and creamy, this matcha has umami with a hint of refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth and creamy, this matcha has umami with a hint of refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth and creamy, this matcha has umami with a hint of refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "hint",
+     "q": "Smooth and creamy, this matcha has umami with a hint of refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth and creamy, this matcha has umami with a hint of refreshing bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The colour of the matcha is beautiful bright green.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -1127,6 +1898,48 @@
    "currency": "JPY",
    "prefecture": [
     "Miyazaki"
+   ],
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha is very vegetal, it has notes of lightly grilled zucchini.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The umami notes are balanced well with bitterness and astringency, which fits well with the refreshing flavour of the matcha.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The umami notes are balanced well with bitterness and astringency, which fits well with the refreshing flavour of the matcha.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The umami notes are balanced well with bitterness and astringency, which fits well with the refreshing flavour of the matcha.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The umami notes are balanced well with bitterness and astringency, which fits well with the refreshing flavour of the matcha.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita",
@@ -1180,6 +1993,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori",
     "Yabukita",
@@ -1226,6 +2040,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -1267,6 +2082,56 @@
    "currency": "JPY",
    "prefecture": [
     "Miyazaki"
+   ],
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha is toasty and well rounded with fresh vegetal green notes.",
+     "src": "description"
+    },
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha is toasty and well rounded with fresh vegetal green notes.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "There is some bitterness balanced out perfectly by rich umami and creaminess.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "There is some bitterness balanced out perfectly by rich umami and creaminess.",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "There is some bitterness balanced out perfectly by rich umami and creaminess.",
+     "src": "description"
+    },
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "The aftertaste is warm and toasty with a hint of fresh green.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori",
@@ -1320,6 +2185,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -1359,6 +2225,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -1376,7 +2243,8 @@
     "description": [
      "Saemidori",
      "Seimei",
-     "Yutakamidori"
+     "Yutakamidori",
+     "Asatsuyu"
     ]
    },
    "place": {
@@ -1402,10 +2270,69 @@
     "Kagoshima",
     "Kumamoto"
    ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Asuka Matcha has a deliciously smooth and creamy mouth feel.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Asuka Matcha has a deliciously smooth and creamy mouth feel.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has rich umami notes combined with some bright astringent notes, and strong, clear bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has rich umami notes combined with some bright astringent notes, and strong, clear bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has rich umami notes combined with some bright astringent notes, and strong, clear bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "hint",
+     "q": "It has rich umami notes combined with some bright astringent notes, and strong, clear bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It has rich umami notes combined with some bright astringent notes, and strong, clear bitterness.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori",
     "Seimei",
-    "Yutakamidori"
+    "Yutakamidori",
+    "Asatsuyu"
    ]
   },
   {
@@ -1450,6 +2377,40 @@
    "prefecture": [
     "Gifu"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Stone-milled into a fine powder, it offers a pleasantly fresh character with moderate bitterness and astringency balanced by a subtle hint of umami.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Stone-milled into a fine powder, it offers a pleasantly fresh character with moderate bitterness and astringency balanced by a subtle hint of umami.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Stone-milled into a fine powder, it offers a pleasantly fresh character with moderate bitterness and astringency balanced by a subtle hint of umami.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Stone-milled into a fine powder, it offers a pleasantly fresh character with moderate bitterness and astringency balanced by a subtle hint of umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori",
     "Yabukita"
@@ -1493,6 +2454,40 @@
    "currency": "JPY",
    "prefecture": [
     "Gifu"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Combining carefully cultivated Shirakawa tencha with traditional Nishio matcha-making techniques, this matcha offers a smooth, well-rounded flavor with pleasant umami, gentle sweetness, and a fresh green aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Combining carefully cultivated Shirakawa tencha with traditional Nishio matcha-making techniques, this matcha offers a smooth, well-rounded flavor with pleasant umami, gentle sweetness, and a fresh green aroma.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Combining carefully cultivated Shirakawa tencha with traditional Nishio matcha-making techniques, this matcha offers a smooth, well-rounded flavor with pleasant umami, gentle sweetness, and a fresh green aroma.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Combining carefully cultivated Shirakawa tencha with traditional Nishio matcha-making techniques, this matcha offers a smooth, well-rounded flavor with pleasant umami, gentle sweetness, and a fresh green aroma.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -1539,6 +2534,56 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "The result is a beautiful green matcha with a smooth, refined character, gentle sweetness, and relatively little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The result is a beautiful green matcha with a smooth, refined character, gentle sweetness, and relatively little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The result is a beautiful green matcha with a smooth, refined character, gentle sweetness, and relatively little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The result is a beautiful green matcha with a smooth, refined character, gentle sweetness, and relatively little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It can also be enjoyed in lattes and used for baking, but we recommend first trying it as a traditional bowl of whisked matcha to appreciate the clean aroma and umami of the Okumidori cultivar.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "It can also be enjoyed in lattes and used for baking, but we recommend first trying it as a traditional bowl of whisked matcha to appreciate the clean aroma and umami of the Okumidori cultivar.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -1580,6 +2625,64 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha has a bright and fresh flavour.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has fairly strong astringency, giving it almost a fruity note.",
+     "src": "description"
+    },
+    {
+     "w": "fruity",
+     "taste": "fruity",
+     "kind": "tag",
+     "mod": "",
+     "q": "It has fairly strong astringency, giving it almost a fruity note.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It has fairly strong astringency, giving it almost a fruity note.",
+     "src": "description"
+    },
+    {
+     "w": "fruity",
+     "taste": "fruity",
+     "kind": "tag",
+     "mod": "",
+     "q": "The overall impression is fresh and clean with a bright fruity note.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The overall impression is fresh and clean with a bright fruity note.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The overall impression is fresh and clean with a bright fruity note.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1618,6 +2721,48 @@
    "single_cultivar": false,
    "prefecture": [
     "Aichi"
+   ],
+   "taste_words": [
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "This classic usucha has a fresh and clean, classic matcha flavour.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is refreshing and has a light mouthfeel, complemented perfectly by umami and sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is refreshing and has a light mouthfeel, complemented perfectly by umami and sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "It is refreshing and has a light mouthfeel, complemented perfectly by umami and sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "It is refreshing and has a light mouthfeel, complemented perfectly by umami and sweetness.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1658,6 +2803,32 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A premium Usucha with minimal bitterness and a beautiful balance of umami, sweetness, and aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "A premium Usucha with minimal bitterness and a beautiful balance of umami, sweetness, and aroma.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A premium Usucha with minimal bitterness and a beautiful balance of umami, sweetness, and aroma.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1696,6 +2867,40 @@
    "single_cultivar": false,
    "prefecture": [
     "Aichi"
+   ],
+   "taste_words": [
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A highly popular, premium matcha meant for Koicha (thick matcha) featuring a rich blend of elite tea plant varieties.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "With minimal bitterness, it maintains a flawless harmony of umami, sweetness, and aroma.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "With minimal bitterness, it maintains a flawless harmony of umami, sweetness, and aroma.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "With minimal bitterness, it maintains a flawless harmony of umami, sweetness, and aroma.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1736,6 +2941,64 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "A highly acclaimed and popular Koicha (thick matcha).",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Please enjoy the rich umami and fragrant aroma unique to thick matcha as it gently unfolds on your palate.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Please enjoy the rich umami and fragrant aroma unique to thick matcha as it gently unfolds on your palate.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha has a strong umami and it feels rich and creamy.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha has a strong umami and it feels rich and creamy.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha has a strong umami and it feels rich and creamy.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Even the aftertaste is full of umami and lasts for a long time after.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1774,6 +3037,32 @@
    "single_cultivar": false,
    "prefecture": [
     "Aichi"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha boasts an outstanding aroma when whisked, along with a remarkably refined, elegant umami and sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha boasts an outstanding aroma when whisked, along with a remarkably refined, elegant umami and sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "While designed as a premium thick tea, it can also absolutely be enjoyed as an exceptional Usucha (thin matcha).",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1814,6 +3103,24 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "When you sip this matcha it feels light and fresh, but from there the flavour transforms into a rich and full umami.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "When you sip this matcha it feels light and fresh, but from there the flavour transforms into a rich and full umami.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -1851,6 +3158,24 @@
    "single_cultivar": false,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth flavor, beautiful color with a good punch of bitterness making it perfect for lattes that need to both look and taste delicious.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth flavor, beautiful color with a good punch of bitterness making it perfect for lattes that need to both look and taste delicious.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1890,6 +3215,80 @@
    "single_cultivar": false,
    "prefecture": [
     "Aichi"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has a balanced and fresh matcha flavour and some rich creamy and umami notes.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has a balanced and fresh matcha flavour and some rich creamy and umami notes.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The refreshing and bright taste make it easy to drink.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The refreshing and bright taste make it easy to drink.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Umami 6/10",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Sweetness 6/10",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creaminess 8/10",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Lack of Astringency 6/10",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Lack of Bitterness 7/10",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -1936,6 +3335,40 @@
    "currency": "JPY",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/20 (20 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Lack of Bitterness",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/20 (20 being least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": ": 5/10 (10 being the smoothest grinding)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -1991,6 +3424,24 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "from Azuma-san has nutty, creamy notes.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "from Azuma-san has nutty, creamy notes.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Kanayamidori"
@@ -2051,6 +3502,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "The okumidori cultivar is known for having a strong taste and aroma.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -2106,6 +3567,32 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is a perfect matcha for connoisseurs looking for a brilliant and bright color that is rich in mellowness and creaminess.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "It is a perfect matcha for connoisseurs looking for a brilliant and bright color that is rich in mellowness and creaminess.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, nutty, and pleasant after taste.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -2147,6 +3634,40 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "The rolling process breaks down cell membranes in the leaf releasing different flavor compounds, and tencha skips this process offering, in leaf form, a light, sweet tea.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "The rolling process breaks down cell membranes in the leaf releasing different flavor compounds, and tencha skips this process offering, in leaf form, a light, sweet tea.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "counterpart), a tencha specific cultivar, with a bright color and rich umami flavor perfect for matcha.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "counterpart), a tencha specific cultivar, with a bright color and rich umami flavor perfect for matcha.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Samidori"
@@ -2196,6 +3717,32 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "The rolling process breaks down cell membranes in the leaf releasing different flavor compounds, and tencha skips this process offering, in leaf form, a light, sweet tea.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "The rolling process breaks down cell membranes in the leaf releasing different flavor compounds, and tencha skips this process offering, in leaf form, a light, sweet tea.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The rich flavor of the leaves makes it popular for sencha, but it provides a weaker umami taste and is not usually used for matcha as a result.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita"
@@ -2255,6 +3802,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Asahi"
    ]
@@ -2296,6 +3844,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -2321,6 +3870,7 @@
    "price_per_g": 375.0,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -2351,6 +3901,24 @@
    "currency": "JPY",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Deep, rich umami flavor as made throughout the history of Uogashi Meicha, and featured at our shop in Ginza, Matcha Cha Ginza is made with an extra strong finishing roast of the tea leaves prior to grinding.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Deep, rich umami flavor as made throughout the history of Uogashi Meicha, and featured at our shop in Ginza, Matcha Cha Ginza is made with an extra strong finishing roast of the tea leaves prior to grinding.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -2397,6 +3965,24 @@
    "single_cultivar": true,
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Shaded for about 4 weeks prior to harvest, with a good balance between astringency and umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Shaded for about 4 weeks prior to harvest, with a good balance between astringency and umami flavor.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -2448,6 +4034,24 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The Harashima family's Matcha is a basic ceremonial grade matcha, shaded for about 4 weeks prior to harvest, with a good balance between astringency and umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The Harashima family's Matcha is a basic ceremonial grade matcha, shaded for about 4 weeks prior to harvest, with a good balance between astringency and umami flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Sayamakaori"
    ]
@@ -2486,6 +4090,40 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "They have created this blend of Kagoshima cultivated tencha leaves and ground it into a matcha with an excellent color and perfect balance of bitterness and sweetness for creating matcha latte drinks.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "They have created this blend of Kagoshima cultivated tencha leaves and ground it into a matcha with an excellent color and perfect balance of bitterness and sweetness for creating matcha latte drinks.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "As with the other two, this grade level should have medium umami flavor and equivalent bitterness but very good green color making it perfect for a more luxurious matcha latte.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "As with the other two, this grade level should have medium umami flavor and equivalent bitterness but very good green color making it perfect for a more luxurious matcha latte.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -2521,6 +4159,48 @@
    "single_cultivar": false,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "They have created this blend of Kagoshima cultivated tencha leaves and ground it into a matcha with an excellent color and perfect balance of bitterness and sweetness for creating matcha latte drinks.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "They have created this blend of Kagoshima cultivated tencha leaves and ground it into a matcha with an excellent color and perfect balance of bitterness and sweetness for creating matcha latte drinks.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": In comparison to our Naruto Premium Barista Grade, Himawari is a little weaker in the umami but has a",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "As with the other two, this grade level should have medium umami flavor and equivalent bitterness but very good green color making it perfect for a more luxurious matcha latte.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "As with the other two, this grade level should have medium umami flavor and equivalent bitterness but very good green color making it perfect for a more luxurious matcha latte.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -2565,6 +4245,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -2625,6 +4306,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Asahi"
    ]
@@ -2687,6 +4369,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -2732,6 +4415,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -2759,6 +4443,104 @@
    "price_per_g": 80.0,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This delicious and richly flavorful powdered tamaryokucha has little to no bitterness and astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "This delicious and richly flavorful powdered tamaryokucha has little to no bitterness and astringency.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The texture is smooth and the flavor is full of creaminess and umami.",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The texture is smooth and the flavor is full of creaminess and umami.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The texture is smooth and the flavor is full of creaminess and umami.",
+     "src": "description"
+    },
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Rich, fragrant, and velvety, even on just on its own!",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "In addition to the fine grind, because they used the highest grade of leaves, the flavor profile is not bitter, and contains creaminess and umami like fine matcha.",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "In addition to the fine grind, because they used the highest grade of leaves, the flavor profile is not bitter, and contains creaminess and umami like fine matcha.",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "In addition to the fine grind, because they used the highest grade of leaves, the flavor profile is not bitter, and contains creaminess and umami like fine matcha.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "For a premium matcha latte you can try adding some creamy milk or a milk alternative to this matcha.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "However we recommend not avoiding too much as the matcha is already creamy on its own and too much milk will dilute the flavor of the matcha.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "To improve the texture, the resulting powder is sifted to removed the coarser grains creating a smooth product.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita",
     "Saemidori",
@@ -2791,6 +4573,24 @@
    "price_per_g": 66.0,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "4/10 (10 = least astringent)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -2832,6 +4632,64 @@
    "single_cultivar": true,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Characterized by a rich, umami flavor and strength of creaminess rarely found in organic matcha, Kagurahime utilizes the brightly colored saemidori cultivar.",
+     "src": "description"
+    },
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Characterized by a rich, umami flavor and strength of creaminess rarely found in organic matcha, Kagurahime utilizes the brightly colored saemidori cultivar.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "For tea ceremony practitioners, this product would be suitable as a high grade usucha, as well as a rich but slightly astringent koicha.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 8/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 8/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  7/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  7/10 (10 being least bitter)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Saemidori"
@@ -2892,6 +4750,24 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A smooth, single cultivar okumidori from Kirishima, Kagoshima, and produced by our partner, Kanes Tea in Shizuoka, this stone-milled matcha is very well balanced for both koicha, usucha, and very luxurious matcha lattes.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  8/10 (10 = least astringent)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -2949,6 +4825,48 @@
    "single_cultivar": true,
    "prefecture": [
     "Fukuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "intense green color and rich umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "intense green color and rich umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "handpicked, then processed into tencha leaves, then aged for at least half a year in deep freeze to reduce bitterness even further.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Kneed the matcha against the bowl until you form a thick, even syrup.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Whisk with a bamboo whisk into a smooth liquor.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Saemidori"
@@ -3008,6 +4926,24 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Kneed the matcha against the bowl until you form a thick, even syrup.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Whisk with a bamboo whisk into a smooth liquor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -3050,6 +4986,48 @@
    "currency": "JPY",
    "single_cultivar": true,
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "toasty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Using first flush spring leaves picked from Matsuo Masatoshi's tea fields in Higashi Sonogi, Nagasaki, this matcha offers a rich, toasty, nutty aroma profile that is sure to win over any matcha connoisseur.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Using first flush spring leaves picked from Matsuo Masatoshi's tea fields in Higashi Sonogi, Nagasaki, this matcha offers a rich, toasty, nutty aroma profile that is sure to win over any matcha connoisseur.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": ": a new machine that he has helped to develop which doesn't just steam but also simultaneously pan-roasts the raw leaf, creating this rich, nutty flavor profile.",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "- in Japanese it means \"walnut\" 胡桃 because my first impression of the flavor was a delicious nutty and bitter flavor that reminded me of walnuts.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "- in Japanese it means \"walnut\" 胡桃 because my first impression of the flavor was a delicious nutty and bitter flavor that reminded me of walnuts.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Seimei"
    ]
@@ -3099,6 +5077,88 @@
    "prefecture": [
     "Mie"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "As a premium barista grade matcha, this product has a strong balance of beautiful green color, umami matcha flavor and bitterness that allows it to stand out against other milk / syrup flavors.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "As a premium barista grade matcha, this product has a strong balance of beautiful green color, umami matcha flavor and bitterness that allows it to stand out against other milk / syrup flavors.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "As a premium barista grade matcha, this product has a strong balance of beautiful green color, umami matcha flavor and bitterness that allows it to stand out against other milk / syrup flavors.",
+     "src": "description"
+    },
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "The flavor profile is fresh, green, vegetal—notes of cut lettuce.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  5/10 (10 = least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(10 = smoothest grinding)",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It depends on how thick you make your matcha and how much you make, but if you use 1 gram (about 1/3 teaspoon) to make a 50 ml cup, that's 15 cups of matcha!",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -3138,6 +5198,7 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -3197,6 +5258,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Gokou"
    ]
@@ -3258,6 +5320,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Ujihikari"
    ]
@@ -3311,6 +5374,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  8/20 (20 being least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita",
@@ -3370,6 +5443,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "(5 = least astringent): 3/5",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(1 = very grainy, 5 = very smooth):  3/5",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -3414,6 +5505,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -3456,6 +5548,24 @@
    "currency": "JPY",
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Roasted in a tencha oven and ground by ball mill, but unshaded, this matcha has more antioxidants than most matcha (and is therefore more bitter for those who prefer a bitter brew).",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "Roasted in a tencha oven and ground by ball mill, but unshaded, this matcha has more antioxidants than most matcha (and is therefore more bitter for those who prefer a bitter brew).",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Yabukita"
@@ -3510,6 +5620,56 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Using tea leaves from a certified organic tea farm in Kyoto Prefecture, tea master Nishide-san crafts a delicate but rich",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 7/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  7/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 being least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "6/10 (10 being the smoothest grinding)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori",
     "Sakimidori"
@@ -3562,6 +5722,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Using tea leaves from a certified organic tea farm in Kyoto Prefecture, tea master Nishide-san crafts a delicate but rich",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -3611,6 +5781,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -3659,6 +5830,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Leaves themselves are shaded under modern canopy shading for some 40 days (varies from year to year) for extra rich savory umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Leaves themselves are shaded under modern canopy shading for some 40 days (varies from year to year) for extra rich savory umami flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -3700,6 +5889,24 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Leaves themselves are shaded under modern canopy shading for some 40 days (varies from year to year) for extra rich savory umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Leaves themselves are shaded under modern canopy shading for some 40 days (varies from year to year) for extra rich savory umami flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -3732,6 +5939,40 @@
    "price_per_g": 44.444,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha produced in Tokyo has a slightly bitter, refreshing flavour with charming umami notes.",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "This matcha produced in Tokyo has a slightly bitter, refreshing flavour with charming umami notes.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha produced in Tokyo has a slightly bitter, refreshing flavour with charming umami notes.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "We recommend 1g / 100 ml for a light matcha when drinking straight.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -3774,6 +6015,7 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -3821,6 +6063,7 @@
    "prefecture": [
     "Aichi"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -3869,6 +6112,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -3913,6 +6157,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -3946,6 +6191,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -4000,6 +6246,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Gokou"
    ]
@@ -4053,6 +6300,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It is a cultivar that is known for having a strong taste and aroma.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -4111,6 +6368,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Indeed, it is silky and smooth with a subtle sweetness, rich in umami flavour.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Indeed, it is silky and smooth with a subtle sweetness, rich in umami flavour.",
+     "src": "description"
+    },
+    {
+     "w": "subtle",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Indeed, it is silky and smooth with a subtle sweetness, rich in umami flavour.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Indeed, it is silky and smooth with a subtle sweetness, rich in umami flavour.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -4153,6 +6444,40 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, a crisp umami start, and clear astringent finish.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, a crisp umami start, and clear astringent finish.",
+     "src": "description"
+    },
+    {
+     "w": "crisp",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Smooth, a crisp umami start, and clear astringent finish.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, a crisp umami start, and clear astringent finish.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -4202,6 +6527,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -4258,6 +6584,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -4312,6 +6639,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Gokou",
     "Yabukita"
@@ -4368,6 +6696,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "okou is quite common to come across in Kyoto Prefecture, characteristic with its' earthy aroma and deep umami.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Gokou"
@@ -4427,6 +6765,48 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha has a light and smooth mouthfeel.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This matcha has a light and smooth mouthfeel.",
+     "src": "description"
+    },
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "The flavor is refreshing and round, making it easy to drink.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "There is a hint of astringency giving the matcha a light and breezy flavor.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "There is a hint of astringency giving the matcha a light and breezy flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori"
    ]
@@ -4442,7 +6822,14 @@
     "value": "Osada Tea",
     "from": "vendor"
    },
-   "cultivar": {},
+   "cultivar": {
+    "title": [
+     "Asatsuyu"
+    ],
+    "description": [
+     "Asatsuyu"
+    ]
+   },
    "place": {
     "tag": [
      "Shizuoka",
@@ -4469,7 +6856,35 @@
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "This single cultivar Asatsuyu matcha has gentle sweetness to its flavour and very little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This single cultivar Asatsuyu matcha has gentle sweetness to its flavour and very little bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "gentle",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This single cultivar Asatsuyu matcha has gentle sweetness to its flavour and very little bitterness.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Asatsuyu"
+   ]
   },
   {
    "shop": "yunomi",
@@ -4519,6 +6934,16 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha made from the rare Kirari 31 cultivar has a rich taste with a clean aftertaste.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Kirari 31"
    ]
@@ -4567,6 +6992,16 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "mellow",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The flavour is mellow and deep.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -4608,6 +7043,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "This Ooiwase cultivar matcha has a pleasant mild astringency and a balanced flavor.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -4656,6 +7101,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Tsuyuhikari"
    ]
@@ -4694,6 +7140,16 @@
    "prefecture": [
     "Kagoshima",
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Produced for Yunomi.life by Shizuoka-based factory, Oyaizu Tea, Yanagi (meaning \"willow\") is made for luxury lattes with deep green color, delicious matcha flavor and a decent level of bitterness to stand out against oat",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -4747,6 +7203,32 @@
    "prefecture": [
     "Gifu"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The matcha has a fair bit of bitterness and astringency, but the flavour is deliciously fresh and has a lot of depth and a charming umami hint.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "The matcha has a fair bit of bitterness and astringency, but the flavour is deliciously fresh and has a lot of depth and a charming umami hint.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The matcha has a fair bit of bitterness and astringency, but the flavour is deliciously fresh and has a lot of depth and a charming umami hint.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori",
     "Yabukita"
@@ -4788,6 +7270,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  6/10 (10 = least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Tsuyuhikari"
@@ -4832,6 +7324,16 @@
    "single_cultivar": true,
    "prefecture": [
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  7/10 (10 = least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Tsuyuhikari"
@@ -4880,6 +7382,7 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Tsuyuhikari"
    ]
@@ -4925,6 +7428,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -4970,6 +7474,64 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ", thick tea, with an intense explosion of umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": ", thick tea, with an intense explosion of umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": ", thick tea, with an intense explosion of umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 8/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  9/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  9/10 (10 being least bitter)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -5012,6 +7574,32 @@
    "single_cultivar": false,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Iwai no Shiro, literally the \"white of celebration\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Iwai no Shiro, literally the \"white of celebration\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "6/10 (10 = least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -5056,6 +7644,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Izumi no Shiro, literally the \"white of the wellspring\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Izumi no Shiro, literally the \"white of the wellspring\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "(5 = least astringent): 3/5",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(1 = very grainy, 5 = very smooth):  5/5",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -5099,6 +7721,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has a rich umami flavor representative of the best matcha in Japan.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "thick tea for formal ceremonies as well as usucha thin tea for more casual gatherings.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "(5 = least astringent): 5/5",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(1 = very grainy, 5 = very smooth):  5/5",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -5140,6 +7796,40 @@
    "single_cultivar": false,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Toyomukashi, literally the \"rich history\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Toyomukashi, literally the \"rich history\", is a matcha with excellent, smooth umami flavor perfect for usucha.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "(5 = least astringent): 4/5",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(1 = very grainy, 5 = very smooth):  5/5",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -5185,6 +7875,56 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The resulting flavor profile must be a powerful, umami rich ambrosia.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "The resulting flavor profile must be a powerful, umami rich ambrosia.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 10/10 (10 = sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 10/10 (10 = least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Bitterness (15%)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Ujihikari"
    ]
@@ -5222,6 +7962,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -5266,6 +8007,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -5307,6 +8049,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -5351,6 +8094,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "not",
+     "q": "However, the cultivar does not produce the greenest color, nor the sweetest flavor as tencha / matcha, so is often used for lower grade matcha (culinary and lower grade ceremonial).",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -5389,6 +8142,16 @@
    "prefecture": [
     "Kagoshima",
     "Shizuoka"
+   ],
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Produced for Yunomi.life by Shizuoka-based factory, Oyaizu Tea, Amazora (\"Heavenly Sky\") is an smooth matcha with top quality green color.",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -5435,6 +8198,24 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 = least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "roasted",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "hint",
+     "q": ": Utilizes Chagusaba Agriculture, very lightly roasted",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -5473,6 +8254,32 @@
    "currency": "JPY",
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "7/10 (10 = least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -5521,6 +8328,48 @@
    "single_cultivar": true,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "A light bodied shaded green tea with zero astringency, and notes of sweet matcha.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "A light bodied shaded green tea with zero astringency, and notes of sweet matcha.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "A light bodied shaded green tea with zero astringency, and notes of sweet matcha.",
+     "src": "description"
+    },
+    {
+     "w": "mellow",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "It is known to be a well-rounded and mellow cultivar, and has become prized for its deep green color when ground into matcha.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": ", an area whose mountain tea fields and undulating terraced slopes thick with fog make perfect tea-growing conditions.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -5580,6 +8429,48 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "2024’s batch is a very delicate, strongly sweet cup of ambrosia, a light white wine vs the bold umami taste of many other high grade matcha",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "2024’s batch is a very delicate, strongly sweet cup of ambrosia, a light white wine vs the bold umami taste of many other high grade matcha",
+     "src": "description"
+    },
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "2024’s batch is a very delicate, strongly sweet cup of ambrosia, a light white wine vs the bold umami taste of many other high grade matcha",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "2024’s batch is a very delicate, strongly sweet cup of ambrosia, a light white wine vs the bold umami taste of many other high grade matcha",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "2024’s batch is a very delicate, strongly sweet cup of ambrosia, a light white wine vs the bold umami taste of many other high grade matcha",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Asahi"
@@ -5644,6 +8535,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -5706,6 +8598,16 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": ": Uji Hikari うじひかり meaning “the light of Uji”",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Ujihikari"
    ]
@@ -5761,6 +8663,32 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "koicha, the thick matcha",
+     "src": "description"
+    },
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "), this is a popular floral and smooth matcha from tea master Uejima-san in Wazuka, Kyoto Prefecture.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "), this is a popular floral and smooth matcha from tea master Uejima-san in Wazuka, Kyoto Prefecture.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Samidori"
@@ -5824,6 +8752,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori",
     "Ujihikari"
@@ -5887,6 +8816,72 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The deep umami richness of the samidori and okumidori cultivars is like the strong ocean breeze blowing onto the coastline.",
+     "src": "description"
+    },
+    {
+     "w": "ocean",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The deep umami richness of the samidori and okumidori cultivars is like the strong ocean breeze blowing onto the coastline.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "The deep umami richness of the samidori and okumidori cultivars is like the strong ocean breeze blowing onto the coastline.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  9/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  9/10 (10 being least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": ": 7/10 (10 being the smoothest grinding)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Samidori",
     "Okumidori"
@@ -5932,6 +8927,64 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Registered in 1954, it is a very early flushing cultivar that has a fine balance of umami and bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Registered in 1954, it is a very early flushing cultivar that has a fine balance of umami and bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 5/10 (10 = sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 4/10 (10 = least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 6/10 (10 = least bitter)",
+     "src": "description"
+    },
+    {
+     "w": "smoothest",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "6/10 (10 being the smoothest grinding)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -5971,6 +9024,16 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  13/20 (20 being least astringent)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -6005,6 +9068,80 @@
    "single_cultivar": false,
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "grassy",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "intense",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "For an intense, but silky smooth matcha latte, or for a decent straight matcha (usucha), our Naruto Barista Grade (or Latte Grade) Matcha balances savory umami and fresh notes of grassy meadows that allow the matcha to s",
+     "src": "description"
+    },
+    {
+     "w": "ocean",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "鳴門 Naruto - The white ocean whirlpools caused by the rising tide famous in the Naruto Strait between Awajishima and Shikoku Islands in Japan's Inner Sea.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "At this time, leaves may actually be too fresh to make good matcha--their flavor may create matcha that is very strong in umami but also too bitter.Meanwhile, leaves that have aged over the past yearwillbemore mellowand ",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "At this time, leaves may actually be too fresh to make good matcha--their flavor may create matcha that is very strong in umami but also too bitter.Meanwhile, leaves that have aged over the past yearwillbemore mellowand ",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "At this time, leaves may actually be too fresh to make good matcha--their flavor may create matcha that is very strong in umami but also too bitter.Meanwhile, leaves that have aged over the past yearwillbemore mellowand ",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -6045,6 +9182,48 @@
    "currency": "JPY",
    "prefecture": [
     "Kagoshima"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is characterized by a creamy umami flavor rarely found in organically grown leaves.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The goddess is said to wear a white dress as soft as the spring mist.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 8/10 (10 = richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "8/10 (10 = least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -6093,6 +9272,7 @@
    "prefecture": [
     "Saitama"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Samidori"
    ]
@@ -6120,6 +9300,7 @@
    "price_per_g": 50.0,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -6145,6 +9326,64 @@
    "price_per_g": 48.0,
    "currency": "JPY",
    "prefecture": null,
+   "taste_words": [
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The matcha flavor is bitter which helps it stand out against other flavors vs high grade ceremonial matcha which generally becomes overwhelmed unless a large amount is used.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "(5 = least astringent): 2/5",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "(1 = very grainy, 5 = very smooth):  3/5",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": ": Strong.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "More bitterness than umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "More bitterness than umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "butter",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Recipe for Matcha An Butter (抹茶あんバター)",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -6185,6 +9424,64 @@
    "currency": "JPY",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "An intensely rich level of umami, with creamy texture, and very little astringency, this wonderful matcha from Uji, Kyoto.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "An intensely rich level of umami, with creamy texture, and very little astringency, this wonderful matcha from Uji, Kyoto.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "An intensely rich level of umami, with creamy texture, and very little astringency, this wonderful matcha from Uji, Kyoto.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 18/20 (20 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 17/20 (20 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Lack of Bitterness",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 17/20 (20 being least bitter)",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -6227,6 +9524,40 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Grain size should be very fine, with very little graininess in your mouth; it should have a balanced level of umami, without too much astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "Grain size should be very fine, with very little graininess in your mouth; it should have a balanced level of umami, without too much astringency.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 15/20 (20 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "mellow",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Meanwhile, leaves that have aged over the past year will be more mellow and perfect for balancing the fresh leaf.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": null
   },
   {
@@ -6268,6 +9599,40 @@
    "currency": "JPY",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "An intensely rich level of umami and little astringency or bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "An intensely rich level of umami and little astringency or bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "An intensely rich level of umami and little astringency or bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  16/20 (20 being least astringent)",
+     "src": "description"
+    }
    ],
    "cultivar_best": null
   },
@@ -6327,6 +9692,72 @@
    "single_cultivar": true,
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Like Samidori and Asahi, the leaf produces a bright color, and this version, refined and stone mill ground for us by Nagatani Tea Factory, provides a light but creamy umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Like Samidori and Asahi, the leaf produces a bright color, and this version, refined and stone mill ground for us by Nagatani Tea Factory, provides a light but creamy umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "bright",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Like Samidori and Asahi, the leaf produces a bright color, and this version, refined and stone mill ground for us by Nagatani Tea Factory, provides a light but creamy umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Like Samidori and Asahi, the leaf produces a bright color, and this version, refined and stone mill ground for us by Nagatani Tea Factory, provides a light but creamy umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 9/10 (10 being the richest umami)",
+     "src": "description"
+    },
+    {
+     "w": "sweetest",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": ": 8/10 (10 being the sweetest)",
+     "src": "description"
+    },
+    {
+     "w": "astringent",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  8/10 (10 being least astringent)",
+     "src": "description"
+    },
+    {
+     "w": "bitter",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": ":  8/10 (10 being least bitter)",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Tenmyo"

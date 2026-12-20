@@ -15,6 +15,9 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Gokou"
+    ],
     "title": [
      "Gokou"
     ],
@@ -43,6 +46,104 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "full-bodied",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "nice full-bodied",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "umami",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "bold savory flavors",
+     "src": "description"
+    },
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "bold savory flavors",
+     "src": "description"
+    },
+    {
+     "w": "full-bodied",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "full-bodied",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "with less astringency.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The flavour is quick and straight to the point, but it finishes with a round creamy flavor in the end.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Powerful Savory Flavor",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Powerful Savory Flavor",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth Finish",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Light Sweetness",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light Sweetness",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Gokou"
    ]
@@ -59,6 +160,11 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Okumidori",
+     "Yabukita",
+     "Sayamakaori"
+    ],
     "description": [
      "Okumidori"
     ]
@@ -84,8 +190,60 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "begins with a strong, sharp vegetal flavor and then is rounded out by these more citrusy and floral notes.",
+     "src": "description"
+    },
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "",
+     "q": "begins with a strong, sharp vegetal flavor and then is rounded out by these more citrusy and floral notes.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "begins with a strong, sharp vegetal flavor and then is rounded out by these more citrusy and floral notes.",
+     "src": "description"
+    },
+    {
+     "w": "grassy",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha lacks the roundness you may find in an Okumidori matcha, but it has that strong grassy and vegetal flavor that the Okumidori matchas do not have.",
+     "src": "description"
+    },
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha lacks the roundness you may find in an Okumidori matcha, but it has that strong grassy and vegetal flavor that the Okumidori matchas do not have.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha lacks the roundness you may find in an Okumidori matcha, but it has that strong grassy and vegetal flavor that the Okumidori matchas do not have.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
-    "Okumidori"
+    "Okumidori",
+    "Yabukita",
+    "Sayamakaori"
    ]
   },
   {
@@ -96,7 +254,11 @@
    "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-premium-matcha-latte-powder-powder-prepared.webp?v=1795710078",
    "seller": "nio",
    "producer": null,
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Yabukita"
+    ]
+   },
    "place": {},
    "grade": {
     "title": [
@@ -111,7 +273,10 @@
    "price_per_g": 0.188,
    "currency": "USD",
    "prefecture": null,
-   "cultivar_best": null
+   "taste_words": [],
+   "cultivar_best": [
+    "Yabukita"
+   ]
   },
   {
    "shop": "nio",
@@ -124,7 +289,11 @@
     "value": "Masuda",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Yabukita"
+    ]
+   },
    "place": {
     "description": [
      "Shizuoka",
@@ -146,7 +315,27 @@
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "cream",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha has a stronger taste that pairs better with cream and sugar, so you still can get a powerful matcha taste.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha has a stronger taste that pairs better with cream and sugar, so you still can get a powerful matcha taste.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Yabukita"
+   ]
   },
   {
    "shop": "nio",
@@ -159,7 +348,11 @@
     "value": "Masuda",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Yabukita"
+    ]
+   },
    "place": {
     "description": [
      "Shizuoka",
@@ -181,7 +374,27 @@
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "cream",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha has a stronger taste that pairs better with cream and sugar, so you still can get a powerful matcha taste.",
+     "src": "description"
+    },
+    {
+     "w": "powerful",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This matcha has a stronger taste that pairs better with cream and sugar, so you still can get a powerful matcha taste.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Yabukita"
+   ]
   },
   {
    "shop": "nio",
@@ -203,6 +416,7 @@
    "price_per_g": 1.457,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -235,6 +449,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -248,6 +463,9 @@
    "seller": "nio",
    "producer": null,
    "cultivar": {
+    "tag": [
+     "Yabukita"
+    ],
     "title": [
      "Yabukita"
     ],
@@ -272,6 +490,88 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "has a certain vegetal freshness to it, as well as a dryer finish.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The mouthfeel is medium thick, with a soothing quality to it.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "There are some floral notes with this tea as well as some umami flavors.",
+     "src": "description"
+    },
+    {
+     "w": "floral",
+     "taste": "floral",
+     "kind": "tag",
+     "mod": "hint",
+     "q": "There are some floral notes with this tea as well as some umami flavors.",
+     "src": "description"
+    },
+    {
+     "w": "milky",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The matcha has a long milky finish that is quite soothing.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Great Sweetness",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Strong Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Strong Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea is grown at an altitude of 400 meters and it is shaded for 20 days to develop the sweet and savory flavor.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea is grown at an altitude of 400 meters and it is shaded for 20 days to develop the sweet and savory flavor.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Yabukita"
    ]
@@ -288,6 +588,9 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Saemidori"
+    ],
     "title": [
      "Saemidori"
     ],
@@ -315,6 +618,128 @@
    "prefecture": [
     "Kagoshima"
    ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "The Saemidori is coming more and more in vogue, thanks to its light sweetness with a slight grassy undertone.",
+     "src": "description"
+    },
+    {
+     "w": "grassy",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "The Saemidori is coming more and more in vogue, thanks to its light sweetness with a slight grassy undertone.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "The Saemidori is coming more and more in vogue, thanks to its light sweetness with a slight grassy undertone.",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Compared to an Okumidori matcha, the Henta Matcha is much sweeter, with a slightly fresher taste.",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Compared to a Yabukita Matcha, this tea is smoother, more delicate and sweeter.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Compared to a Yabukita Matcha, this tea is smoother, more delicate and sweeter.",
+     "src": "description"
+    },
+    {
+     "w": "smoother",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Compared to a Yabukita Matcha, this tea is smoother, more delicate and sweeter.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "You will notice a light sweetness right away, followed by an umami note towards the end, with some notes of fresh cut grass.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "You will notice a light sweetness right away, followed by an umami note towards the end, with some notes of fresh cut grass.",
+     "src": "description"
+    },
+    {
+     "w": "grass",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "You will notice a light sweetness right away, followed by an umami note towards the end, with some notes of fresh cut grass.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "You will notice a light sweetness right away, followed by an umami note towards the end, with some notes of fresh cut grass.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light and Sweet flavor",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light and Sweet flavor",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth Finish",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Creamy Finish",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -330,7 +755,11 @@
     "value": "Osada",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Yabukita"
+    ]
+   },
    "place": {
     "title": [
      "Shizuoka"
@@ -352,7 +781,67 @@
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "has a fresh vegetal flavor you might typically associate with a matcha.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "not",
+     "q": "It has less sweetness than the Sesui and more of a grassy flavor than the Washimine and the Koiai.",
+     "src": "description"
+    },
+    {
+     "w": "grassy",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "It has less sweetness than the Sesui and more of a grassy flavor than the Washimine and the Koiai.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "If you like a strong matcha flavor, this matcha brings a lot of freshness, a lot of grassiness and a bit of astringency as well.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "If you like a strong matcha flavor, this matcha brings a lot of freshness, a lot of grassiness and a bit of astringency as well.",
+     "src": "description"
+    },
+    {
+     "w": "almond",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "It is also a good matcha to mix in with almond milk to make a latte because the flavor is quite strong and you will still be able to get a good taste of the matcha.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "It is also a good matcha to mix in with almond milk to make a latte because the flavor is quite strong and you will still be able to get a good taste of the matcha.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Yabukita"
+   ]
   },
   {
    "shop": "nio",
@@ -365,7 +854,11 @@
     "value": "Nakai",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Okumidori"
+    ]
+   },
    "place": {
     "title": [
      "Wazuka"
@@ -387,7 +880,115 @@
    "prefecture": [
     "Kyoto"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "lures you in with a smooth vegetal flavor and later introduces these more complex savory taste profiles.",
+     "src": "description"
+    },
+    {
+     "w": "vegetal",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "lures you in with a smooth vegetal flavor and later introduces these more complex savory taste profiles.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "lures you in with a smooth vegetal flavor and later introduces these more complex savory taste profiles.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The savory notes are more on the marine side, drifting off into the direction of ocean breeze and seaweed.",
+     "src": "description"
+    },
+    {
+     "w": "marine",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The savory notes are more on the marine side, drifting off into the direction of ocean breeze and seaweed.",
+     "src": "description"
+    },
+    {
+     "w": "ocean",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The savory notes are more on the marine side, drifting off into the direction of ocean breeze and seaweed.",
+     "src": "description"
+    },
+    {
+     "w": "seaweed",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "The savory notes are more on the marine side, drifting off into the direction of ocean breeze and seaweed.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The mouthfeel is thick and creamy, with a milky finish and no astringency.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The mouthfeel is thick and creamy, with a milky finish and no astringency.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The mouthfeel is thick and creamy, with a milky finish and no astringency.",
+     "src": "description"
+    },
+    {
+     "w": "milky",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The mouthfeel is thick and creamy, with a milky finish and no astringency.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Okumidori"
+   ]
   },
   {
    "shop": "nio",
@@ -401,6 +1002,9 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Okumidori"
+    ],
     "title": [
      "Okumidori"
     ],
@@ -428,6 +1032,112 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [
+    {
+     "w": "smoother",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smoother",
+     "src": "description"
+    },
+    {
+     "w": "edamame",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "with some light notes of edamame and baby spinach.",
+     "src": "description"
+    },
+    {
+     "w": "spinach",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "with some light notes of edamame and baby spinach.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "hint",
+     "q": "with some light notes of edamame and baby spinach.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This matcha is made from the Okumidori cultivar, a premium tea cultivar prized for its smooth and creamy flavor.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This matcha is made from the Okumidori cultivar, a premium tea cultivar prized for its smooth and creamy flavor.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "This is quite similar to our matcha washimine but with a little bit more astringency.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may notice a slight tingling on the tongue with this tea but for the most part it is smooth and sweet.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "You may notice a slight tingling on the tongue with this tea but for the most part it is smooth and sweet.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "With the tall pine trees growing nearby, the tea plants are given partial shading throughout the day, leading to an even smoother and sweeter taste.",
+     "src": "description"
+    },
+    {
+     "w": "smoother",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "With the tall pine trees growing nearby, the tea plants are given partial shading throughout the day, leading to an even smoother and sweeter taste.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -444,6 +1154,9 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Okumidori"
+    ],
     "title": [
      "Okumidori"
     ]
@@ -466,6 +1179,16 @@
    "prefecture": [
     "Shizuoka"
    ],
+   "taste_words": [
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "The tea finishes with a sweet savoriness, similar to that of a Gyokuro.",
+     "src": "description"
+    }
+   ],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -481,7 +1204,11 @@
     "value": "Sakamoto",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Saemidori"
+    ]
+   },
    "place": {
     "title": [
      "Kagoshima"
@@ -502,7 +1229,171 @@
    "prefecture": [
     "Kagoshima"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "full-bodied",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "These teas really stood out for their bold and full-bodied flavors, and we're so happy to finally get a chance to share them with all of you!",
+     "src": "description"
+    },
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "These teas really stood out for their bold and full-bodied flavors, and we're so happy to finally get a chance to share them with all of you!",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea begins with these strong steamed vegetable notes, and then drifts off into a sweeter direction.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This tea begins with these strong steamed vegetable notes, and then drifts off into a sweeter direction.",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "This tea has less of these bold savory notes compared to other matchas, and more of a light sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea has less of these bold savory notes compared to other matchas, and more of a light sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "bold",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This tea has less of these bold savory notes compared to other matchas, and more of a light sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "This tea has less of these bold savory notes compared to other matchas, and more of a light sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may notice hints of seaweed in the initial taste, followed by warm, sweet nutty notes in the finish.",
+     "src": "description"
+    },
+    {
+     "w": "seaweed",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may notice hints of seaweed in the initial taste, followed by warm, sweet nutty notes in the finish.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may notice hints of seaweed in the initial taste, followed by warm, sweet nutty notes in the finish.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Sweet and Savory Flavor",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Sweet and Savory Flavor",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light Complex Sweetness",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light Complex Sweetness",
+     "src": "description"
+    },
+    {
+     "w": "seaweed",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Seaweed notes",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "This also creates a sweeter and more savory flavor in the tea.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This also creates a sweeter and more savory flavor in the tea.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Sakamoto is incredibly soft, due to the diversity of flora and fauna on the field which loosens up the soil.",
+     "src": "description"
+    },
+    {
+     "w": "soft",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This soft soil allows the roots to penetrate deeper into the ground and absorb more nutrients.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Saemidori"
+   ]
   },
   {
    "shop": "nio",
@@ -516,6 +1407,9 @@
     "from": "description"
    },
    "cultivar": {
+    "tag": [
+     "Okumidori"
+    ],
     "description": [
      "Okumidori"
     ]
@@ -540,6 +1434,56 @@
    "currency": "USD",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "creaminess",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The excellence of this matcha comes from its very round and complete taste with a balance of creaminess, a full body and a fine silky note of fresh spinach and a hint of asparagus.",
+     "src": "description"
+    },
+    {
+     "w": "spinach",
+     "taste": "vegetal",
+     "kind": "axis",
+     "mod": "",
+     "q": "The excellence of this matcha comes from its very round and complete taste with a balance of creaminess, a full body and a fine silky note of fresh spinach and a hint of asparagus.",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "The resulting tea produces a very well-rounded taste with no bitterness.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Because of its supreme quality, this matcha is also used for koicha, a thick paste made from only the highest grade matcha.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, Creamy Flavor",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -575,6 +1519,7 @@
    "prefecture": [
     "Fukuoka"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
@@ -599,6 +1544,7 @@
    "price_per_g": 2.185,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": null
   },
   {
@@ -628,6 +1574,7 @@
    "price_per_g": 0.629,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -659,6 +1606,7 @@
    "price_per_g": 0.629,
    "currency": "USD",
    "prefecture": null,
+   "taste_words": [],
    "cultivar_best": [
     "Saemidori"
    ]
@@ -674,7 +1622,12 @@
     "value": "Nuruki",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Okumidori",
+     "Asatsuyu"
+    ]
+   },
    "place": {
     "title": [
      "Chiran"
@@ -698,7 +1651,140 @@
    "prefecture": [
     "Kagoshima"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "starts out strong with a smooth sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "starts out strong with a smooth sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "starts out strong with a smooth sweetness.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The mouthfeel is quite thick and weighs heavily on the sides of the tongue.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "There is no astringency, but rather a full-bodied finish and a lingering umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "There is no astringency, but rather a full-bodied finish and a lingering umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "full-bodied",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "There is no astringency, but rather a full-bodied finish and a lingering umami flavor.",
+     "src": "description"
+    },
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea is rich, yet smooth, with a velvety feeling to it that is quite pleasant.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This tea is rich, yet smooth, with a velvety feeling to it that is quite pleasant.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Nice Sweet Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Nice Sweet Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Strong Vegetable Flavor",
+     "src": "description"
+    },
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Smooth Velvety Finish",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth Velvety Finish",
+     "src": "description"
+    },
+    {
+     "w": "sweeter",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Because this area is so warm, it allows for the growth of more delicate tea plant varieties, producing lighter and sweeter green teas.",
+     "src": "description"
+    },
+    {
+     "w": "delicate",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Because this area is so warm, it allows for the growth of more delicate tea plant varieties, producing lighter and sweeter green teas.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Okumidori",
+    "Asatsuyu"
+   ]
   },
   {
    "shop": "nio",
@@ -711,7 +1797,13 @@
     "value": "Masuda",
     "from": "description"
    },
-   "cultivar": {},
+   "cultivar": {
+    "tag": [
+     "Okumidori",
+     "Yabukita",
+     "Sayamakaori"
+    ]
+   },
    "place": {
     "title": [
      "Makinohara"
@@ -733,7 +1825,141 @@
    "prefecture": [
     "Shizuoka"
    ],
-   "cultivar_best": null
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "begins with a smooth and savory flavor, but it later develops more of these warmer nutty notes.",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "",
+     "q": "begins with a smooth and savory flavor, but it later develops more of these warmer nutty notes.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "begins with a smooth and savory flavor, but it later develops more of these warmer nutty notes.",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The tea has a thick, velvety mouthfeel to it that you may also notice in the Silver matcha from Chanoka.",
+     "src": "description"
+    },
+    {
+     "w": "velvety",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "The tea has a thick, velvety mouthfeel to it that you may also notice in the Silver matcha from Chanoka.",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "This tea is strong and heavy, yet smooth and drinkable.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "This tea is strong and heavy, yet smooth and drinkable.",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may also notice a light and sweet finish to this tea, with a well developed savory or umami taste, which is well sought after in Japanese green teas.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may also notice a light and sweet finish to this tea, with a well developed savory or umami taste, which is well sought after in Japanese green teas.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "You may also notice a light and sweet finish to this tea, with a well developed savory or umami taste, which is well sought after in Japanese green teas.",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "You may also notice a light and sweet finish to this tea, with a well developed savory or umami taste, which is well sought after in Japanese green teas.",
+     "src": "description"
+    },
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Smooth, Velvelty mouthfeel",
+     "src": "description"
+    },
+    {
+     "w": "nutty",
+     "taste": "nutty",
+     "kind": "axis",
+     "mod": "hint",
+     "q": "Light Nutty Notes",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light Nutty Notes",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Light, Sweet Finish",
+     "src": "description"
+    },
+    {
+     "w": "light",
+     "taste": "delicate",
+     "kind": "tag",
+     "mod": "",
+     "q": "Light, Sweet Finish",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Okumidori",
+    "Yabukita",
+    "Sayamakaori"
+   ]
   },
   {
    "shop": "nio",
@@ -744,6 +1970,9 @@
    "seller": "nio",
    "producer": null,
    "cultivar": {
+    "tag": [
+     "Okumidori"
+    ],
     "title": [
      "Okumidori"
     ],
@@ -773,6 +2002,88 @@
    "currency": "USD",
    "prefecture": [
     "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "rich savory flavor",
+     "src": "description"
+    },
+    {
+     "w": "smoother",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "a smoother",
+     "src": "description"
+    },
+    {
+     "w": "bitterness",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "bitterness",
+     "src": "description"
+    },
+    {
+     "w": "astringency",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "",
+     "q": "The tea has a tiny but of astringency towards the end, but it is",
+     "src": "description"
+    },
+    {
+     "w": "thick",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "well-balanced by the thick and rich mouthfeel",
+     "src": "description"
+    },
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Great Sweetness",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Strong Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "strong",
+     "taste": "bold",
+     "kind": "tag",
+     "mod": "",
+     "q": "Strong Umami Flavor",
+     "src": "description"
+    },
+    {
+     "w": "sweet",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea is grown at an altitude of 400 meters and it is shaded for 20 days to develop the sweet and savory flavor.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "This tea is grown at an altitude of 400 meters and it is shaded for 20 days to develop the sweet and savory flavor.",
+     "src": "description"
+    }
    ],
    "cultivar_best": [
     "Okumidori"
@@ -808,6 +2119,7 @@
    "prefecture": [
     "Kyoto"
    ],
+   "taste_words": [],
    "cultivar_best": [
     "Okumidori"
    ]
