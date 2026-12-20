@@ -235,6 +235,7 @@ def page(teas, summary, aff, mine, geo):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="https://brooksgroves.com/matchalove/">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebSite","name":"MatchaLove","alternateName":"MatchaLove matcha guide","url":"https://brooksgroves.com/matchalove/","description":"A free guide to matcha from specialty shops, traced to the cultivar, with taste profiles and cited sources.","publisher":{{"@type":"Person","name":"Brooks Groves","url":"https://brooksgroves.com/"}}}}</script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="MatchaLove 🍵❤️">
 <meta property="og:description" content="{esc(desc)}">

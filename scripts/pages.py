@@ -46,6 +46,26 @@ def clip(s, n):
     return s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip(',;:') + '…'
 
 
+def crumbs_ld(path, title):
+    """Breadcrumbs for search results: MatchaLove > section > this page."""
+    base = 'https://brooksgroves.com/matchalove/'
+    trail = [('MatchaLove', base)]
+    parts = path.strip('/').split('/') if path.strip('/') else []
+    if parts and parts[0] == 'cultivars':
+        trail.append(('Cultivars', base + 'cultivars/'))
+    elif parts and parts[0] == 'tea':
+        trail.append(('All teas', base + 'tea/'))
+    elif parts and parts[0] == 'taste':
+        trail.append(('Find your matcha', base + 'taste/'))
+    if len(parts) > 1:
+        trail.append((title, base + path))
+    if len(trail) < 2:
+        return ''
+    ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList',
+          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(trail)]}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n'
+
+
 def head(title, desc, path, up, body_class=''):
     url = 'https://brooksgroves.com/matchalove/' + path
     return f'''<!DOCTYPE html>
@@ -65,7 +85,7 @@ def head(title, desc, path, up, body_class=''):
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍵</text></svg>">
 {FONTS}
 <link rel="stylesheet" href="{up}matchalove.css">
-</head>
+{crumbs_ld(path, title)}</head>
 <body class="learn {body_class}">
 <header class="top">
   <a class="home" href="https://brooksgroves.com/">Brooks Groves</a>
