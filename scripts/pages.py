@@ -69,7 +69,7 @@ def head(title, desc, path, up, body_class=''):
 <body class="learn {body_class}">
 <header class="top">
   <a class="home" href="https://brooksgroves.com/">Brooks Groves</a>
-  <nav><a href="{up}">MatchaLove</a><a href="{up}cultivars/">Cultivars</a><a href="{up}taste/">Find your matcha</a><a href="{up}#teas">Every tea</a><a href="{up}learn/">Learn</a></nav>
+  <nav><a href="{up}">MatchaLove</a><a href="{up}cultivars/">Cultivars</a><a href="{up}taste/">Find your matcha</a><a href="{up}tea/">Every tea</a><a href="{up}learn/">Learn</a></nav>
 </header>
 '''
 
@@ -402,6 +402,7 @@ def build(teas, shop_link_fn, clean_name, aff=None):
     (DOCS / 'taste' / 'index.html').write_text(taste_page(len(rows), n_desc).replace(
         '<script src="../taste.js" defer></script>', '<script src="../taste-data.js" defer></script><script src="../taste.js" defer></script>'))
     n_pages = build_teas(teas, shop_link_fn, clean_name, cult_lv)
+    (DOCS / 'tea' / 'index.html').write_text(all_teas_page(teas, clean_name))
     return {'cultivars': len(cults), 'described': n_desc, 'teas': len(rows), 'tea_pages': n_pages}
 
 
@@ -552,7 +553,7 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
     return head(name, desc, tea_path(t), up, 'teapage') + f'''
 <section class="hero hero-learn hero-tea">
   <div class="hero-in">
-    <p class="kicker"><a href="{up}#teas">Every tea</a> · {meta}</p>
+    <p class="kicker"><a href="{up}tea/">Every tea</a> · {meta}</p>
     <h1 class="tea-h1">{esc(name)}</h1>
     <p class="chips">{chips}</p>
     <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="noopener sponsored">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
@@ -591,6 +592,39 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
     <p class="small">From <a href="https://github.com/bdgroves/matchalove/blob/main/data/observations/{t["shop"]}.json">data/observations/{t["shop"]}.json</a>, rebuilt every Monday from the shop&rsquo;s catalog. Data CC BY 4.0.</p></details>
 </section>
 {f'<section class="lesson sources"><h2>Sources</h2>{source_list(idx, src)}<p class="small">The growing notes link to the Learn page, which cites its own sources.</p></section>' if idx else ''}
+</main>
+''' + foot(up)
+
+
+def all_teas_page(teas, clean_name):
+    """One plain page linking every tea page, grouped by shop, so every page has a link a search engine can follow."""
+    up = '../'
+    by_shop = {}
+    for t in teas:
+        by_shop.setdefault(t['shop'], []).append(t)
+    groups = ''
+    for shop in sorted(by_shop, key=lambda s: SHOP_NAMES[s]):
+        items = sorted(by_shop[shop], key=lambda t: clean_name(t['name']).lower())
+        lis = ''.join(f'<li class="ct"><a href="{up}{tea_path(t)}">{esc(clean_name(t["name"])[:90])}</a>'
+                      f'{" <span class=ct-m>" + esc(", ".join(t.get("cultivar_best") or [])) + "</span>" if t.get("cultivar_best") else ""}</li>'
+                      for t in items)
+        groups += f'<h2 id="{esc(shop)}">{SHOP_NAMES[shop]} <span class="ct-m">· {len(items)} teas</span></h2>\n<ul class="ct-list">{lis}</ul>\n'
+    desc = (f'All {len(teas)} matcha on MatchaLove, from {len(by_shop)} shops: each links to its own page with tasting notes, '
+            'the cultivar behind it and teas like it.')
+    jump = ' · '.join(f'<a href="#{esc(s)}">{SHOP_NAMES[s]}</a>' for s in sorted(by_shop, key=lambda s: SHOP_NAMES[s]))
+    return head(f'All {len(teas)} matcha, shop by shop', desc, 'tea/', up) + f'''
+<section class="hero hero-learn">
+  <div class="hero-in">
+    <p class="kicker">MatchaLove · All teas</p>
+    <h1>Every matcha, <em>shop by shop</em></h1>
+    <p class="lede">All {len(teas)} teas MatchaLove follows. Each one has its own page: how it tastes, the cultivar behind it, teas like it, and where to buy it.</p>
+    <p>{jump}</p>
+    <p><a class="btn" href="../#teas">Filter and sort them on the homepage →</a></p>
+  </div>
+</section>
+<main class="learn-main lesson-wrap">
+<section class="lesson">
+{groups}</section>
 </main>
 ''' + foot(up)
 

@@ -312,7 +312,7 @@ def page(teas, summary, aff, mine, geo):
 
 <section id="teas" class="teas">
   <h2>Every tea</h2>
-  <p class="intro">Tap a tea for its own page: how it tastes, the cultivar and the science behind it, teas like it, and every source, from the basics down to the raw data. Or <a href="taste/">dial in your taste</a> and let MatchaLove find yours.</p>
+  <p class="intro">Tap a tea for its own page: how it tastes, the cultivar and the science behind it, teas like it, and every source, from the basics down to the raw data. Or <a href="taste/">dial in your taste</a> and let MatchaLove find yours. Prefer a plain list? <a href="tea/">All teas, shop by shop</a>.</p>
   <div class="controls">
     <label class="search"><span class="vh">Search</span><input type="search" id="q" placeholder="Search a tea, farm, cultivar or place…" autocomplete="off"></label>
     <div class="selects">
