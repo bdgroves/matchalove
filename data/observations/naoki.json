@@ -20,7 +20,7 @@
    },
    "organic": true,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.252,
    "currency": "USD",
    "prefecture": null,
    "taste_words": [
@@ -52,7 +52,7 @@
    },
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.343,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
@@ -117,7 +117,7 @@
    },
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.605,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
@@ -186,7 +186,7 @@
    "grade": {},
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.856,
    "currency": "USD",
    "prefecture": [
     "Kagoshima"
@@ -241,7 +241,7 @@
    "grade": {},
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.443,
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
@@ -302,7 +302,7 @@
    "grade": {},
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 1.008,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": [
@@ -373,7 +373,7 @@
    "grade": {},
    "organic": true,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.433,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": null,
@@ -415,7 +415,7 @@
    "grade": {},
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 0.403,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": [
@@ -509,7 +509,7 @@
    "grade": {},
    "organic": null,
    "taste": null,
-   "price_per_g": null,
+   "price_per_g": 1.083,
    "currency": "USD",
    "single_cultivar": false,
    "prefecture": [

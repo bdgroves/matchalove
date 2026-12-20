@@ -23,7 +23,7 @@ NOT_PLAIN = re.compile(r'\b(sweet|sweetened|unsweetened|flavou?red|yuzu|sakura|a
                        r'chocolate|cookies?|candy|sugar|milk|sieve|strainer|kaishi|paper|whisk|chasen|'
                        r'bowl|chawan|scoop|chashaku|caddy|canister|tin only|cloth|fukusa|natsume|container|'
                        r'gusset|foil|mugs?|essay|tableware|fukamushicha|stem tea|shiraore|kombu|konbu|kelp|'
-                       r'ume|soup|decaf\w*)\b', re.I)
+                       r'ume|soup|decaf\w*|candle|butter|chapstick|lip balm|sticker|tote)\b', re.I)
 
 def is_tea(shop, p):
     """Yunomi's catalog also sells packaging, teaware, books and snacks: keep its
@@ -101,11 +101,11 @@ def find_places(s):
     return [p for p in PLACES if re.search(r'\b' + p + r'\b', s)]
 
 def grams_in(s):
-    m = re.search(r'(\d+(?:\.\d+)?)\s*(g|gram|grams|kg|oz)\b', s or '', re.I)
+    m = re.search(r'(\d+(?:\.\d+)?)\s*(g|gram|grams|kg|oz|ounces?)\b', s or '', re.I)
     if not m:
         return None
     n, u = float(m.group(1)), m.group(2).lower()
-    return n * 1000 if u == 'kg' else n * 28.35 if u == 'oz' else n
+    return n * 1000 if u == 'kg' else n * 28.35 if u.startswith('o') else n
 
 def price_per_g(p):
     best = None
