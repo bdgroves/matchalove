@@ -25,5 +25,5 @@ nio:
 # "Also look on Amazon" search link, and the Amazon line joins the disclosure. Amazon reviews an
 # account after its first three qualifying sales, which must come within 180 days.
 amazon:
-  tag: ""
+  tag: "brooksgroves-20"
   program: https://affiliate-program.amazon.com/
