@@ -386,6 +386,19 @@ def main():
     made = pages.build(teas, lambda url, shop: shop_link(url, shop, aff), clean_name, aff)
     print(f"cultivar pages: {made['cultivars']} · tea pages: {made['tea_pages']} · Find your matcha: {made['described']} of {made['teas']} teas placed")
     print(f"docs/index.html: {len(teas)} teas")
+    print(f"sitemap.xml: {write_sitemap()} pages")
+
+
+def write_sitemap():
+    """List every page under docs/ so search engines find the tea and cultivar pages."""
+    base = 'https://brooksgroves.com/matchalove/'
+    urls = sorted(base + str(p.parent.relative_to(DOCS)).replace('\\', '/').strip('.') + '/'
+                  for p in DOCS.rglob('index.html'))
+    urls = [u.replace('matchalove//', 'matchalove/') for u in urls]
+    body = ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)
+    (DOCS / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '</urlset>\n')
+    return len(urls)
 
 
 if __name__ == '__main__':
