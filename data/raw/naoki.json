@@ -2,8 +2,8 @@
  "shop": "naoki",
  "url": "https://naokimatcha.com",
  "note": "Naoki Matcha, US importer of matcha from several Japanese regions; ships from the US",
- "fetched": "2026-12-20",
- "count": 22,
+ "fetched": "2026-12-21",
+ "count": 23,
  "products": [
   {
    "handle": "all-purpose-culinary-matcha",
@@ -16,7 +16,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<div>\n<span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"Get your dose of antioxidants and mellow energy. The ideal choice for bakes, smoothies and protein shakes where matcha will not be the main ingredient.\"}' data-sheets-root=\"1\">Get your dose of antioxidants and mellow energy. The ideal choice for bakes, smoothies and protein shakes where matcha will not be the main ingredient.</span><br>\n</div>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -44,7 +44,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<p><meta charset=\"utf-8\"><span data-teams=\"true\">Use this blend to make matcha lattes at home. It's got some bitterness and a more robust taste, but retains a smooth roasty note and is less astringent than a typical culinary grade matcha.</span></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -72,7 +72,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<div class=\"flex flex-col text-sm pb-25\">\n<article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-WEB:efbe2100-0b7b-41cd-aa28-9cf3ae757536-148\" data-testid=\"conversation-turn-120\" data-scroll-anchor=\"true\" data-turn=\"assistant\" tabindex=\"-1\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\" tabindex=\"-1\">\n<div class=\"flex max-w-full flex-col grow\">\n<div data-message-author-role=\"assistant\" data-message-id=\"cd2cbb32-6939-449b-9974-b86951789656\" dir=\"auto\" data-message-model-slug=\"gpt-5-mini\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden first:pt-[1px]\">\n<div class=\"markdown prose dark:prose-invert w-full wrap-break-word light markdown-new-styling\">\n<p data-start=\"0\" data-end=\"139\" data-is-last-node=\"\" data-is-only-node=\"\">Pick this blend if you enjoy matcha lattes with little to no sweetener. Smooth, creamy, with gentle umami notes and a natural sweet finish.</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\">\n<div class=\"text-center\"><br></div>\n</div>\n</div>\n</div>\n</article>\n</div>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -96,7 +96,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\">Curated for beginners looking to start or elevate their matcha experience, with three beginner-friendly blends and all the essential tools to get started.<br></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -114,7 +114,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p><meta charset=\"utf-8\">A curated bundle featuring three smooth, easy-to-enjoy matcha blends. Ideal for beginners to discover their favorite way to enjoy matcha at home.</p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -136,7 +136,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<p><span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"Our personal favorite matcha. Made from the Seimei tea cultivar from a Single Origin. Ultra smooth texture, creamy umami flavor with hazelnut notes.\"}' data-sheets-root=\"1\">Our personal favorite matcha. Made from the Seimei tea cultivar from a Single Origin. Ultra smooth texture, creamy umami flavor with hazelnut notes.</span><br></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -158,7 +158,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<p><span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"An intermediate matcha that many experienced matcha fans enjoy as a daily drinker. Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes. Winner of silver award at a National Tea Competition in Japan.\"}' data-sheets-root=\"1\">An intermediate matcha that many experienced matcha fans enjoy as a daily drinker. Our Fragrant Yame Matcha has a sweet aroma that turns into a light, nutty taste with roasted hazelnut notes. </span></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -182,7 +182,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p><meta charset=\"utf-8\"><span>A premium selection containing 4 of our most popular matcha blends in 1 package. </span></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -202,7 +202,7 @@
     "Sampler"
    ],
    "body_html": "<p data-mce-fragment=\"1\">Looking to swap coffee for some ceremonial grade matcha but overwhelmed by the available choices?<br><br>That's the problem our Matcha Sampler Pack is trying to solve. You get 6 servings across 3 types of ceremonial grade matcha.</p>\n<p data-mce-fragment=\"1\">No Subscription. No Catch. LIMIT 1 per household.</p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -220,7 +220,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p style=\"margin: 0 0 6px; font-size: 1.15em; font-weight: bold; line-height: 1.3;\">Try all three, then pick your full size</p>\n<p style=\"margin: 0 0 16px; line-height: 1.7;\">Three 20g matchas. When you find the one you'd make again, your $10 gift card goes toward your next order.</p>\n<p style=\"margin: 0 0 16px; line-height: 1.7;\"> </p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -238,7 +238,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p style=\"margin: 0 0 6px; font-size: 1.15em; font-weight: bold; line-height: 1.3;\">Try all three, then pick your full size</p>\n<p style=\"margin: 0 0 16px; line-height: 1.7;\">Three 20g matchas and the tools to make them. When you find the one you'd make again, your $10 gift card goes toward your next order.</p>\n<p style=\"margin: 0 0 16px; line-height: 1.7;\"> </p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -258,7 +258,7 @@
     "MCF"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<p><span data-sheets-root=\"1\">Everything you need to practice your Japanese tea ceremony skills and make matcha the traditional way.</span><br></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -278,7 +278,7 @@
     "MCF"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<p><span data-sheets-root=\"1\">Fuss-free 5 minute matcha lattes - Use the electric whisk to froth up matcha quickly and easily, add your favoriite milk, other ingredients and you have your very own matcha latte.</span><br></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -300,7 +300,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<p><meta charset=\"utf-8\">This blend was thoughtfully crafted in collaboration with a well-respected tea company with deep roots in the Nishio region. Lighter in body, it skips the bold savory-umami notes in favor of delicate floral tones and a clean, refreshing sweetness.</p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -322,7 +322,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"Our flagship Organic ceremonial grade matcha. This is a versatile blend with dark, roasty notes and just a touch of earthy, vegetal flavors. Good for matcha lattes and teas, and pairs well with a variety of milks.\"}' data-sheets-root=\"1\">Our flagship Organic ceremonial grade matcha. This is a versatile blend with dark, roasty notes and just a touch of earthy, vegetal flavors. Good for matcha lattes and teas, and pairs well with a variety of milks.</span>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -352,7 +352,7 @@
    "product_type": "",
    "tags": [],
    "body_html": "<p><span>One of our all-time best-sellers. Smooth, mellow with strong roast notes, this matcha is an ideal option for those seeking an organic beginner-friendly matcha. </span></p>\n<p><meta charset=\"utf-8\">Now offered as a 4-tin bundle. Buy 3 tins and get 1 free.</p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -374,7 +374,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"Our best selling matcha from Uji, Kyoto. Start here if you are new to matcha. Low bitterness with some umami and a super smooth mouthfeel. Versatile enough for lattes and tea. \"}' data-sheets-root=\"1\">Our best selling matcha from Uji, Kyoto. Start here if you are new to matcha. Low bitterness with some umami and a super smooth mouthfeel. Versatile enough for lattes and tea. </span>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -406,7 +406,7 @@
     "Hidden"
    ],
    "body_html": "<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span data-prompt-literal-paste=\"\">Created for our 10th anniversary, Tenth Harvest is specially sourced from Uji, Japan, and developed in collaboration with local tea blender Mrs. O.<br><br></span><span data-prompt-literal-paste=\"\">Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish. Versatile and enjoyable whether as usucha, matcha tea or latte.</span><strong></strong></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -418,6 +418,24 @@
    "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/amz_tenth-harvest-early-access.jpg?v=1797572776"
   },
   {
+   "handle": "tenth-harvest-matcha",
+   "title": "Tenth Harvest Matcha",
+   "vendor": "Naoki Matcha",
+   "product_type": "",
+   "tags": [],
+   "body_html": "<p><meta charset=\"utf-8\"><span data-prompt-literal-paste=\"\">Created for our 10th anniversary, Tenth Harvest is specially sourced from Uji, Japan, and developed in collaboration with local tea blender Mrs. O.<br><br></span><span data-prompt-literal-paste=\"\">Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish. Versatile and enjoyable whether as usucha, matcha tea or latte.</span></p>",
+   "updated_at": "2026-12-21T12:16:07-08:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "59.00",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/amz_tenth-harvest-render.jpg?v=1796623828"
+  },
+  {
    "handle": "traditional-starter-set",
    "title": "Traditional Matcha Starter Set",
    "vendor": "Naoki Matcha",
@@ -426,7 +444,7 @@
     "MCF"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<p><span data-sheets-root=\"1\">Make matcha the traditional way and enjoy authentic Japanese matcha tea at home. Featuring the same tools have been used in Japan to prepare a bowl of matcha for centuries.</span><br></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -448,7 +466,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<p><meta charset=\"utf-8\">Smooth and balanced for everyday drinking, it’s an easy next step for those who want to explore matcha beyond lattes.</p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",
@@ -470,7 +488,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<style type=\"text/css\"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>\n<span data-sheets-userformat='{\"2\":769,\"3\":{\"1\":0},\"11\":4,\"12\":0}' data-sheets-value='{\"1\":2,\"2\":\"This matcha is proudly made by a respected matcha producer in Uji city using tea from the Kyoto region. A blend of different tea cultivars (notably: Uji Hikari, Gokou). Pick this blend for a truly refined matcha experience at home. Slightly pricier due to the pedigree of the tea blender.\"}' data-sheets-root=\"1\">This matcha is proudly made by a respected matcha producer in Uji city using tea from the Kyoto region. A blend of different tea cultivars (notably: Uji Hikari, Gokou). Pick this blend for a truly refined matcha experience at home. Slightly pricier due to the pedigree of the tea blender.</span>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "1.4 Ounce (Pack of 1)",
@@ -490,7 +508,7 @@
     "Naoki Matcha"
    ],
    "body_html": "<p class=\"p1\"><strong>Seimei · Okumidori · Kirari · Yabukita</strong><br>Four single-cultivar matchas from Yame, Fukuoka. 4 × 20g sachets. 40 servings of matcha.</p>\n<p class=\"p1\">Yame is the region matcha drinkers go to for nutty character: warm, toasted, roasted-grain. All four of these carry that signature; the set is a spectrum of how loudly each cultivar speaks it.</p>\n<ul class=\"[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3\">\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">\n<strong>Seimei</strong> - mellow umami, a clear thread of sweetness, a quiet nutty undertone. The gentlest of the four.</li>\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">\n<strong>Okumidori</strong> - mild and smooth, balanced end-to-end. The lightest and least nutty of the set. The one that leans into pure clean finish.</li>\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">\n<strong>Kirari</strong> - bold, deeply nutty, full-bodied umami without the marine edge. Hazelnut and brown butter.</li>\n<li class=\"font-claude-response-body whitespace-normal break-words pl-2\">\n<strong>Yabukita</strong> - the nuttiest of the set: almost like a toasted senbei cracker. The most assertive aromatics.</li>\n</ul>\n<p class=\"p1\"><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\"><br></span></p>",
-   "updated_at": "2026-12-20T11:12:30-08:00",
+   "updated_at": "2026-12-21T12:16:07-08:00",
    "variants": [
     {
      "title": "Default Title",

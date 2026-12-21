@@ -1,7 +1,7 @@
 {
  "shop": "naoki",
- "fetched": "2026-12-20",
- "count": 10,
+ "fetched": "2026-12-21",
+ "count": 11,
  "teas": [
   {
    "shop": "naoki",
@@ -444,6 +444,65 @@
      "kind": "axis",
      "mod": "not",
      "q": "Low bitterness with some umami and a super smooth mouthfeel.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "naoki",
+   "id": "naoki/tenth-harvest-matcha",
+   "name": "Tenth Harvest Matcha",
+   "url": "https://naokimatcha.com/products/tenth-harvest-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/0860/9716/6639/files/amz_tenth-harvest-render.jpg?v=1796623828",
+   "seller": "naoki",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": [
+    "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "sweetness",
+     "taste": "sweet",
+     "kind": "axis",
+     "mod": "",
+     "q": "Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish.",
+     "src": "description"
+    },
+    {
+     "w": "savory",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish.",
+     "src": "description"
+    },
+    {
+     "w": "umami",
+     "taste": "umami",
+     "kind": "axis",
+     "mod": "",
+     "q": "Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish.",
+     "src": "description"
+    },
+    {
+     "w": "creamy",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "Velvety-smooth, with buttered green notes, a hint of chestnut-like sweetness and a creamy, savory umami finish.",
      "src": "description"
     }
    ],

@@ -1,6 +1,6 @@
 {
  "shop": "yunomi",
- "fetched": "2026-12-20",
+ "fetched": "2026-12-21",
  "count": 137,
  "teas": [
   {
@@ -5614,7 +5614,7 @@
    },
    "organic": true,
    "taste": null,
-   "price_per_g": 99.9,
+   "price_per_g": 110.0,
    "currency": "JPY",
    "single_cultivar": false,
    "prefecture": [

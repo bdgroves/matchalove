@@ -1,5 +1,5 @@
 {
- "teas": 261,
+ "teas": 262,
  "shops": [
   "ippodo",
   "kettl",
@@ -9,7 +9,7 @@
   "yunomi"
  ],
  "with_cultivar": 141,
- "with_prefecture": 212,
+ "with_prefecture": 213,
  "disagreements": [
   {
    "id": "yunomi/0116-wazuka-no-mukashi-gokou-cultivar-matcha-naturally-grown-by-azuma-tea-garden-standard-ceremonial-grade",
@@ -54,7 +54,7 @@
   "Tenmyo": 1
  },
  "by_prefecture": {
-  "Kyoto": 98,
+  "Kyoto": 99,
   "(not stated)": 49,
   "Shizuoka": 37,
   "Kagoshima": 34,
@@ -71,11 +71,11 @@
  },
  "by_grade": {
   "ceremonial": 157,
-  "(not stated)": 69,
+  "(not stated)": 70,
   "premium": 29,
   "latte": 19,
   "culinary": 5,
   "competition": 3
  },
- "with_taste_words": 185
+ "with_taste_words": 186
 }
