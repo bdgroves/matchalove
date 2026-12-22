@@ -1,0 +1,407 @@
+{
+ "shop": "jadeleaf",
+ "fetched": "2026-12-22",
+ "count": 11,
+ "teas": [
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/artisinal-ceremonial-matcha-barista-edition",
+   "name": "Artisanal Ceremonial Matcha - Barista Edition",
+   "url": "https://www.jadeleafmatcha.com/products/artisinal-ceremonial-matcha-barista-edition",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL-00586_-_Artisanal_Ceremonial_Barista_Matcha_1.76oz_50g_Pouch_FOP.png?v=1763747865",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Saemidori",
+     "Kanayamidori",
+     "Yutakamidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "ceremonial"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": [
+    "Okumidori",
+    "Yabukita",
+    "Saemidori",
+    "Kanayamidori",
+    "Yutakamidori"
+   ]
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/ingredient-matcha",
+   "name": "Organic Ingredient Matcha",
+   "url": "https://www.jadeleafmatcha.com/products/ingredient-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/organic-ingredient-matcha-pouch-50g-front.png?v=1763748920",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Saemidori",
+     "Asanoka",
+     "Yutakamidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "culinary"
+    ],
+    "tags": [
+     "culinary"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": [
+    "Okumidori",
+    "Yabukita",
+    "Saemidori",
+    "Asanoka",
+    "Yutakamidori"
+   ]
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/matcha-latte-concentrate-6-pack",
+   "name": "Matcha Latte Concentrate UNIT",
+   "url": "https://www.jadeleafmatcha.com/products/matcha-latte-concentrate-6-pack",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22.png?v=1783462605",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.044,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": null
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/matcha-latte-concentrate-6-pack-1",
+   "name": "Matcha Latte Concentrate (6-Pack)",
+   "url": "https://www.jadeleafmatcha.com/products/matcha-latte-concentrate-6-pack-1",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22_0a4c519f-b16f-4a43-b401-68faacc35bc1.png?v=1784206445",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": null
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/matcha-latte-concentrate-shopmy",
+   "name": "Matcha Latte Concentrate 6-Pack (ShopMy)",
+   "url": "https://www.jadeleafmatcha.com/products/matcha-latte-concentrate-shopmy",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22.png?v=1783462605",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {
+    "title": [
+     "latte"
+    ],
+    "tags": [
+     "latte"
+    ]
+   },
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": null
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/matcha-lemonade-mix",
+   "name": "Matcha Lemonade Mix",
+   "url": "https://www.jadeleafmatcha.com/products/matcha-lemonade-mix",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL-Matcha-Lemonade-FOP.png?v=1763747931",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {},
+   "place": {
+    "description": [
+     "Uji",
+     "Kagoshima"
+    ]
+   },
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": 0.091,
+   "currency": "USD",
+   "prefecture": [
+    "Kagoshima",
+    "Kyoto"
+   ],
+   "taste_words": [
+    {
+     "w": "refreshing",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "Refreshing matcha lemonade, made easy!",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": null
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/matcha-measuring-spoon",
+   "name": "Matcha Measuring Spoon",
+   "url": "https://www.jadeleafmatcha.com/products/matcha-measuring-spoon",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/jl-matcha-measuring-spoon.png?v=1763748514",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {},
+   "place": {},
+   "grade": {},
+   "organic": null,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": null
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/organic-barista-edition-ceremonial-matcha",
+   "name": "Organic Ceremonial Matcha - Barista Edition",
+   "url": "https://www.jadeleafmatcha.com/products/organic-barista-edition-ceremonial-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/ceremonial-matcha-barista-tin-30g-front_d309535f-9cca-4602-be9c-f7102ff35033.png?v=1763749245",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Saemidori",
+     "Asanoka",
+     "Yutakamidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": 0.5,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "smooth",
+     "taste": "astringent",
+     "kind": "axis",
+     "mod": "not",
+     "q": "Crafted from a premium blend of first harvest tea leaves, this organic ceremonial matcha delivers the smooth, vibrant quality you need for exceptional matcha teas and lattes.",
+     "src": "description"
+    },
+    {
+     "w": "clean",
+     "taste": "bright",
+     "kind": "tag",
+     "mod": "",
+     "q": "USDA Organic certified, vegan, gluten-free, and dairy-free, it's the clean, conscious choice for matcha lovers.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Okumidori",
+    "Yabukita",
+    "Saemidori",
+    "Asanoka",
+    "Yutakamidori"
+   ]
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/organic-ceremonial-matcha-stick-packs",
+   "name": "Organic Ceremonial Matcha Stick Packs",
+   "url": "https://www.jadeleafmatcha.com/products/organic-ceremonial-matcha-stick-packs",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/ceremonial-matcha-single-serve-pouch-30ct-front.png?v=1763748852",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Samidori",
+     "Okumidori",
+     "Yabukita",
+     "Kanayamidori",
+     "Sayamakaori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": null,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": [
+    "Samidori",
+    "Okumidori",
+    "Yabukita",
+    "Kanayamidori",
+    "Sayamakaori"
+   ]
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/organic-culinary-matcha",
+   "name": "Organic Culinary Matcha",
+   "url": "https://www.jadeleafmatcha.com/products/organic-culinary-matcha",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/organic-culinary-matcha-pouch-30g-front.png?v=1763749347",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori",
+     "Yabukita",
+     "Saemidori",
+     "Asanoka",
+     "Yutakamidori"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "culinary"
+    ],
+    "tags": [
+     "culinary"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": 0.196,
+   "currency": "USD",
+   "prefecture": null,
+   "taste_words": [
+    {
+     "w": "cream",
+     "taste": "creamy",
+     "kind": "axis",
+     "mod": "",
+     "q": "An affordable way to add a delicious, matcha-powered boost to smoothies, baked goods and ice cream.",
+     "src": "description"
+    }
+   ],
+   "cultivar_best": [
+    "Okumidori",
+    "Yabukita",
+    "Saemidori",
+    "Asanoka",
+    "Yutakamidori"
+   ]
+  },
+  {
+   "shop": "jadeleaf",
+   "id": "jadeleaf/organic-teahouse-edition-ceremonial-matcha-tins-pouches",
+   "name": "Organic Ceremonial Matcha - Teahouse Edition",
+   "url": "https://www.jadeleafmatcha.com/products/organic-teahouse-edition-ceremonial-matcha-tins-pouches",
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/find-gold-teahouse_d59b2e87-fec3-47b1-9099-26bd0c80a5ca.png?v=1794831904",
+   "seller": "jadeleaf",
+   "producer": null,
+   "cultivar": {
+    "description": [
+     "Okumidori",
+     "Saemidori",
+     "Tsuyuhikari",
+     "Kanayamidori",
+     "Asanoka"
+    ]
+   },
+   "place": {},
+   "grade": {
+    "title": [
+     "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
+    ]
+   },
+   "organic": true,
+   "taste": null,
+   "price_per_g": 0.6,
+   "currency": "USD",
+   "single_cultivar": false,
+   "prefecture": null,
+   "taste_words": [],
+   "cultivar_best": [
+    "Okumidori",
+    "Saemidori",
+    "Tsuyuhikari",
+    "Kanayamidori",
+    "Asanoka"
+   ]
+  }
+ ]
+}

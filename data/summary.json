@@ -1,15 +1,16 @@
 {
- "teas": 262,
+ "teas": 273,
  "shops": [
   "ippodo",
+  "jadeleaf",
   "kettl",
   "mizuba",
   "naoki",
   "nio",
   "yunomi"
  ],
- "with_cultivar": 141,
- "with_prefecture": 213,
+ "with_cultivar": 147,
+ "with_prefecture": 214,
  "disagreements": [
   {
    "id": "yunomi/0116-wazuka-no-mukashi-gokou-cultivar-matcha-naturally-grown-by-azuma-tea-garden-standard-ceremonial-grade",
@@ -34,30 +35,30 @@
   }
  ],
  "by_cultivar": {
-  "Okumidori": 44,
-  "Yabukita": 33,
-  "Samidori": 23,
-  "Saemidori": 20,
+  "Okumidori": 50,
+  "Yabukita": 38,
+  "Saemidori": 25,
+  "Samidori": 24,
   "Gokou": 11,
+  "Tsuyuhikari": 9,
   "Asahi": 9,
   "Ujihikari": 9,
-  "Tsuyuhikari": 8,
+  "Kanayamidori": 5,
+  "Yutakamidori": 5,
+  "Asanoka": 5,
+  "Sayamakaori": 5,
   "Seimei": 4,
-  "Sayamakaori": 4,
   "Asatsuyu": 3,
   "Kirari 31": 2,
-  "Kanayamidori": 2,
-  "Asanoka": 1,
   "Okuyutaka": 1,
-  "Yutakamidori": 1,
   "Sakimidori": 1,
   "Tenmyo": 1
  },
  "by_prefecture": {
-  "Kyoto": 99,
-  "(not stated)": 49,
+  "Kyoto": 100,
+  "(not stated)": 59,
   "Shizuoka": 37,
-  "Kagoshima": 34,
+  "Kagoshima": 35,
   "Fukuoka": 21,
   "Aichi": 13,
   "Shiga": 6,
@@ -70,12 +71,12 @@
   "Saitama": 1
  },
  "by_grade": {
-  "ceremonial": 157,
-  "(not stated)": 70,
+  "ceremonial": 161,
+  "(not stated)": 72,
   "premium": 29,
-  "latte": 19,
-  "culinary": 5,
+  "latte": 22,
+  "culinary": 7,
   "competition": 3
  },
- "with_taste_words": 186
+ "with_taste_words": 188
 }
