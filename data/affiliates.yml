@@ -45,3 +45,10 @@ jadeleaf:
   joined: false
   program: https://ui.awin.com/merchant-profile/72565
   terms: "Awin, 30-day click window. Applied Dec 20, 2026; still pending Dec 21."
+# Not on the site yet: add it (and set joined) once Cuzen approves.
+cuzen:
+  param: ""
+  awin: 94465
+  joined: false
+  program: https://ui.awin.com/merchant-profile/94465
+  terms: "Awin, 10% on orders that include the Matcha Maker, 30-day click window. Applied Dec 21, 2026. Rules: disclose near links, only their approved links, no coupons or discounts of our own, no ads on their keywords, no altering their logo or photos."
