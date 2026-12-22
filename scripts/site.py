@@ -13,7 +13,7 @@ import pages
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha', 'jadeleaf': 'Jade Leaf'}
 
 # Tea towns pinned on the map (lon, lat). Labels only: the shading is the data.
 # (label, lon, lat, label dx, label dy): offsets keep the Kyoto-to-Aichi cluster apart.

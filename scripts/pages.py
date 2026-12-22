@@ -12,7 +12,7 @@ import taste as T
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha', 'jadeleaf': 'Jade Leaf'}
 AFF = {}
 
 

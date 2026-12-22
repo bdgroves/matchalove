@@ -24,7 +24,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Snapshot matcha from each shop
-        run: python3 scripts/fetch_shops.py
+        run: |
+          python3 scripts/_probe.py
+          python3 scripts/fetch_shops.py jadeleaf
       - name: Build tea records and the page
         run: |
           pip install pyyaml pillow >/dev/null

@@ -37,7 +37,7 @@ def is_tea(shop, p):
     if pt == 'Green Tea - Matcha':
         return True
     return pt in ('Green Tea', 'Green Tea - Powder') and bool(re.search(r'matcha|tencha', p['title'], re.I))
-CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD', 'mizuba': 'USD', 'naoki': 'USD'}
+CURRENCY = {'yunomi': 'JPY', 'ippodo': 'USD', 'kettl': 'USD', 'nio': 'USD', 'mizuba': 'USD', 'naoki': 'USD', 'jadeleaf': 'USD'}
 # When the same field is named in several places, the best one wins for the
 # headline value. All of them stay in the record.
 # For cultivar the title wins over the tag: a shop's title names the tea it
