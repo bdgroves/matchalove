@@ -1,0 +1,767 @@
+{
+ "shop": "jadeleaf",
+ "url": "https://www.jadeleafmatcha.com",
+ "note": "Jade Leaf Matcha, US brand of organic Japanese matcha; barista, teahouse and culinary grades",
+ "fetched": "2026-12-22",
+ "count": 25,
+ "products": [
+  {
+   "handle": "artisinal-ceremonial-matcha-barista-edition",
+   "title": "Artisanal Ceremonial Matcha - Barista Edition",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "MCF"
+   ],
+   "body_html": "<p><span>Why Ceremonial Barista Edition is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Crafted from a premium blend of first and second harvest tea leaves for high-quality matcha teas and lattes.</span></li>\n<li dir=\"ltr\"><span>Contains antioxidants which have been shown to promote overall health and wellbeing</span></li>\n<li dir=\"ltr\">\n<span>Has naturally occurring caffeine and L-theanine believed to provide jitter-free energy without the crash</span><br>\n</li>\n<li>Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</li>\n<li>\n<meta charset=\"utf-8\">Farm-Direct</li>\n<li dir=\"ltr\">\n<strong>Tea Cultivars: </strong>Yabukita, Saemidori, Yutakamidori, Kanayamidori, Okumidori<br>\n</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "18.99",
+     "grams": 57,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL-00586_-_Artisanal_Ceremonial_Barista_Matcha_1.76oz_50g_Pouch_FOP.png?v=1763747865"
+  },
+  {
+   "handle": "cafe-style-matcha-latte-mix",
+   "title": "Organic Cafe Style Sweetened Matcha Latte Mix - Original",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "best-sellers-page",
+    "Dairy-Free",
+    "fall-prime-2025",
+    "Farm-Direct",
+    "gift-guide-bs",
+    "Gluten-Free",
+    "julysale",
+    "latte",
+    "Matcha Latte",
+    "MCF",
+    "mlm",
+    "mlm-original",
+    "Organic",
+    "Vegan",
+    "YGroup_latte"
+   ],
+   "body_html": "<p><span>Why Original Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Easily make perfect cafe style matcha lattes at home your way with your favorite milks and syrups.</span></li>\n<li dir=\"ltr\"><span>Crafted by baristas with the perfect balance of delightful flavor and just the right amount of sweetness—all at a more affordable price than your favorite cafe.</span></li>\n<li dir=\"ltr\"><span>Enjoy a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span></li>\n<li dir=\"ltr\"><span>USDA Organic, Vegan, Gluten-Free, Dairy-Free</span></li>\n<li dir=\"ltr\"><span><meta charset=\"utf-8\">Farm-Direct</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz",
+     "price": "10.99",
+     "grams": 150,
+     "available": true
+    },
+    {
+     "title": "17.6oz",
+     "price": "32.99",
+     "grams": 500,
+     "available": true
+    },
+    {
+     "title": "35.3oz",
+     "price": "52.99",
+     "grams": 1000,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL_MLM_150g_Pouch_FOP_matched_1.png?v=1787944734"
+  },
+  {
+   "handle": "cafe-style-matcha-latte-mix-starter-bundle",
+   "title": "Cafe Style Matcha Latte Mix Starter Bundle",
+   "vendor": "Jade Leaf Matcha US",
+   "product_type": "Matcha",
+   "tags": [
+    "Kitchen Bundle",
+    "latte",
+    "latte-bundle",
+    "Matcha Accessories",
+    "Matcha Latte",
+    "Organic Matcha",
+    "YGroup_latte"
+   ],
+   "body_html": "<p>Save 15% on the best way to start your matcha journey!</p>\n<p><strong>Bundle Includes:</strong></p>\n<ul>\n<li>15 serving pouch of our best-selling organic matcha latte mix</li>\n<li>Modern Starter Set with electric whisk, steel sifter and scoop</li>\n<li>Full color Matcha Handbook with instructions, tips, and recipes<br>\n</li>\n</ul>\n<p><meta charset=\"utf-8\"><strong><em>*Limit one per customer, can't combine with other discounts. Items may ship separately.</em></strong></p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "34.83",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/Cafe_Style_Bundle_1.png?v=1795183698"
+  },
+  {
+   "handle": "cafe-style-matcha-latte-mix-sugar-free",
+   "title": "Cafe Style Sweetened Matcha Latte Mix - Sugar Free",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "Cafe Style Drink",
+    "Gluten Free Beverage",
+    "latte",
+    "Matcha Latte Mix",
+    "mlm",
+    "mlm-sugarfree",
+    "Sugar Free Coffee",
+    "Vegan Latte",
+    "YGroup_latte"
+   ],
+   "body_html": "<p><span>Why Sugar-Free Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\"><span>Easily make perfect sugar-free cafe style matcha lattes at home with your favorite milks and syrups.</span></li>\n<li dir=\"ltr\" aria-level=\"1\"><span>Crafted by baristas with the perfect balance of delightful, sugar-free flavor—at a more affordable price than your favorite cafe.</span></li>\n<li dir=\"ltr\" aria-level=\"1\"><span>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span></li>\n<li dir=\"ltr\" aria-level=\"1\"><span>Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</span></li>\n<li dir=\"ltr\" aria-level=\"1\"><span><meta charset=\"utf-8\">Farm-Direct</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz (15 servings)",
+     "price": "16.99",
+     "grams": 150,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL_MLM_SugarFree_150g_Pouch_FOP_matched.png?v=1794407227"
+  },
+  {
+   "handle": "ceremonial-matcha-starter-bundle",
+   "title": "Traditional Ceremonial Matcha Starter Bundle",
+   "vendor": "Jade Leaf Matcha US",
+   "product_type": "Matcha",
+   "tags": [
+    "ceremonial-bundle",
+    "matcha",
+    "YGroup_Ceremonial"
+   ],
+   "body_html": "<p><strong>Save 15%</strong> when you bundle, it's the best way to start your matcha journey!</p>\n<p><strong>Bundle Includes:</strong></p>\n<ul>\n<li>\n<strong>Organic Ceremonial Matcha – Teahouse Edition</strong> (30g tin, 15–30 servings)</li>\n<li>\n<strong>Traditional Matcha Starter Set</strong> (Bamboo Whisk, Scoop &amp; Stainless Steel Sifter)</li>\n<li>\n<strong>Full-Color Matcha Handbook</strong> with recipes and step-by-step instructions</li>\n</ul>\n<p><strong><em>*Limit one per customer, can't combine with other discounts. Items may ship separately.</em></strong></p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "44.18",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/Traditional_Bundle_1.png?v=1795183698"
+  },
+  {
+   "handle": "collagen-matcha-latte-mix-sweetened-sugar-free",
+   "title": "Collagen Matcha Latte Mix - Sweetened (Sugar Free)",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "best-seller-tag",
+    "fall-prime-2025",
+    "gift-guide-bs",
+    "latte",
+    "mlm",
+    "mlm-collagen"
+   ],
+   "body_html": "<p><span>Why Collagen Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Contains 8.5g of nearly tasteless, colorless, and odorless collagen peptides that are easily digested.</span></li>\n<li dir=\"ltr\">\n<span>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span><br>\n</li>\n<li><span>Low Calorie, Zero Net Carbs, Zero Glycemic</span></li>\n<li dir=\"ltr\"><span>Organic Japanese Matcha, Dairy-Free, Sugar-Free, Gluten-Free, Keto Friendly, Paleo Friendly</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz (15 servings)",
+     "price": "19.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/collagen-matcha-latte-sweetened-pouch-150g-front_153fe213-8670-406b-b80a-54134fe7b58f.png?v=1763748177"
+  },
+  {
+   "handle": "collagen-matcha-latte-mix-unsweetened",
+   "title": "Collagen Matcha Latte Mix - Unsweetened",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "latte",
+    "mlm",
+    "mlm-collagen"
+   ],
+   "body_html": "<p><span>Why Collagen Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\" aria-level=\"1\"><span>Contains 8.5g of nearly tasteless, colorless, and odorless collagen peptides that are easily digested.</span></li>\n<li dir=\"ltr\" aria-level=\"1\">\n<span>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span><br>\n</li>\n<li><span>Low Calorie, Zero Net Carbs, Zero Glycemic</span></li>\n<li aria-level=\"1\" dir=\"ltr\"><span>Organic Japanese Matcha, Dairy-Free, Sugar-Free, Gluten-Free, Keto Friendly, Paleo Friendly</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz (15 servings)",
+     "price": "19.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/collagen-matcha-latte-unsweetened-pouch-150g-front_bbf39426-ed19-4508-8bcb-755c108b8683.png?v=1763748207"
+  },
+  {
+   "handle": "complete-holiday-matcha-set",
+   "title": "Complete Holiday Ceremonial Matcha Bundle",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Sets",
+   "tags": [
+    "bamboo scoop",
+    "bamboo whisk",
+    "ceremonial",
+    "Ceremonial Matcha",
+    "ceremonial-bundle",
+    "Complete Holiday Matcha Set",
+    "gift-set",
+    "matcha bowl",
+    "matcha ceremony set",
+    "matcha gift set",
+    "matcha set",
+    "preparation guide",
+    "sets",
+    "tea sifter",
+    "Teahouse Edition"
+   ],
+   "body_html": "<p>Everything you need for the full matcha ritual, matcha included. We paired our Complete Matcha Ceremony Set with a 30g tin of Teahouse Edition, our highest-grade organic ceremonial matcha, so you can whisk your first bowl the moment you open the box. A thoughtful gift for the matcha lover in your life, or for the friend who has always wanted to try it.<br><br></p>\n<p dir=\"ltr\"><strong>What’s inside:</strong></p>\n<ul dir=\"ltr\">\n<li>Organic Ceremonial Matcha, Teahouse Edition (30g tin, 15-30 servings)</li>\n<li>Traditional Stoneware Matcha Tea Bowl (Chawan)</li>\n<li>Bamboo Whisk (Chasen)</li>\n<li>Stoneware Whisk Holder</li>\n<li>Bamboo Scoop (Chashaku)</li>\n<li>Stainless Steel Tea Sifter</li>\n<li>Step-by-Step Preparation Guide</li>\n</ul>\n<p><br></p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "61.19",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/Complete_Holiday_Bundle.jpg?v=1795183863"
+  },
+  {
+   "handle": "culinary-matcha-starter-bundle",
+   "title": "Culinary Matcha Starter Bundle",
+   "vendor": "Jade Leaf Matcha US",
+   "product_type": "Matcha",
+   "tags": [
+    "culinary-bundle",
+    "YGroup_Culinary"
+   ],
+   "body_html": "<p>Save 15% on the best way to start your matcha journey!</p>\n<p><strong>Bundle Includes:</strong></p>\n<ul>\n<li>30 serving pouch of our best-selling organic culinary matcha</li>\n<li>Modern Starter Set with electric whisk, steel sifter and scoop</li>\n<li>Full color Matcha Handbook with instructions, tips, and recipes<br>\n</li>\n</ul>\n<p><strong><em>*Limit one per customer, can't combine with other discounts. <meta charset=\"utf-8\">Items may ship separately.</em></strong></p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "34.83",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/Culinary_Bundle_1.png?v=1795183698"
+  },
+  {
+   "handle": "holiday-starter-set",
+   "title": "Jade Leaf Matcha Holiday Starter Set",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Coffee & Tea Sets",
+   "tags": [
+    "bamboo whisk",
+    "gift",
+    "holiday",
+    "holiday matcha gift",
+    "Jade Leaf Matcha Holiday Starter Set",
+    "matcha gift set",
+    "matcha handbook",
+    "matcha starter set",
+    "Original Matcha Latte Mix",
+    "sets"
+   ],
+   "body_html": "<p>Everything you need to fall in love with matcha, wrapped up and ready to gift. The Jade Leaf Matcha Holiday Starter Set brings café-style matcha lattes home with a 50g bag of our Original Matcha Latte Mix, a traditional bamboo whisk, and a full-color handbook to guide you every step of the way. Whether it's for a devoted matcha lover or someone whisking their very first bowl, it's a warm, delicious introduction to the daily matcha ritual - no café required.</p>\n<ul>\n<li>\n<strong>A gift matcha lovers will actually use:</strong> a beautifully packaged holiday set that delights longtime enthusiasts and newcomers alike.</li>\n<li>\n<strong>Everything you need in one set:</strong> a 50g bag of Jade Leaf Matcha Latte Mix, a traditional bamboo whisk, and a full-color matcha handbook with recipes, brewing tips, and matcha know-how.</li>\n<li>\n<strong>Simple to make:</strong> just whisk the matcha latte mix with warm water, combine with your favorite hot or cold milk and enjoy.</li>\n<li>\n<strong>Ideal for beginners:</strong> the included handbook walks you through the basics, so first-timers can whisk like a pro from day one.</li>\n<li><strong>USDA Organic, Free From Gluten, Dairy Free, Plant Based</strong></li>\n</ul>\n<p><strong>Set Includes:</strong></p>\n<ol>\n<li>Original Matcha Latte Mix (50g)</li>\n<li>Traditional Bamboo Whisk</li>\n<li>Full-Color Matcha Handbook</li>\n</ol>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "19.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL_StarterSet_FOP.png?v=1796937145"
+  },
+  {
+   "handle": "ingredient-matcha",
+   "title": "Organic Ingredient Matcha",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "ingredient",
+    "julysale",
+    "matcha"
+   ],
+   "body_html": "<p dir=\"ltr\"><span>Why Ingredient is your perfect match-a:</span></p>\n<ul>\n<li aria-level=\"1\" dir=\"ltr\"><span>A versatile ingredient crafted for all-purpose commercial matcha use.</span></li>\n<li aria-level=\"1\" dir=\"ltr\"><span>Contains antioxidants which have been shown to promote overall health and wellbeing</span></li>\n<li aria-level=\"1\" dir=\"ltr\"><span>Has naturally occurring caffeine and L-theanine believed to provide jitter-free energy without the crash</span></li>\n<li aria-level=\"1\" dir=\"ltr\">\n<strong>Tea Cultivar:</strong> Yabukita, Saemidori, Yutakamidori, Asanoka, Okumidori</li>\n<li aria-level=\"1\" dir=\"ltr\">USDA Organic, Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</li>\n<li aria-level=\"1\" dir=\"ltr\">\n<meta charset=\"utf-8\">Farm-Direct</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "1lb Pouch (227-454 Servings)",
+     "price": "63.99",
+     "grams": 454,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/organic-ingredient-matcha-pouch-50g-front.png?v=1763748920"
+  },
+  {
+   "handle": "matcha-ceremony-set",
+   "title": "Complete Matcha Ceremony Set",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Sets",
+   "tags": [
+    "fall-prime-2025",
+    "julysale",
+    "sets"
+   ],
+   "body_html": "<p><span style=\"color: #429679;\"><strong></strong></span>Contains everything you need to prepare the perfect bowl of matcha in the traditional Japanese Tea Ceremony style. Makes an excellent gift for matcha lovers or people who have never tried matcha before.</p>\n<p>Includes:</p>\n<ul>\n<li>Traditional Stoneware Matcha Tea Bowl (Chawan)</li>\n<li>Bamboo Whisk (Chasen)</li>\n<li>Stoneware Whisk Holder</li>\n<li>Bamboo Scoop (Chashaku)</li>\n<li>Stainless Steel Tea Sifter</li>\n<li>Step by Step Preparation Guide</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "38.24",
+     "grams": 1276,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/Complete_Ceremony_Set_1.png?v=1795183699"
+  },
+  {
+   "handle": "matcha-latte-concentrate-6-pack",
+   "title": "Matcha Latte Concentrate UNIT",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "Cafe-Style Matcha",
+    "concentrate",
+    "DTC-live-mid-July",
+    "Easy Matcha Latte",
+    "Hot Matcha Latte",
+    "Iced Matcha Latte",
+    "latte",
+    "Matcha Latte",
+    "Matcha Latte Concentrate",
+    "new-launch",
+    "No-Whisk Matcha"
+   ],
+   "body_html": "<p><br></p>\n<ul>\n<li>Just add milk and enjoy hot or iced cafe-style matcha lattes in seconds</li>\n<li>Beginner-friendly and easy to make – no whisking required</li>\n<li>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine of an 8oz cup of coffee</li>\n<li>Shake well, combine ½ cup of matcha concentrate with ½ cup of hot or cold milk, then enjoy<br>\n</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "32oz (6-Pack)",
+     "price": "39.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22.png?v=1783462605"
+  },
+  {
+   "handle": "matcha-latte-concentrate-6-pack-1",
+   "title": "Matcha Latte Concentrate (6-Pack)",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "cafe-style",
+    "concentrate",
+    "DTC-live-mid-July",
+    "easy to make",
+    "energy boost",
+    "latte",
+    "matcha latte",
+    "new-launch"
+   ],
+   "body_html": "<p><br></p>\n<ul>\n<li>Just add milk and enjoy hot or iced cafe-style matcha lattes in seconds</li>\n<li>Beginner-friendly and easy to make – no whisking required</li>\n<li>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine of an 8oz cup of coffee</li>\n<li>Shake well, combine ½ cup of matcha concentrate with ½ cup of hot or cold milk, then enjoy<br>\n</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.96",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22_0a4c519f-b16f-4a43-b401-68faacc35bc1.png?v=1784206445"
+  },
+  {
+   "handle": "matcha-latte-concentrate-shopmy",
+   "title": "Matcha Latte Concentrate 6-Pack (ShopMy)",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "6-pack",
+    "cafe-style matcha",
+    "concentrate",
+    "DTC-live-mid-July",
+    "easy matcha drink",
+    "hot matcha latte",
+    "iced matcha latte",
+    "latte",
+    "matcha concentrate",
+    "matcha latte",
+    "Matcha Latte Concentrate",
+    "new-launch"
+   ],
+   "body_html": "<p><br></p>\n<ul>\n<li>Just add milk and enjoy hot or iced cafe-style matcha lattes in seconds</li>\n<li>Beginner-friendly and easy to make – no whisking required</li>\n<li>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine of an 8oz cup of coffee</li>\n<li>Shake well, combine ½ cup of matcha concentrate with ½ cup of hot or cold milk, then enjoy<br>\n</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "39.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/22.png?v=1783462605"
+  },
+  {
+   "handle": "matcha-lemonade-mix",
+   "title": "Matcha Lemonade Mix",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "fall-prime-2025",
+    "flavored",
+    "Lemonade",
+    "MCF"
+   ],
+   "body_html": "<p>Refreshing matcha lemonade, made easy! Enjoy cafe style matcha lemonade with our lightly sweetened matcha lemonade mix made with authentic Japanese matcha, organic cane sugar and real lemon juice powder. Just add water and mix! </p>\n<p>Works well with both still and sparkling water. Jade Leaf Matcha is master crafted in Japan. Our tea masters carefully select leaves from our partner family farms in Uji and Kagoshima to create a unique, well-rounded flavor profile not found anywhere else.</p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.8oz (15 servings)",
+     "price": "14.99",
+     "grams": 10,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL-Matcha-Lemonade-FOP.png?v=1763747931"
+  },
+  {
+   "handle": "matcha-measuring-spoon",
+   "title": "Matcha Measuring Spoon",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea Makers",
+   "tags": [
+    "fall-prime-2025",
+    "individual-accessory",
+    "julysale"
+   ],
+   "body_html": "<p>Made of stainless steel, this handy tea scoop measures the perfect 1 gram serving of matcha.</p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "9.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/jl-matcha-measuring-spoon.png?v=1763748514"
+  },
+  {
+   "handle": "modern-matcha-starter-set",
+   "title": "Modern Matcha Starter Set",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Coffee & Tea Sets",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "best-sellers-page",
+    "fall-prime-2025",
+    "julysale",
+    "modernmatcha",
+    "sets"
+   ],
+   "body_html": "<meta charset=\"utf-8\">\n<p><strong>Prepare perfect matcha tea and lattes!</strong></p>\n<ul>\n<li class=\"showHiddenFeatureBullets\"><span class=\"a-list-item\">Comes with a full color step by step guide to preparation</span></li>\n<li class=\"showHiddenFeatureBullets\"><span class=\"a-list-item\">Makes a wonderful gift for those discovering matcha</span></li>\n<li class=\"showHiddenFeatureBullets\">Electric whisk also great for frothing milk!</li>\n</ul>\n<p><strong><span class=\"a-list-item\">Set Includes:</span></strong></p>\n<ol>\n<li>Electric Whisk Frother (batteries not included)</li>\n<li>Stainless Steel Scoop</li>\n<li>Stainless Steel Sifter</li>\n<li>Full Color Matcha Handbook</li>\n</ol>\n<p>All you need is some <a href=\"https://www.jadeleafmatcha.com/collections/pure-matcha\" title=\"Jade Leaf Matcha\" target=\"_blank\">matcha</a>, a mug or cup, and some hot water and you're ready to go!</p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "29.99",
+     "grams": 181,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/jl-modern-matcha-starter-set.png?v=1763749048"
+  },
+  {
+   "handle": "organic-barista-edition-ceremonial-matcha",
+   "title": "Organic Ceremonial Matcha - Barista Edition",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "barista",
+    "Barista Edition",
+    "Dairy-Free",
+    "fall-prime-2025",
+    "Gluten-Free",
+    "Japanese Matcha",
+    "julysale",
+    "matcha",
+    "Matcha Tea",
+    "MCF",
+    "Organic Ceremonial Matcha",
+    "USDA Organic",
+    "Vegan"
+   ],
+   "body_html": "Why Ceremonial Barista Edition is your perfect match-a:<br><br>Crafted from a premium blend of first harvest tea leaves, this organic ceremonial matcha delivers the smooth, vibrant quality you need for exceptional matcha teas and lattes. Rich in antioxidants to support overall health and wellbeing, it features naturally occurring caffeine and L-theanine for sustained, jitter-free energy without the crash.<br><br>Sourced directly from Japanese farms, this blend combines five premium cultivars—Yabukita, Saemidori, Yutakamidori, Asanoka, and Okumidori—for balanced flavor and nutrition. USDA Organic certified, vegan, gluten-free, and dairy-free, it's the clean, conscious choice for matcha lovers.",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "30g Tin (15-30 Servings)",
+     "price": "22.99",
+     "grams": 28,
+     "available": true
+    },
+    {
+     "title": "50g Pouch (30-50 Servings)",
+     "price": "30.99",
+     "grams": 57,
+     "available": true
+    },
+    {
+     "title": "100g Tin (50-100 Servings)",
+     "price": "49.99",
+     "grams": 113,
+     "available": true
+    },
+    {
+     "title": "1lb Bulk (454 Servings)",
+     "price": "139.99",
+     "grams": 28,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/ceremonial-matcha-barista-tin-30g-front_d309535f-9cca-4602-be9c-f7102ff35033.png?v=1763749245"
+  },
+  {
+   "handle": "organic-cafe-style-sweetened-matcha-latte-mix-strawberry",
+   "title": "Organic Cafe Style Sweetened Matcha Latte Mix - Strawberry",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "fall-prime-2025",
+    "flavored",
+    "latte",
+    "MCF"
+   ],
+   "body_html": "<p><span>Why Strawberry Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Easily make delicious strawberry matcha lattes at home! Make it your way with your favorite milk.</span></li>\n<li dir=\"ltr\"><span>Crafted by baristas with the perfect balance of delightful flavor and just the right amount of sweetness.</span></li>\n<li dir=\"ltr\"><span>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span></li>\n<li dir=\"ltr\"><span>USDA Organic, Premium Quality Matcha, Vegan, Gluten-Free, Dairy-Free</span></li>\n<li dir=\"ltr\"><span><meta charset=\"utf-8\">Farm-Direct</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz (15servings)",
+     "price": "16.99",
+     "grams": 10,
+     "available": true
+    },
+    {
+     "title": "2.5 (7 servings)",
+     "price": "9.99",
+     "grams": 10,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL_MLM_Strawberry_150g_Pouch_FOP_matched.png?v=1788206038"
+  },
+  {
+   "handle": "organic-cafe-style-sweetened-matcha-latte-mix-vanilla",
+   "title": "Organic Cafe Style Sweetened Matcha Latte Mix - Vanilla",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "fall-prime-2025",
+    "flavored",
+    "latte",
+    "MCF"
+   ],
+   "body_html": "<p><span>Why Vanilla Latte Mix is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Easily make delicious vanilla matcha lattes at home! Make it your way with your favorite milk.</span></li>\n<li dir=\"ltr\"><span>Crafted by baristas with the perfect balance of delightful flavor and just the right amount of sweetness.</span></li>\n<li dir=\"ltr\"><span>Experience a matcha-powered energy boost to kick-start your day, containing only ⅓ the caffeine than an 8oz cup of coffee.</span></li>\n<li dir=\"ltr\"><span>USDA Organic, First quality Matcha, Vegan, Gluten-Free, Dairy-Free</span></li>\n<li dir=\"ltr\"><span>Farm-Direct.</span></li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "5.3oz (15 servings)",
+     "price": "16.99",
+     "grams": 1000,
+     "available": true
+    },
+    {
+     "title": "2.5 (7 servings)",
+     "price": "9.99",
+     "grams": 1000,
+     "available": false
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/JL_MLM_Vanilla_150g_Pouch_FOP_matched_8f90efa4-9b33-47a9-826b-2d974555585f.png?v=1789059756"
+  },
+  {
+   "handle": "organic-ceremonial-matcha-stick-packs",
+   "title": "Organic Ceremonial Matcha Stick Packs",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "best-sellers-page",
+    "Ceremonial Matcha",
+    "ceremonial-sticks",
+    "Dairy-Free",
+    "fall-prime-2025",
+    "gift-guide-bs",
+    "Gluten-Free",
+    "julysale",
+    "matcha",
+    "Matcha Stick Packs",
+    "Organic Matcha",
+    "USDA Organic",
+    "Vegan"
+   ],
+   "body_html": "<p dir=\"ltr\"><span>Why Ceremonial stick packs are your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Crafted from a premium blend of first harvest tea leaves for high-quality matcha teas and lattes.</span></li>\n<li dir=\"ltr\"><span>Enjoy on-the-go convenience with our pre-portioned stick packs. No measuring required!</span></li>\n<li dir=\"ltr\"><span>Contains antioxidants which have been shown to promote overall health and wellbeing</span></li>\n<li dir=\"ltr\"><span>Has naturally occurring caffeine and L-theanine believed to provide jitter-free energy without the crash</span></li>\n<li dir=\"ltr\">\n<strong>Tea Cultivars:</strong> Okumidori, Kanayamidori, Sayamakaori, Samidori, Yabukita</li>\n<li dir=\"ltr\">USDA Organic, Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</li>\n<li dir=\"ltr\">\n<meta charset=\"utf-8\">Farm-Direct</li>\n</ul>\n<!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "30 Count",
+     "price": "32.99",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "100 Count",
+     "price": "89.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/ceremonial-matcha-single-serve-pouch-30ct-front.png?v=1763748852"
+  },
+  {
+   "handle": "organic-culinary-matcha",
+   "title": "Organic Culinary Matcha",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Matcha",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "best-sellers-page",
+    "culinary",
+    "Dairy-Free",
+    "fall-prime-2025",
+    "Farm-Direct",
+    "gift-guide-bs",
+    "Gluten-Free",
+    "Japanese Matcha",
+    "julysale",
+    "matcha",
+    "Organic",
+    "Vegan",
+    "YGroup_Culinary"
+   ],
+   "body_html": "<p dir=\"ltr\"><span>Why Culinary is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>An affordable way to add a delicious, matcha-powered boost to smoothies, baked goods and ice cream.</span></li>\n<li dir=\"ltr\"><span>Enhance your recipes with a rich, distinctive flavor and a beautiful green color.</span></li>\n<li dir=\"ltr\"><span>Contains antioxidants which have been shown to promote overall health and wellbeing</span></li>\n<li dir=\"ltr\"><span>Has naturally occurring caffeine and L-theanine believed to provide jitter-free energy without the crash</span></li>\n<li dir=\"ltr\">\n<strong>Tea Cultivars:</strong> Yabukita, Saemidori, Yutakamidori, Asanoka, Okumidori</li>\n<li dir=\"ltr\">USDA Organic, Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</li>\n<li dir=\"ltr\">\n<meta charset=\"utf-8\">Farm-Direct</li>\n</ul>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "30g Pouch (15-30 Servings)",
+     "price": "10.99",
+     "grams": 28,
+     "available": true
+    },
+    {
+     "title": "100g Pouch (50-100 Servings)",
+     "price": "25.99",
+     "grams": 113,
+     "available": true
+    },
+    {
+     "title": "250g Pouch (125-250 Servings)",
+     "price": "48.99",
+     "grams": 272,
+     "available": true
+    },
+    {
+     "title": "1lb Bulk (227-454 Servings)",
+     "price": "89.99",
+     "grams": 476,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/organic-culinary-matcha-pouch-30g-front.png?v=1763749347"
+  },
+  {
+   "handle": "organic-teahouse-edition-ceremonial-matcha-tins-pouches",
+   "title": "Organic Ceremonial Matcha - Teahouse Edition",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Tea & Infusions",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "ceremonial-pouches",
+    "fall-prime-2025",
+    "Farm-Direct Teahouse Matcha",
+    "Gluten-Free Matcha",
+    "julysale",
+    "matcha",
+    "MCF",
+    "Organic Ceremonial Matcha",
+    "Premium Matcha Tea",
+    "Vegan Matcha"
+   ],
+   "body_html": "<p><span>Why Ceremonial Teahouse Edition is your perfect match-a:</span></p>\n<ul>\n<li dir=\"ltr\"><span>Our most premium blend of ceremonial first harvest tea leaves, crafted for the highest-quality matcha beverages</span></li>\n<li dir=\"ltr\"><span>Contains antioxidants which have been shown to promote overall health and wellbeing</span></li>\n<li dir=\"ltr\">\n<span>Has naturally occurring caffeine and L-theanine believed to provide jitter-free energy without the crash</span><br>\n</li>\n<li dir=\"ltr\">\n<strong>Tea Cultivars: </strong>Saemidori, Okumidori, Tsuyuhikari, Asanoka, Kanayamidori</li>\n<li dir=\"ltr\">USDA Organic, Japanese Matcha, Vegan, Gluten-Free, Dairy-Free</li>\n<li dir=\"ltr\">\n<meta charset=\"utf-8\">Farm-Direct</li>\n</ul>\n<!----><!---->",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "30g Tin (15-30 Servings)",
+     "price": "26.99",
+     "grams": 57,
+     "available": true
+    },
+    {
+     "title": "30g Pouch (15-30 Servings)",
+     "price": "22.99",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "100g Tin (50-100 Servings)",
+     "price": "59.99",
+     "grams": 113,
+     "available": true
+    },
+    {
+     "title": "100g Pouch (50-100 Servings)",
+     "price": "59.99",
+     "grams": 0,
+     "available": true
+    },
+    {
+     "title": "1lb Pouch (227-454 Servings)",
+     "price": "189.99",
+     "grams": 0,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/find-gold-teahouse_d59b2e87-fec3-47b1-9099-26bd0c80a5ca.png?v=1794831904"
+  },
+  {
+   "handle": "traditional-matcha-starter-set",
+   "title": "Traditional Matcha Starter Set",
+   "vendor": "JadeLeafMatcha",
+   "product_type": "Coffee & Tea Sets",
+   "tags": [
+    "best-seller",
+    "best-seller-tag",
+    "best-sellers-page",
+    "fall-prime-2025",
+    "julysale",
+    "sets"
+   ],
+   "body_html": "<meta charset=\"utf-8\">\n<p><strong>Prepare a perfect cup of ceremonial matcha!</strong></p>\n<ul>\n<li class=\"showHiddenFeatureBullets\"><span class=\"a-list-item\">Comes with a full color step by step guide to preparation</span></li>\n<li class=\"showHiddenFeatureBullets\"><span class=\"a-list-item\">Makes a wonderful gift for those discovering matcha</span></li>\n</ul>\n<p><strong><span class=\"a-list-item\">Set Includes:</span></strong></p>\n<ol>\n<li>Bamboo Whisk (Chasen)</li>\n<li>Bamboo Scoop (Chashaku)</li>\n<li>Stainless Steel Sifter</li>\n<li>Full Color Matcha Handbook</li>\n</ol>\n<p>All you need is some <a href=\"https://www.jadeleafmatcha.com/collections/pure-matcha\" target=\"_blank\" title=\"Jade Leaf Matcha\" rel=\"noopener noreferrer\">matcha</a>, a small bowl, and some hot water and you're ready to go!</p>",
+   "updated_at": "2026-12-21T20:20:07-07:00",
+   "variants": [
+    {
+     "title": "Default Title",
+     "price": "24.99",
+     "grams": 91,
+     "available": true
+    }
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/1028/7817/files/jl-traditional-matcha-starter-set.png?v=1763748981"
+  }
+ ]
+}

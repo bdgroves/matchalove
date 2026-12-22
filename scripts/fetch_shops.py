@@ -18,6 +18,7 @@ SHOPS = {
     'ippodo': ('https://ippodotea.com', 'Ippodo Tea (USA & Canada), Kyoto tea house since 1717; ships from the US'),
     'mizuba': ('https://mizubatea.com', 'Mizuba Tea Co., US importer of Uji and Yame matcha; single-cultivar teas from named farmers'),
     'naoki':  ('https://naokimatcha.com', 'Naoki Matcha, US importer of matcha from several Japanese regions; ships from the US'),
+    'jadeleaf': ('https://www.jadeleafmatcha.com', 'Jade Leaf Matcha, US brand of organic Japanese matcha; barista, teahouse and culinary grades'),
 }
 UA = 'MatchaLove/0.1 (+https://github.com/bdgroves/matchalove; open matcha database)'
 OUT = Path(__file__).resolve().parent.parent / 'data' / 'raw'

@@ -1,14 +1,15 @@
 {
- "teas": 262,
+ "teas": 267,
  "shops": [
   "ippodo",
+  "jadeleaf",
   "kettl",
   "mizuba",
   "naoki",
   "nio",
   "yunomi"
  ],
- "with_cultivar": 141,
+ "with_cultivar": 146,
  "with_prefecture": 213,
  "disagreements": [
   {
@@ -34,28 +35,28 @@
   }
  ],
  "by_cultivar": {
-  "Okumidori": 44,
-  "Yabukita": 33,
-  "Samidori": 23,
-  "Saemidori": 20,
+  "Okumidori": 49,
+  "Yabukita": 37,
+  "Saemidori": 24,
+  "Samidori": 24,
   "Gokou": 11,
+  "Tsuyuhikari": 9,
   "Asahi": 9,
   "Ujihikari": 9,
-  "Tsuyuhikari": 8,
+  "Kanayamidori": 5,
+  "Sayamakaori": 5,
+  "Yutakamidori": 4,
+  "Asanoka": 4,
   "Seimei": 4,
-  "Sayamakaori": 4,
   "Asatsuyu": 3,
   "Kirari 31": 2,
-  "Kanayamidori": 2,
-  "Asanoka": 1,
   "Okuyutaka": 1,
-  "Yutakamidori": 1,
   "Sakimidori": 1,
   "Tenmyo": 1
  },
  "by_prefecture": {
   "Kyoto": 99,
-  "(not stated)": 49,
+  "(not stated)": 54,
   "Shizuoka": 37,
   "Kagoshima": 34,
   "Fukuoka": 21,
@@ -70,12 +71,12 @@
   "Saitama": 1
  },
  "by_grade": {
-  "ceremonial": 157,
+  "ceremonial": 161,
   "(not stated)": 70,
   "premium": 29,
   "latte": 19,
-  "culinary": 5,
+  "culinary": 6,
   "competition": 3
  },
- "with_taste_words": 186
+ "with_taste_words": 187
 }

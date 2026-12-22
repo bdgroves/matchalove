@@ -12,12 +12,12 @@ import taste as T
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha', 'jadeleaf': 'Jade Leaf'}
 AFF = {}
 
 
 def aff_active():
-    return any(((v or {}).get('param') or (v or {}).get('tag') or '').strip() for v in AFF.values() if isinstance(v, dict))
+    return any(((v or {}).get('param') or (v or {}).get('tag') or ('awin' if (v or {}).get('awin') and v.get('joined') else '')).strip() for v in AFF.values() if isinstance(v, dict))
 
 
 def amazon_tag():
@@ -505,7 +505,7 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
     # at a glance: one bar per taste. With no notes of its own, show its cultivar's typical profile, labelled.
     own = sum(v is not None for v in lv) >= 1
     borrowed = None
-    if not own and cvs and cult_lv and cult_lv.get(cvs[0]) and sum(v is not None for v in cult_lv[cvs[0]]) >= 2:
+    if not own and len(cvs) == 1 and cult_lv and cult_lv.get(cvs[0]) and sum(v is not None for v in cult_lv[cvs[0]]) >= 2:
         borrowed = cult_lv[cvs[0]]
     show = lv if own else (borrowed or lv)
     bars = ''

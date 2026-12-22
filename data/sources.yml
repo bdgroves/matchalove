@@ -266,3 +266,12 @@ naoki:
   tier: merchant
   weight: 0.6
   note: US importer of matcha from several Japanese regions.
+
+jadeleaf:
+  publisher: Jade Leaf Matcha
+  title: Shop catalog (Shopify products.json)
+  url: https://www.jadeleafmatcha.com/
+  kind: catalog
+  tier: merchant
+  weight: 0.6
+  note: US brand of organic Japanese matcha; lists the cultivars in each blend.

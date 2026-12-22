@@ -5,7 +5,7 @@ the hand-entered teas, the source list and the map. Run after build.py:
 
     python3 scripts/build.py && python3 scripts/site.py
 """
-import html, json, math, re
+import html, json, math, re, urllib.parse
 from datetime import date
 from pathlib import Path
 import yaml
@@ -13,7 +13,7 @@ import pages
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / 'data', ROOT / 'docs'
-SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha'}
+SHOP_NAMES = {'yunomi': 'Yunomi', 'kettl': 'Kettl', 'nio': 'Nio Teas', 'ippodo': 'Ippodo', 'mizuba': 'Mizuba', 'naoki': 'Naoki Matcha', 'jadeleaf': 'Jade Leaf'}
 
 # Tea towns pinned on the map (lon, lat). Labels only: the shading is the data.
 # (label, lon, lat, label dx, label dy): offsets keep the Kyoto-to-Aichi cluster apart.
@@ -56,7 +56,11 @@ def load():
 
 
 def shop_link(url, shop, aff):
-    p = ((aff.get(shop) or {}).get('param') or '').strip()
+    a = aff.get(shop) or {}
+    if a.get('awin') and a.get('joined'):      # Awin tracking link, once the shop has approved us
+        return (f"https://www.awin1.com/cread.php?awinmid={a['awin']}&awinaffid={aff['awin']['publisher']}"
+                f"&ued={urllib.parse.quote(url, safe='')}")
+    p = (a.get('param') or '').strip()
     if not p:
         return url
     return url + ('&' if '?' in url else '?') + p
@@ -349,7 +353,7 @@ def page(teas, summary, aff, mine, geo):
 
 <section id="about" class="about">
   <h2>How it works</h2>
-  <p>Every Monday a robot reads the public catalogs of {shop_count} shops that sell matcha from named farms: {shop_list}. It keeps the matcha, leaves out the whisks, gift sets and flavored blends, and records where each fact came from: the shop's tag, its title or its description. Last read {esc(fetched)}.</p>
+  <p>Every Monday a robot reads the public catalogs of {shop_count} shops that sell matcha, most of it traced to a farm, a region or a cultivar: {shop_list}. It keeps the matcha, leaves out the whisks, gift sets and flavored blends, and records where each fact came from: the shop's tag, its title or its description. Last read {esc(fetched)}.</p>
   <p>Prices are per 30 g tin, in the shop's own currency (Yunomi sells in yen). Taste notes are the shop's words, not ours.</p>
   <p class="disclose">MatchaLove may earn a small commission if you buy through some shop links, once a shop approves it. That never changes which teas are listed or what they say.</p>
   <p>Data is <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, code is MIT, and it's all on <a href="https://github.com/bdgroves/matchalove" rel="noopener">GitHub</a>. Map: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>. A sibling of <a href="https://brooksgroves.com/hoplove/">HopLove 🍺❤️</a>.</p>

@@ -43,7 +43,7 @@ TAGS = [
     (r'delicate|light|subtle', 'delicate'),
 ]
 NOT_TASTE = re.compile(r'\b(sweets|sweetened|sweeteners?|unsweetened|sweetener|creamer|milk tea|butter cookies?|'
-                       r'chocolate (?:bar|cake|chip)|nut milk|dry (?:place|leaves|storage|area))\b', re.I)
+                       r'chocolate (?:bar|cake|chip)|ice cream|clean,? conscious|nut milk|dry (?:place|leaves|storage|area))\b', re.I)
 HEDGE = re.compile(r'\b(hint|touch|trace|whisper|bit|slight(?:ly)?|subtle|mild(?:ly)?|light(?:ly)?|faint(?:ly)?|'
                    r'some|gentle)\b(?:\s+(?:notes?|hints?|amount|touch|bit))?(?:\s+(?:of|an?|the))?\s*$', re.I)
 DENY = re.compile(r'\b(no|not|without|less|low|lower|little|minimal|zero|free of|lacks?|lacking|never|'

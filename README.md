@@ -58,7 +58,7 @@ hillside, how it tastes, and where the sellers disagree.
 
 ## Where the data comes from
 
-Four shops that sell matcha from named farms, fetched every Monday by
+Seven shops that sell matcha, fetched every Monday by
 [`scripts/fetch_shops.py`](scripts/fetch_shops.py) on GitHub Actions:
 
 | Shop | What it gives us |
@@ -67,6 +67,9 @@ Four shops that sell matcha from named farms, fetched every Monday by
 | [Kettl](https://kettl.co/) | Producer, prefecture and cultivar on every tea |
 | [Nio Teas](https://nioteas.com/) | Farm and cultivar in each description |
 | [Ippodo](https://ippodotea.com/) | Kyoto tea house since 1717, its own blends |
+| [Mizuba](https://mizubatea.com/) | Farmer and cultivar on its single-cultivar teas |
+| [Naoki Matcha](https://naokimatcha.com/) | Matcha from several Japanese regions |
+| [Jade Leaf](https://www.jadeleafmatcha.com/) | Organic blends, with the cultivars in each one listed |
 
 [`scripts/build.py`](scripts/build.py) turns each snapshot into
 `data/observations/<shop>.json`: one record per tea, each field marked with where

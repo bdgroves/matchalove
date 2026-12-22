@@ -35,3 +35,13 @@ naoki:
 amazon:
   tag: "brooksgroves-20"
   program: https://affiliate-program.amazon.com/
+# Awin network (publisher account approved Dec 20, 2026). A shop with an `awin` program number gets
+# tracking links only when `joined` is true: set it once that shop approves MatchaLove, not before.
+awin:
+  publisher: 3195022
+jadeleaf:
+  param: ""
+  awin: 72565
+  joined: false
+  program: https://ui.awin.com/merchant-profile/72565
+  terms: "Awin, 30-day click window. Applied Dec 20, 2026; still pending Dec 21."
