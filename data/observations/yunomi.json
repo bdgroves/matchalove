@@ -1,6 +1,6 @@
 {
  "shop": "yunomi",
- "fetched": "2026-12-22",
+ "fetched": "2026-12-28",
  "count": 137,
  "teas": [
   {
@@ -2028,9 +2028,6 @@
    "grade": {
     "title": [
      "culinary"
-    ],
-    "tags": [
-     "ceremonial"
     ]
    },
    "organic": null,
@@ -4235,6 +4232,9 @@
    "grade": {
     "title": [
      "ceremonial"
+    ],
+    "tags": [
+     "ceremonial"
     ]
    },
    "organic": null,
@@ -4565,7 +4565,7 @@
      "premium"
     ],
     "tags": [
-     "ceremonial"
+     "latte"
     ]
    },
    "organic": null,
@@ -7129,12 +7129,12 @@
      "premium"
     ],
     "tags": [
-     "ceremonial"
+     "latte"
     ]
    },
    "organic": null,
    "taste": null,
-   "price_per_g": 90.0,
+   "price_per_g": 80.0,
    "currency": "JPY",
    "single_cultivar": false,
    "prefecture": [
@@ -8250,7 +8250,7 @@
    },
    "organic": true,
    "taste": null,
-   "price_per_g": 168.0,
+   "price_per_g": 140.0,
    "currency": "JPY",
    "prefecture": [
     "Kagoshima"
@@ -9039,7 +9039,7 @@
   {
    "shop": "yunomi",
    "id": "yunomi/wholesale-yunomi-matcha-naturally-grown-naruto-barista-grade",
-   "name": "WHOLESALE #0786 Yunomi Matcha: Naruto - Premium Barista Grade Naturally Grown Modern Matcha",
+   "name": "#0786 WHOLESALE Yunomi Matcha: Naruto - Premium Barista Grade Naturally Grown Modern Matcha",
    "url": "https://yunomi.life/products/wholesale-yunomi-matcha-naturally-grown-naruto-barista-grade",
    "image": "https://cdn.shopify.com/s/files/1/0926/4578/files/matcha-naruto-barista-grade.jpg?v=1749176610",
    "seller": "yunomi",

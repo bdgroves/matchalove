@@ -1,7 +1,7 @@
 {
  "shop": "nio",
- "fetched": "2026-12-22",
- "count": 23,
+ "fetched": "2026-12-28",
+ "count": 22,
  "teas": [
   {
    "shop": "nio",
@@ -1514,7 +1514,7 @@
    },
    "organic": null,
    "taste": null,
-   "price_per_g": 0.608,
+   "price_per_g": 0.738,
    "currency": "USD",
    "prefecture": [
     "Fukuoka"
@@ -1523,29 +1523,6 @@
    "cultivar_best": [
     "Okumidori"
    ]
-  },
-  {
-   "shop": "nio",
-   "id": "nio/matcha-zen-sakamoto",
-   "name": "Matcha Zen Sakamoto",
-   "url": "https://nioteas.com/products/matcha-zen-sakamoto",
-   "image": "https://cdn.shopify.com/s/files/1/0019/8023/5849/files/nio-teas-matcha-zen-sakamoto-product-leaves-brewed_af16bc10-be52-4d82-ae15-665e923b0754.webp?v=1795710032",
-   "seller": "nio",
-   "producer": null,
-   "cultivar": {},
-   "place": {},
-   "grade": {
-    "tags": [
-     "ceremonial"
-    ]
-   },
-   "organic": null,
-   "taste": null,
-   "price_per_g": 2.185,
-   "currency": "USD",
-   "prefecture": null,
-   "taste_words": [],
-   "cultivar_best": null
   },
   {
    "shop": "nio",

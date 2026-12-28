@@ -1,6 +1,6 @@
 {
  "shop": "ippodo",
- "fetched": "2026-12-22",
+ "fetched": "2026-12-28",
  "count": 20,
  "teas": [
   {
@@ -8,7 +8,7 @@
    "id": "ippodo/ikuyo-100",
    "name": "Ikuyo Matcha (100g Bag)",
    "url": "https://ippodotea.com/products/ikuyo-100",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-100-holiday.jpg?v=1796915141",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-ikuyo-100g-bag.jpg?v=1791487941",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -67,7 +67,7 @@
    "id": "ippodo/ikuyo-20",
    "name": "Ikuyo Matcha (20g Box)",
    "url": "https://ippodotea.com/products/ikuyo-20",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ikuyo-20-holiday.jpg?v=1796915131",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-ikuyo-20g-box.jpg?v=1791486902",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -126,7 +126,7 @@
    "id": "ippodo/kan-20",
    "name": "Kan Matcha (20g Box)",
    "url": "https://ippodotea.com/products/kan-20",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kan-20-holiday.jpg?v=1796915122",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-kan-20g-box.jpg?v=1791487984",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -185,7 +185,7 @@
    "id": "ippodo/kanza",
    "name": "Kanza Matcha (20g Can)",
    "url": "https://ippodotea.com/products/kanza",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kanza-holiday.jpg?v=1796915052",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-kanza-20g-can.jpg?v=1791488019",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -236,7 +236,7 @@
    "id": "ippodo/kuon-eternity",
    "name": "Kuon (Eternity) (20g Can)",
    "url": "https://ippodotea.com/products/kuon-eternity",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-kuon-eternity-holiday.jpg?v=1796915061",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-kuon-20g-can.jpg?v=1791488048",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -279,7 +279,7 @@
    "id": "ippodo/matcha-to-go-packets",
    "name": "Matcha To-Go Packets (10 × 2g)",
    "url": "https://ippodotea.com/products/matcha-to-go-packets",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-to-go-packets-holiday.jpg?v=1796915158",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-to-go-10x2g.jpg?v=1791488318",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -305,7 +305,7 @@
    "id": "ippodo/new-years-matcha-2027-matsu-no-kotobuki-20g-box",
    "name": "Matsu - New Year's Matcha 2027 (20g Box)",
    "url": "https://ippodotea.com/products/new-years-matcha-2027-matsu-no-kotobuki-20g-box",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-matsu-no-kotobuki-20g-box-holiday.jpg?v=1796915358",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-matsu2027-20g-box.jpg?v=1796846539",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -332,7 +332,7 @@
    "id": "ippodo/new-years-matcha-2027-shokei-20g-box",
    "name": "Shokei - New Year's Matcha 2027 (20g Box)",
    "url": "https://ippodotea.com/products/new-years-matcha-2027-shokei-20g-box",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-new-years-matcha-2027-shokei-20g-box-holiday.jpg?v=1796915384",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-shokei2027-20g-box.jpg?v=1796846560",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -376,7 +376,7 @@
    "id": "ippodo/nodoka-special-spring-matcha",
    "name": "Nodoka (20g Box)",
    "url": "https://ippodotea.com/products/nodoka-special-spring-matcha",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-nodoka-special-spring-matcha-holiday.jpg?v=1796915033",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-nodoka.jpg?v=1791488102",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -562,7 +562,7 @@
    "id": "ippodo/sayaka-100g",
    "name": "Sayaka Matcha (100g Bag)",
    "url": "https://ippodotea.com/products/sayaka-100g",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-100g-holiday.jpg?v=1796915106",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-sayaka-100g-bag.jpg?v=1791488226",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -621,7 +621,7 @@
    "id": "ippodo/sayaka-40g-bag",
    "name": "Sayaka Matcha (40g Bag)",
    "url": "https://ippodotea.com/products/sayaka-40g-bag",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-40g-bag-holiday.jpg?v=1796915098",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-sayaka-40g-bag.jpg?v=1791488134",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -680,7 +680,7 @@
    "id": "ippodo/sayaka-no-mukashi",
    "name": "Sayaka Matcha (40g Can)",
    "url": "https://ippodotea.com/products/sayaka-no-mukashi",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-sayaka-no-mukashi-holiday.jpg?v=1796915087",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-sayaka-40g-can.jpg?v=1791488195",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -739,7 +739,7 @@
    "id": "ippodo/seiun",
    "name": "Seiun Matcha (40g Can)",
    "url": "https://ippodotea.com/products/seiun",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-seiun-holiday.jpg?v=1796915043",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-seiun-40g-can_6935f642-404b-4c77-994d-c3a6fd1100dd.jpg?v=1791488284",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -774,7 +774,7 @@
    "id": "ippodo/tsukikage-special-autumn-matcha",
    "name": "Tsukikage Matcha (20g Box)",
    "url": "https://ippodotea.com/products/tsukikage-special-autumn-matcha",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-tsukikage-special-autumn-matcha-holiday.jpg?v=1796914989",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-Tsukikage-20g-box_a0a80024-710a-4ece-8a4d-f8c2ba7b16d9.jpg?v=1794352525",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -817,7 +817,7 @@
    "id": "ippodo/ummon-40g-bag",
    "name": "Ummon Matcha (40g Bag)",
    "url": "https://ippodotea.com/products/ummon-40g-bag",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-40g-bag-holiday.jpg?v=1796915078",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-ummon-40g-bag.jpg?v=1791488426",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -868,7 +868,7 @@
    "id": "ippodo/ummon-no-mukashi-40g",
    "name": "Ummon Matcha (40g Can)",
    "url": "https://ippodotea.com/products/ummon-no-mukashi-40g",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-ummon-no-mukashi-40g-holiday.jpg?v=1796915070",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-ummon-40g-can.jpg?v=1791488469",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
@@ -919,7 +919,7 @@
    "id": "ippodo/wakaki-20g-box",
    "name": "Wakaki Matcha (20g Box)",
    "url": "https://ippodotea.com/products/wakaki-20g-box",
-   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-wakaki-20g-box-holiday.jpg?v=1796915150",
+   "image": "https://cdn.shopify.com/s/files/1/1189/2976/files/ippodo-tea-matcha-wakaki-20g-box_ed45ec5d-117c-47a8-bcc1-aa577c1bfeec.jpg?v=1791488607",
    "seller": "ippodo",
    "producer": {
     "value": "Ippodo",
