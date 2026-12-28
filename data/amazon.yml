@@ -1,0 +1,30 @@
+# Which teas Amazon really sells, checked Dec 28, 2026 from Amazon's own listings (brand stores of
+# Ippodo Tea Co., Naoki Matcha and Jade Leaf Matcha). The key is the tea's id in data/observations/.
+#   asin: the exact product page.  size: what that page sells, when it differs from the shop's size.
+#   search: a brand and tea name to look up, when we know Amazon carries it but not the page number.
+# No entry means no Amazon button. Yunomi, Kettl and Nio aren't there under their own names, and most
+# of Mizuba's pages said "currently unavailable". Stock changes, so never print a price or "in stock".
+# The tracking ID lives in data/affiliates.yml. If a page dies, change or delete its line and rebuild.
+ippodo/ikuyo-20: {asin: B08J2D7WK2, size: 30 g}
+ippodo/ikuyo-100: {asin: B08JCN73CS}
+ippodo/kan-20: {asin: B08JCX66VP, size: 30 g}
+ippodo/kanza: {asin: B0B1W61QZQ}
+ippodo/kuon-eternity: {asin: B07QPQKTCY}
+ippodo/organic-matcha: {asin: B0B1W3HPMS}
+ippodo/sayaka-no-mukashi: {asin: B016ZK4UQ8}
+ippodo/sayaka-40g-bag: {asin: B016ZK4UQ8, size: 40 g can}
+ippodo/sayaka-100g: {asin: B016ZK4UQ8, size: 40 g can}
+ippodo/ummon-no-mukashi-40g: {asin: B003KYSOCE}
+ippodo/ummon-40g-bag: {asin: B003KYSOCE, size: 40 g can}
+ippodo/wakaki-20g-box: {asin: B07Y5KBRD5, size: 40 g}
+naoki/superior-blend-matcha: {asin: B01L2GW7SI}
+naoki/fragrant-yame-matcha: {asin: B07SVV49K1}
+naoki/chiran-harvest-matcha: {asin: B07WMW86R3}
+naoki/organic-first-spring-blend-matcha: {asin: B07GNRLX46}
+naoki/barista-pro-blend-matcha: {asin: B0DNWBNS1P}
+naoki/barista-blend-matcha: {asin: B0DWF114P8, size: 100 g}
+naoki/all-purpose-culinary-matcha: {search: Naoki Matcha Organic All Purpose Blend}
+jadeleaf/organic-teahouse-edition-ceremonial-matcha-tins-pouches: {asin: B014LT0712, size: 30 g tin}
+jadeleaf/organic-barista-edition-ceremonial-matcha: {asin: B017QYXVSK, size: 30 g tin}
+jadeleaf/artisinal-ceremonial-matcha-barista-edition: {search: Jade Leaf Ceremonial Matcha Artisanal Barista Edition}
+jadeleaf/organic-culinary-matcha: {search: Jade Leaf Matcha Organic Culinary Grade}

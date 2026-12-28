@@ -89,7 +89,7 @@
       const cult = t.c.length ? (t.cs ? `<a href="../cultivars/${t.cs}/">${esc(t.c.join(', '))}</a>` : esc(t.c.join(', '))) : 'cultivar not named';
       return `<li class="m">${hasPrefs ? `<span class="m-pct" aria-label="${r.pct} percent match">${r.pct}</span>` : ''}
         <div class="m-body"><a class="m-name" href="../${esc(t.pg)}">${esc(t.n)}</a>
-        <span class="m-meta"><a href="${esc(t.u)}" rel="noopener">${esc(D.shops[t.s])} ↗</a> · ${cult}${t.f.length ? ' · ' + esc(t.f.join(', ')) : ''}${price}</span>
+        <span class="m-meta"><a href="${esc(t.u)}" rel="noopener">${esc(D.shops[t.s])} ↗</a>${t.a ? ` · <a href="${esc(t.a)}" rel="noopener sponsored">Amazon ↗</a> (paid link)` : ''} · ${cult}${t.f.length ? ' · ' + esc(t.f.join(', ')) : ''}${price}</span>
         ${mini(r.L.lv)}${r.L.from === 'cultivar' ? '<span class="small"> profile from its cultivar: the shop has no tasting notes</span>' : ''}
         ${hasPrefs ? `<span class="m-why">${why(r, want)}</span>` : ''}</div>
         <span class="m-rate"><button type="button" data-rate="1" data-id="${esc(t.id)}" aria-label="I loved ${esc(t.n)}">👍</button><button type="button" data-rate="-1" data-id="${esc(t.id)}" aria-label="Not for me: ${esc(t.n)}">👎</button></span></li>`;

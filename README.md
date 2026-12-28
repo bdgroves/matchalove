@@ -90,5 +90,11 @@ Shizuoka and Kagoshima.
 
 `python3 scripts/build.py && python3 scripts/site.py` writes `docs/`, which GitHub
 Pages serves. The map is Natural Earth (public domain), drawn by
-`scripts/make_map.py`. Shop links go through `data/affiliates.yml`, empty until a
-shop approves a referral code.
+`scripts/make_map.py`. Shop links go through `data/affiliates.yml`: plain links until a
+shop approves a referral code. So far only Amazon pays (Dec 2026).
+
+**Amazon buttons** come from `data/amazon.yml`: one line per tea that Amazon really
+sells, with its product page. No line, no button. When a tea isn't there but tastes
+like one that is (three tastes or more in common, none more than a step apart), its
+page names that one. Every Amazon link says "paid link" beside it, and pages carry
+Amazon's required sentence. Never print a price or "in stock" for Amazon: both change.

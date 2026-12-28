@@ -24,13 +24,47 @@ def amazon_tag():
     return ((AFF.get('amazon') or {}).get('tag') or '').strip()
 
 
+AMAZON = yaml.safe_load((DATA / 'amazon.yml').read_text()) or {}
+
+
+def amazon_url(tea_id):
+    """The Amazon page for a tea Amazon really sells (data/amazon.yml), or None."""
+    a = AMAZON.get(tea_id)
+    if not a or not amazon_tag():
+        return None
+    tag = urllib.parse.quote(amazon_tag())
+    if a.get('asin'):
+        return f"https://www.amazon.com/dp/{a['asin']}?tag={tag}"
+    return f"https://www.amazon.com/s?k={urllib.parse.quote_plus(a['search'])}&tag={tag}"
+
+
+def amazon_teas(teas):
+    """One tea per Amazon page, the shop size that matches it best, for "the closest one Amazon has"."""
+    best = {}
+    for t in teas:
+        a = AMAZON.get(t['id'])
+        if a:
+            k = a.get('asin') or a['search']
+            if k not in best or (best[k][0] and not a.get('size')):
+                best[k] = (bool(a.get('size')), t)
+    return [t for _, t in best.values()]
+
+
+def shop_rel(shop):
+    """Only links that pay us are marked sponsored."""
+    a = AFF.get(shop) or {}
+    return 'noopener sponsored' if (a.get('param') or '').strip() or (a.get('awin') and a.get('joined')) else 'noopener'
+
+
 def disclosure():
     """One honest line, shown only once some link actually earns a commission."""
     if not aff_active():
         return ''
-    return ('<p class="disclose">Some shop links on MatchaLove earn a small commission when you buy, at no extra cost to you. '
-            + ('As an Amazon Associate MatchaLove earns from qualifying purchases. ' if amazon_tag() else '')
-            + 'It never changes what a page says about a tea.</p>')
+    shops = [SHOP_NAMES[s] for s in SHOP_NAMES if 'sponsored' in shop_rel(s)]
+    who = ('Amazon links' if amazon_tag() else '') + ((' and links to ' if amazon_tag() else 'Links to ') + ', '.join(shops) if shops else '')
+    return ('<p class="disclose">' + ('As an Amazon Associate I earn from qualifying purchases. ' if amazon_tag() else '')
+            + f'{who} pay MatchaLove a small commission, at no extra cost to you. Links to the other tea shops pay nothing. '
+            + 'None of it changes what a page says about a tea.</p>')
 LEVEL_WORD = {None: 'not described', 0: 'said to be low', 1: 'a little', 2: 'some', 3: 'lots'}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">')
@@ -413,6 +447,7 @@ def build(teas, shop_link_fn, clean_name, aff=None):
         rows.append({'id': t['id'], 'n': clean_name(t['name']), 's': t['shop'], 'u': shop_link_fn(t['url'], t['shop']), 'pg': tea_path(t),
                      'c': t.get('cultivar_best') or [], 'cs': slug_of.get(cv), 'f': t.get('prefecture') or [],
                      'lv': lv, 'cl': cult_lv.get(cv) if cv else None, 'w': why,
+                     'a': amazon_url(t['id']),
                      'x': round(t['price_per_g'] * 30, 2) if t.get('price_per_g') else None, 'cur': t.get('currency')})
     rows.sort(key=lambda r: r['n'].lower())
     n_desc = sum(1 for r in rows if sum(v is not None for v in r['lv']) >= 2)
@@ -567,6 +602,18 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
         ('Grade', where('grade')), ('Organic', 'yes' if t.get('organic') else 'not stated'),
         ('Price', esc(price or '–')), ('Disagreements', esc('; '.join(t.get('disagrees') or [])) or 'none')))
     raw = json.dumps({k: v for k, v in t.items() if not k.startswith('_')}, ensure_ascii=False, indent=1)
+    amz, amz_line = amazon_url(t['id']), ''
+    if amz:
+        size = AMAZON[t['id']].get('size')
+        amz_line = f'Amazon&rsquo;s page is for the {esc(size)}. ' if size else ''
+        amz_line = f'<p class="paid">{amz_line}The Amazon button is a paid link.</p>'
+    elif own and amazon_tag():
+        near = nearest(t, amazon_teas(teas), k=1)
+        o = near[0] if near else None
+        both = [(a, b) for a, b in zip(lv, o['_lv']) if a is not None and b is not None] if o else []
+        if len(both) >= 3 and max(abs(a - b) for a, b in both) <= 1:   # alike on three tastes or more, or say nothing
+            amz_line = (f'<p class="paid">Amazon doesn&rsquo;t seem to carry this one. The closest by taste that it does: <a href="{up}{tea_path(o)}">{esc(re.sub(r" *[(][^)]*[)]$", "", clean_name(o["name"])))}</a> '
+                        f'from {SHOP_NAMES[o["shop"]]}. <a href="{esc(amazon_url(o["id"]))}" rel="noopener sponsored">See it on Amazon ↗</a> (paid link)</p>')
 
     meta = ' · '.join(x for x in [SHOP_NAMES[t['shop']], esc((t.get('producer') or {}).get('value', '')), esc(', '.join(t.get('prefecture') or [])), esc(grade or ''), 'organic' if t.get('organic') else ''] if x)
     chips = ''.join(f'<a class="chip" href="{up}cultivars/{cults_by_name[c]["slug"]}/">{esc(c)}</a>' if c in cults_by_name else f'<span class="chip">{esc(c)}</span>' for c in cvs)
@@ -577,9 +624,10 @@ def tea_page(t, teas, cults_by_name, src, shop_link_fn, clean_name, cult_lv=None
     <p class="kicker"><a href="{up}tea/">Every tea</a> · {meta}</p>
     <h1 class="tea-h1">{esc(name)}</h1>
     <p class="chips">{chips}</p>
-    <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="noopener sponsored">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
-      {f'<a class="btn btn-ghost" href="https://www.amazon.com/s?k={urllib.parse.quote_plus(name + " matcha")}&amp;tag={urllib.parse.quote(amazon_tag())}" rel="noopener sponsored">Also look on Amazon ↗</a>' if amazon_tag() else ''}
+    <p class="tea-buy">{f'<span class="tea-price">{esc(price)}</span>' if price else ''}<a class="btn btn-buy" href="{esc(buy)}" rel="{shop_rel(t["shop"])}">Buy at {SHOP_NAMES[t["shop"]]} ↗</a>
+      {f'<a class="btn btn-amz" href="{esc(amz)}" rel="noopener sponsored">Buy on Amazon ↗</a>' if amz else ''}
       <a class="btn btn-ghost" href="{up}taste/?tea={esc(t["id"])}">Find teas like this →</a></p>
+    {amz_line}
   </div>
 </section>
 <main class="learn-main lesson-wrap">

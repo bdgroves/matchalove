@@ -101,6 +101,8 @@ def compact(teas, aff):
             'd': t.get('disagrees') or [],
             'sc': t.get('single_cultivar'),
             'pg': pages.tea_path(t),
+            'a': pages.amazon_url(t['id']),
+            'r': pages.shop_rel(t['shop']),
         })
     rows.sort(key=lambda r: r['n'].lower())
     return rows
@@ -323,6 +325,7 @@ def page(teas, summary, aff, mine, geo):
 <section id="teas" class="teas">
   <h2>Every tea</h2>
   <p class="intro">Tap a tea for its own page: how it tastes, the cultivar and the science behind it, teas like it, and every source, from the basics down to the raw data. Or <a href="taste/">dial in your taste</a> and let MatchaLove find yours. Prefer a plain list? <a href="tea/">All teas, shop by shop</a>.</p>
+  <p class="intro"><button type="button" class="btn" id="on-amazon">Just show the ones on Amazon</button></p>
   <div class="controls">
     <label class="search"><span class="vh">Search</span><input type="search" id="q" placeholder="Search a tea, farm, cultivar or place…" autocomplete="off"></label>
     <div class="selects">
@@ -355,7 +358,7 @@ def page(teas, summary, aff, mine, geo):
   <h2>How it works</h2>
   <p>Every Monday a robot reads the public catalogs of {shop_count} shops that sell matcha, most of it traced to a farm, a region or a cultivar: {shop_list}. It keeps the matcha, leaves out the whisks, gift sets and flavored blends, and records where each fact came from: the shop's tag, its title or its description. Last read {esc(fetched)}.</p>
   <p>Prices are per 30 g tin, in the shop's own currency (Yunomi sells in yen). Taste notes are the shop's words, not ours.</p>
-  <p class="disclose">MatchaLove may earn a small commission if you buy through some shop links, once a shop approves it. That never changes which teas are listed or what they say.</p>
+  {pages.disclosure()}
   <p>Data is <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>, code is MIT, and it's all on <a href="https://github.com/bdgroves/matchalove" rel="noopener">GitHub</a>. Map: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>. A sibling of <a href="https://brooksgroves.com/hoplove/">HopLove 🍺❤️</a>.</p>
   <p class="tip-jar"><a class="btn" href="{kofi}" rel="noopener">Buy Brooks a matcha 🍵</a></p>
 </section>

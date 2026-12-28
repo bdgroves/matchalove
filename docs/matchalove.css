@@ -371,3 +371,16 @@ a.chip:hover { background: var(--b4); }
 .tea .more { font: .72rem var(--font-mono); color: var(--matcha); text-decoration: none; }
 .tea:hover .more { text-decoration: underline; }
 .disclose { font-size: .78rem; color: var(--ink-faint); margin-top: 1rem; }
+
+/* ── Amazon buttons (data/amazon.yml) ── */
+.btn-amz { background: #ffd27a; color: #1d1a10; } .btn-amz:hover { background: #ffe0a3; color: #1d1a10; }
+.paid { font-size: .84rem; line-height: 1.6; color: var(--night-ink); max-width: 56ch; margin: .8rem 0 0; }
+.paid a { color: var(--b4); }
+.paid-tag { font: .62rem var(--font-mono); letter-spacing: .04em; color: var(--ink-soft); }
+.gear { list-style: none; padding: 0; margin: .8rem 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.gear li { background: var(--paper-lift); border: 1px solid var(--wire); border-radius: 6px; padding: .9rem 1rem; }
+.gear b { display: block; } .gear p { margin: .25rem 0 .7rem; font-size: .92rem; }
+#on-amazon { border: 0; cursor: pointer; }
+.tea .buy .more { margin: 0; }
+@media (max-width: 720px) { .tea .buy { flex-wrap: wrap; justify-content: flex-start; } }
+@media (max-width: 560px) { .btn { white-space: normal; } }

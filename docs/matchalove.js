@@ -23,6 +23,8 @@
   fill(f.cult, counts('c'));
   fill(f.grade, counts('g'), v => GRADES[v] || v);
   fill(f.shop, counts('s'), v => D.shops[v] || v);
+  const AMZ = '@amazon', nAmz = teas.filter(t => t.a).length;
+  if (nAmz) fill(f.shop, [[AMZ, nAmz]], () => 'On Amazon');
 
   function matches(t) {
     const q = f.q.value.trim().toLowerCase();
@@ -33,7 +35,7 @@
     if (f.pref.value && !(t.f || []).includes(f.pref.value)) return false;
     if (f.cult.value && !(t.c || []).includes(f.cult.value)) return false;
     if (f.grade.value && t.g !== f.grade.value) return false;
-    if (f.shop.value && t.s !== f.shop.value) return false;
+    if (f.shop.value && (f.shop.value === AMZ ? !t.a : t.s !== f.shop.value)) return false;
     return true;
   }
 
@@ -49,7 +51,7 @@
     const price = t.x != null ? `<span class="price">${money(t.x, t.cur)}<small>per 30 g</small></span>` : '';
     return `<li class="tea">
       <h3><a href="${esc(t.pg)}">${esc(t.n)}</a></h3>
-      <div class="buy">${price}<a class="btn" href="${esc(t.u)}" rel="noopener sponsored" target="_blank">Buy at ${esc(D.shops[t.s])} ↗</a><a class="more" href="${esc(t.pg)}">Read more →</a></div>
+      <div class="buy">${price}<a class="btn" href="${esc(t.u)}" rel="${t.r}" target="_blank">Buy at ${esc(D.shops[t.s])} ↗</a>${t.a ? `<a class="btn btn-amz" href="${esc(t.a)}" rel="noopener sponsored" target="_blank">Buy on Amazon ↗</a><small class="paid-tag">paid link</small>` : ''}<a class="more" href="${esc(t.pg)}">Read more →</a></div>
       <div class="meta">${meta.join(' · ')}</div>
       ${t.t ? `<p class="taste">“${esc(t.t.length > 180 ? t.t.slice(0, 177).replace(/\s+\S*$/, '') + '…' : t.t)}”</p>` : ''}
       ${t.d && t.d.length ? `<div class="flag">⚑ ${esc(t.d.join('; '))}</div>` : ''}
@@ -91,6 +93,10 @@
   }
   $$('.cult-btn').forEach(b => b.addEventListener('click', () => goTo('cult', b.dataset.cult)));
   $$('.pref-btn').forEach(b => b.addEventListener('click', () => goTo('pref', b.dataset.pref)));
+
+  const amzBtn = $('#on-amazon');
+  if (amzBtn) { amzBtn.hidden = !nAmz; amzBtn.addEventListener('click', () => goTo('shop', AMZ)); }
+  if (location.hash === '#amazon' && nAmz) setTimeout(() => goTo('shop', AMZ), 0);
 
   // ── map: hover tooltip, click to filter ──
   const tip = $('#tip'), wrap = $('.map-wrap');
