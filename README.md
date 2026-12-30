@@ -77,6 +77,12 @@ it came from (tag, title or description). Nothing is merged. When a shop's
 title says one cultivar and its tag says another, both are kept and the tea
 lands in the disagreements list in `data/summary.json`.
 
+**What's left out.** Only plain, single matcha counts. The fetch skips anything whose title is
+teaware or another tea (whisks, bowls, sencha, gyokuro, hojicha and so on). The build then skips
+sets, samplers, bundles, classes, and matcha that's sweetened, flavored or an ingredient. The
+listings the build skips are named under `left_out` in each shop's file: 133 of them in the
+December 2026 snapshots, against 266 teas kept.
+
 Hand-entered teas (a card, a tin) live in `data/matcha/`.
 
 ## So far

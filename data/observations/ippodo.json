@@ -2,6 +2,12 @@
  "shop": "ippodo",
  "fetched": "2026-12-28",
  "count": 20,
+ "left_out": [
+  "Matcha Latte Bundle",
+  "Tea Strainer (Chakoshi)",
+  "Uji‑Shimizu Sweetened Matcha (12 Sticks)",
+  "Uji‑Shimizu Sweetened Matcha (400g Bag)"
+ ],
  "teas": [
   {
    "shop": "ippodo",

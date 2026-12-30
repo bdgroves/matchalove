@@ -2,6 +2,12 @@
  "shop": "nio",
  "fetched": "2026-12-28",
  "count": 22,
+ "left_out": [
+  "21 Day Matcha Journey - Matcha Sampler, 21 Pack",
+  "Matcha Advent Calendar 2026",
+  "Matcha Masterclass - Your Complete Guide to Matcha",
+  "Shincha Shizuku Chiran 2026 with Matcha Powder"
+ ],
  "teas": [
   {
    "shop": "nio",

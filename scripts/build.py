@@ -214,10 +214,13 @@ def main():
     for f in sorted(RAW.glob('*.json')):
         d = json.loads(f.read_text())
         skip = T.boilerplate([re.sub(r'<[^>]+>', ' | ', html.unescape(p['body_html'] or '')) for p in d['products']])
-        rows = [obs(d['shop'], d['url'], p, skip) for p in d['products']
+        keep = [p for p in d['products']
                 if is_tea(d['shop'], p) and not SKIP.search(p['title']) and not NOT_PLAIN.search(p['title'])]
+        rows = [obs(d['shop'], d['url'], p, skip) for p in keep]
+        # Say what was left out, by name, so nobody has to guess why a listing is missing.
+        left_out = sorted(p['title'] for p in d['products'] if p not in keep)
         (OUT / f.name).write_text(json.dumps({'shop': d['shop'], 'fetched': d['fetched'],
-                                              'count': len(rows), 'teas': rows},
+                                              'count': len(rows), 'left_out': left_out, 'teas': rows},
                                              indent=1, ensure_ascii=False) + '\n')
         allobs += rows
         print(f"{d['shop']}: {len(rows)} teas ({d['count'] - len(rows)} sets/classes/etc left out)")

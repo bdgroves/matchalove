@@ -2,6 +2,20 @@
  "shop": "kettl",
  "fetched": "2026-12-28",
  "count": 51,
+ "left_out": [
+  "Class | An Introduction to Matcha",
+  "Class | Crafting the Perfect Matcha Latte",
+  "Class | Deconstructing The Matcha Latte: A Guided Tasting of Regions and Profiles",
+  "Class | Los Angeles, The Matcha Latte: A Guided Tasting of Kettl’s Latte-Grade Matcha",
+  "Class | Los Angeles: An Introduction to Matcha",
+  "Class | Los Angeles: Deconstructing The Matcha Latte, A Guided Tasting of Regions and Profiles",
+  "Class | Los Angeles: Iced Matcha, A Contemporary Approach to Pinnacle Grade Tea",
+  "Class | Los Angeles: The Matcha Latte, Pouring & Technique",
+  "Class | The Matcha Latte: A Guided Tasting of Kettl’s Latte-Grade Matcha",
+  "Class | Uji: The Home of Matcha, A Guided Tasting of Our Most Premium Offerings",
+  "New Horizons Matcha Subscription",
+  "Uji Genmaimatcha"
+ ],
  "teas": [
   {
    "shop": "kettl",

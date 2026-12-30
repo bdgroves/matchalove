@@ -2,6 +2,20 @@
  "shop": "naoki",
  "fetched": "2026-12-28",
  "count": 11,
+ "left_out": [
+  "Beginner Matcha Discovery Bundle",
+  "Beginner Matcha Variety Pack",
+  "Complete Matcha Tea Ceremony Set",
+  "Matcha Enthusiast Bundle",
+  "Matcha Sampler Pack (6 x 2g)",
+  "Matcha Samplers",
+  "Matcha Samplers Set",
+  "Modern Matcha Starter Set",
+  "Organic Matcha Multipack",
+  "Tenth Harvest Matcha Early Access",
+  "Traditional Matcha Starter Set",
+  "Yame Single-Cultivar Matcha Set (4x20g)"
+ ],
  "teas": [
   {
    "shop": "naoki",
