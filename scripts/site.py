@@ -307,7 +307,7 @@ def page(teas, summary, aff, mine, geo):
           <caption>Teas by prefecture</caption>
           <tbody>{pref_table}</tbody>
         </table>
-        <p class="small">{not_stated} more don't say where they grew. Prefectures come from the shop's own region tag first, then the title, then the description.</p>
+        <p class="small">{not_stated} more don't say where they grew. Prefectures come from the shop's own region tag first, then the title, then the description. A tea that names more than one prefecture is counted under each, so the column adds up to more than the number of teas.</p>
       </div>
     </div>
   </div>
@@ -318,7 +318,7 @@ def page(teas, summary, aff, mine, geo):
   <h2>The plants behind the powder</h2>
   <p class="intro">A cultivar is a named variety of the tea plant, like Citra is to hops. {summary["with_cultivar"]} of these teas say which one they're made from. Tap one to see its teas.</p>
   <div class="cult-grid">{cult_cards}</div>
-  <p class="small">Also named: {rest}.</p>
+  <p class="small">Also named: {rest}. A tea that names more than one cultivar is counted under each, so these add up to more than the number of teas.</p>
   <p><a class="btn" href="cultivars/">Meet the cultivars: where each came from and how it tastes →</a> <a class="btn" href="taste/">Find your matcha →</a></p>
 </section>
 
