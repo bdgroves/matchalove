@@ -285,6 +285,8 @@ main > section { padding: 3.5rem 0 1rem; }
 .cc-meta { font: .7rem/1.6 var(--font-mono); color: var(--ink-faint); margin-top: auto; }
 .cc-meta b { color: var(--matcha-deep); font-weight: 500; }
 .learn-foot { margin-top: 2rem; }
+/* His name goes home and looks like a name, not a link. */
+.foot a[href="https://brooksgroves.com/"], .foot a[href="https://brooksgroves.com/"]:hover { color: inherit; text-decoration: none; border: 0; }
 
 /* ── Find your matcha ── */
 .dials { display: grid; gap: .7rem; }
